@@ -1,112 +1,177 @@
 title,employer,location,remote,employment_type,pay_as_posted,first_seen,last_confirmed,url
-Front End Entry Level,Albertsons,"Las Vegas, NV",False,part_time,$16.76–$25.15/hr,2026-12-06,2026-12-06 05:15,https://veritahire.com/j/115890699
-Transaction Specialist I,JPMorgan Chase,"Chicago, IL",False,full_time,$22.50–$26.53/hr,2026-12-06,2026-12-06 03:56,https://veritahire.com/j/115828451
-Behavioral Health Specialist I,Brown University Health (formerly Lifespan),"East Providence, RI",False,part_time,$18.13–$29.90/hr,2026-12-06,2026-12-06 03:34,https://veritahire.com/j/115798952
-Maintenance Technician I,Service Experts,VA,False,full_time,$19–$81/hr,2026-12-06,2026-12-06 03:02,https://veritahire.com/j/115731464
-Decision Science Analyst I - Member Value,USAA,"Phoenix, AZ",False,full_time,$94K–$179K,2026-12-06,2026-12-06 02:59,https://veritahire.com/j/115725207
-Quantitative Risk Analyst I - Financial Risk,USAA,"San Antonio, TX",False,full_time,$94K–$179K,2026-12-06,2026-12-06 02:59,https://veritahire.com/j/115724839
-Junior Python Developer,Leidos,"Chantilly, VA",False,full_time,$70K–$126K,2026-12-06,2026-12-06 04:31,https://veritahire.com/j/115669689
-Technical Service Specialist I - Toxicology Instrument Team,Labcorp,"Phoenix, AZ",False,full_time,$36–$42/hr,2026-12-06,2026-12-06 02:17,https://veritahire.com/j/115647195
-GE Vernova Operations Management Development Program - USA OMDP 2027,GE Vernova,"Schenectady, NY",False,full_time,$85K,2026-12-06,2026-12-06 02:16,https://veritahire.com/j/115646714
-Entry Level Assembler,Aerotek,"Broomfield, CO",False,contract,$23.00/hr,2026-12-06,2026-12-06 01:45,https://veritahire.com/j/115585047
-"School Behavioral Technician Trainee, Behavioral Health",BAYADA Home Health Care,"Honokaa, HI",False,part_time,$30–$35/hr,2026-12-06,2026-12-06 01:13,https://veritahire.com/j/115540777
-Associate Sales Representative - JR- Boston North Shore,Stryker,"Peabody, MA",False,full_time,$72K–$90K,2026-12-06,2026-12-06 01:07,https://veritahire.com/j/115533489
-Grievance & Appeals Analyst I (California Only),Elevance Health,"Rancho Cordova, CA",False,full_time,$22.91–$35.86/hr,2026-12-06,2026-12-06 01:05,https://veritahire.com/j/115528788
-Actuarial Analyst I,Elevance Health,"Waukesha, WI",False,full_time,$66K–$119K,2026-12-06,2026-12-06 01:04,https://veritahire.com/j/115528025
-911 Dispatcher Trainee - City,City of Oklahoma City,"Oklahoma City, OK",False,full_time,"$22,000 annually",2026-12-06,2026-12-06 00:41,https://veritahire.com/j/115503587
-Management and Budget Analyst I - City,City of Oklahoma City,"Oklahoma City, OK",False,full_time,"$22,000 annually",2026-12-06,2026-12-06 00:41,https://veritahire.com/j/115503583
-"Floor Technician 1, Environmental Services, $2000 Bonus, FT, 10:30P - 7A",Baptist Health,"Miami, FL",False,full_time,$16.00 - $17.84 / hour,2026-12-06,2026-12-06 00:30,https://veritahire.com/j/115481584
-"Patient Financial Associate 1, ED Patient Access - SMH, $1000 Bonus, FT, 7A-7:30P",Baptist Health,"South Miami, FL",False,full_time,$17.62 - $22.38 / hour,2026-12-06,2026-12-06 00:30,https://veritahire.com/j/115481384
-Assist Mngr Trainee Kestrel Station Popeyes,Ambrosia Qsr,OR,False,full_time,$18.75 - $22.75 Hourly,2026-12-06,2026-12-06 00:20,https://veritahire.com/j/115474376
-Bus Reorganization & Financial Restructuring Associate Attorney (Multi),United Future,"Philadelphia, PA",False,full_time,$255K–$295K,2026-12-06,2026-12-06 00:19,https://veritahire.com/j/115473002
-Entry Level Automotive Technician - FT,Avis Budget Group,"Chattanooga, TN",False,full_time,$18.00/hour,2026-12-06,2026-12-06 00:11,https://veritahire.com/j/115466530
-Auto Glass Installation Technician Trainee,Safelite,"Independence, MO",False,,$22.95/hr,2026-12-06,2026-12-06 03:57,https://veritahire.com/j/115833384
-Apprentice Lineman,Xcel Energy,"St Paul, MN",False,,$37.36–$67.27/hr,2026-12-06,2026-12-06 03:52,https://veritahire.com/j/115820454
-Graduate Field Service Engineer Electrical-2,GE Vernova,"Findlay Township, PA",False,,$64K,2026-12-06,2026-12-06 02:16,https://veritahire.com/j/115646807
-Associate Actuary,Elevance Health,FL,False,,$115K–$207K,2026-12-06,2026-12-06 01:05,https://veritahire.com/j/115528202
-"2027 Winter People, Workforce, & Rewards Entry Level Consultant",Plante Moran,"Detroit, MI",False,,$77K–$85K,2026-12-06,2026-12-06 00:38,https://veritahire.com/j/115498434
-Registered Nurse (RN) JRI M/S 4 - Per Diem Level 1 (7p-7a),Virtua Health,"Voorhees, NJ",False,part_time,,2026-12-06,2026-12-06 03:54,https://veritahire.com/j/115823261
-Registered Nurse (RN) Weekend Program (PT 7a-7p) - JRI Med Surg 4,Virtua Health,"Voorhees, NJ",False,part_time,,2026-12-06,2026-12-06 03:54,https://veritahire.com/j/115823006
-Industrial Engineer I - Appleton,Gulfstream Aerospace,"Appleton, WI",False,full_time,,2026-12-06,2026-12-06 03:51,https://veritahire.com/j/115819733
-Tecnico Processos Jr,Bridgestone,"Camaçari, WI",False,full_time,,2026-12-06,2026-12-06 03:07,https://veritahire.com/j/115747345
-HVAC Service Technician I,Service Experts,WA,False,full_time,,2026-12-06,2026-12-06 03:01,https://veritahire.com/j/115731296
-Management Trainee,Cintas,GA,False,full_time,,2026-12-06,2026-12-06 02:59,https://veritahire.com/j/115708617
-Sales Representative - JR - Westchester,Stryker,NY,False,full_time,,2026-12-06,2026-12-06 01:07,https://veritahire.com/j/115533913
-Registered Nurse (RN) - TC Urgent Care - West Campus,Texas Children's Hospital,"Houston, TX",False,part_time,,2026-12-06,2026-12-06 01:04,https://veritahire.com/j/115526165
-Pharmacy Technician Trainee - Jamestown Giant Eagle,Giant Eagle,"Warren, OH",False,part_time,,2026-12-06,2026-12-06 00:33,https://veritahire.com/j/115489000
-Corporate & Institutional Banking Development Program Analyst/Associate - Treasury Management,PNC Bank,"Phoenix, AZ",False,full_time,,2026-12-06,2026-12-06 00:09,https://veritahire.com/j/115465801
-Apprentice Optician,EssilorLuxottica (LensCrafters),NV,False,part_time,,2026-12-06,2026-12-06 00:08,https://veritahire.com/j/115464900
-QA Testing Specialist I,America First Credit Union,UT,False,,,2026-12-06,2026-12-06 01:07,https://veritahire.com/j/115534266
-Laboratory Technician I,Terracon,"Indianapolis, IN",False,,,2026-12-06,2026-12-06 01:06,https://veritahire.com/j/115532953
-Engineering Technician I,Terracon,"Portland, OR",False,,,2026-12-06,2026-12-06 01:06,https://veritahire.com/j/115532878
-"Construction Craft Laborer I (Registered Apprenticeship Program)Orca Falls ,TX",Cinterra,"Orca Falls, TX",False,,,2026-12-06,2026-12-06 00:40,https://veritahire.com/j/115501440
-2027 Winter Digital Transformation Services Entry Level Consultant,Plante Moran,"Columbus, OH",False,,,2026-12-06,2026-12-06 00:38,https://veritahire.com/j/115498429
-2027 Business Technology Advisory Entry Level Consultant,Plante Moran,"Denver, CO",False,,,2026-12-06,2026-12-06 00:38,https://veritahire.com/j/115498302
-Chemical Technician I,Abbott,"Barceloneta, PR",False,full_time,$12.80 - $22.40 per hour,2026-12-05,2026-12-05 23:31,https://veritahire.com/j/115439433
-Junior Groomer,Petco,"Lacey, WA",False,part_time,$10.00 - $21.50 Hourly,2026-12-05,2026-12-05 23:12,https://veritahire.com/j/115411255
-Pharmacy Technician / Pharm Tech Apprenticeship,Walgreens,"Santa Fe, NM",False,part_time,$17 - $23.25 / Hour,2026-12-05,2026-12-06 05:21,https://veritahire.com/j/115377332
-Service Desk Analyst I,Advocate Health,"Milwaukee, WI",False,full_time,$24.10–$36.15/hr,2026-12-05,2026-12-05 21:32,https://veritahire.com/j/115277619
-"Patient Admin Specialist I, Digestive Health OPC - Full Time, Days (08HR)",Stanford Health Care,"REDWOOD CITY, CA",False,full_time,$31.77 - $35.78 per hour,2026-12-05,2026-12-05 21:33,https://veritahire.com/j/115268009
-Health Information Specialist I,Datavant,"Glendale, CA",False,full_time,$24/hr,2026-12-05,2026-12-05 20:49,https://veritahire.com/j/115238697
-"Registered Nurse (RN)- Deerfield Valley Campus, Part Time",D-h Nursing,"Wilmington, VT",False,part_time,$32–$42/hr,2026-12-05,2026-12-05 20:46,https://veritahire.com/j/115232468
-Clinical Technician 1 - Intermediate Care Unit,Inova,"Alexandria, VA",False,full_time,$17.72–$28.30/hr,2026-12-05,2026-12-05 20:36,https://veritahire.com/j/115215677
-APPRENTICE SCHOOL INSTRUCTOR (TRAINING REP 3),Huntington Ingalls Industries,"Newport News, VA",False,full_time,$77K–$96K,2026-12-05,2026-12-05 20:11,https://veritahire.com/j/115191560
-University Admissions Counselor - Traditional Ground Campus - Grand Canyon University,Grand Canyon Education,"Maricopa, AZ",False,full_time,"$58,656 per year",2026-12-05,2026-12-05 19:37,https://veritahire.com/j/115160011
-Nurse Residency Program | Nurse Graduates - All Main Line Health Hospitals,Main Line Health,"Bryn Mawr, PA",False,full_time,$45/hr,2026-12-05,2026-12-05 11:34,https://veritahire.com/j/114925425
-Vehicle Operations Logistics Specialist I (Manheim),Cox,"Fontana, CA",False,full_time,$18.17–$27.21/hr,2026-12-05,2026-12-05 23:31,https://veritahire.com/j/114919428
-Warehouse Maintenance/Entry Level (Night Shift),Performance Food Group,"Lebanon, TN",False,full_time,$18–$19.50/hr,2026-12-05,2026-12-05 23:35,https://veritahire.com/j/114917232
-Maintenance Technician - Entry Level,Performance Food Group,"Gardiner, ME",False,full_time,$20–$25/hr,2026-12-05,2026-12-05 23:35,https://veritahire.com/j/114917218
-Entry Level CDL A Delivery Driver,Performance Food Group,"Hickory, NC",False,full_time,"$91,000.00 /Yr",2026-12-05,2026-12-05 23:35,https://veritahire.com/j/114917161
-Security Officer - Part Time - Tech Campus,Allied Universal,"Sparks, NV",False,part_time,$26.48/hr,2026-12-05,2026-12-05 18:20,https://veritahire.com/j/114905475
-Security Officer Drexel University,Allied Universal,"Philadelphia, PA",False,full_time,$18.15/hr,2026-12-05,2026-12-05 18:20,https://veritahire.com/j/114905319
-Security Guard Part Time College Campus Patrol,Allied Universal,"Kings, NY",False,part_time,$21.35/hr,2026-12-05,2026-12-05 18:20,https://veritahire.com/j/114904896
-"Scientist I, Congenital Heart Defects",CHOC Children's,CA,False,full_time,$78K,2026-12-05,2026-12-06 02:30,https://veritahire.com/j/114892914
-PH Disease Intervention Specialist I,State of North Carolina,"Pitt County, NC",False,full_time,$43K–$65K,2026-12-05,2026-12-05 08:16,https://veritahire.com/j/114853573
-Registered Nurse New Graduate Telemetry Unit,Intermountain Health,UT,False,full_time,$32.27/hr,2026-12-05,2026-12-05 20:35,https://veritahire.com/j/114851158
-Graduate Nurse Rotational Program (February 2027 Cohort),UPMC,"Pittsburgh, PA",False,full_time,$ 36.5-45.04 USD,2026-12-05,2026-12-05 22:25,https://veritahire.com/j/114842775
-EAP Specialist (Hybrid) - Saint Francis University,UPMC,"Loretto, PA",False,full_time,$ 25.97-45.04 USD,2026-12-05,2026-12-05 22:25,https://veritahire.com/j/114842565
-MENTAL HEALTH CLIENT SPECIALIST I (Bilingual (English/Spanish) Candidates Encouraged to Apply),County of Santa Cruz,"Santa Cruz, CA",False,,$86K–$109K,2026-12-05,2026-12-05 23:07,https://veritahire.com/j/115399992
-DEPUTY SHERIFF TRAINEE (Bilingual (English/Spanish) Candidates Encouraged to Apply),County of Santa Cruz,"Santa Cruz, CA",False,,$104K–$146K,2026-12-05,2026-12-05 23:07,https://veritahire.com/j/115399977
-Campus Safety Investigator,New York University,NY,False,,$33.80/hr,2026-12-05,2026-12-05 22:46,https://veritahire.com/j/115373579
-2027 New Grad-RN-Critical Care and Step Downs- MW and Stafford-1st Cohort-through March 2027 Grads-able to start by June 30th,Mary Washington Healthcare,"Fredericksburg, VA",False,,$39.40–$51.17/hr,2026-12-05,2026-12-05 21:37,https://veritahire.com/j/115284382
-Med Lab Scientist I -10:30p -7a & e/o wknd - 2-3 holidays/yr,ChristianaCare,"Wilmington, DE",False,,$29.80–$44.71/hr,2026-12-05,2026-12-05 21:07,https://veritahire.com/j/115260858
-Transportation DMV Specialist 1 - Kanawha Co.,State of West Virginia,"Charleston, WV",False,,$37K,2026-12-05,2026-12-05 20:04,https://veritahire.com/j/115183955
-Diesel Technician Apprentice,Love's Travel Stops,CA,False,,$20–$25/hr,2026-12-05,2026-12-05 22:33,https://veritahire.com/j/115139966
-Maintenance Technician - Novel University Place,Greystar,"Charlotte, NC",False,,$23–$26/hr,2026-12-05,2026-12-05 11:54,https://veritahire.com/j/114927389
-"Design Apprentice, Color and Concept",Tapestry,NY,False,,$26/hr,2026-12-05,2026-12-05 20:46,https://veritahire.com/j/114882505
-Certified Pharmacy Technician- Behavioral Sciences Campus,UTHealth Houston (The University of Texas Health Science Center at Houston),"Houston, TX",False,full_time,,2026-12-05,2026-12-05 23:19,https://veritahire.com/j/115419344
-RN II (Day Shift 2D) - Dunn Behavioral Sciences Campus/HCPC,UTHealth Houston (The University of Texas Health Science Center at Houston),"Houston, TX",False,full_time,,2026-12-05,2026-12-05 23:19,https://veritahire.com/j/115419310
-"Specialist I, Warehouse (1st Shift)",Icu Medical,"Lancaster, TX",False,full_time,,2026-12-05,2026-12-05 23:12,https://veritahire.com/j/115411262
-"Specialist I, Warehouse (2nd Shift)",Icu Medical,"Lancaster, TX",False,full_time,,2026-12-05,2026-12-05 23:12,https://veritahire.com/j/115411263
-Technical Support Specialist I,Hendrick Health,"Abilene, TX",False,full_time,,2026-12-05,2026-12-05 23:06,https://veritahire.com/j/115398925
-BEST Junior Finance Associate,L'Oreal (incl. SalonCentric),"Tampa, FL",False,full_time,,2026-12-05,2026-12-05 22:32,https://veritahire.com/j/115361702
-Early Career Leadership Development Program,"Kodiak Gas Services, Inc.","Midland, TX",False,full_time,,2026-12-05,2026-12-05 21:24,https://veritahire.com/j/115270431
-Technical Manufacturing Associate 1,I3 Assembly,"Owego, NY",False,full_time,,2026-12-05,2026-12-05 21:15,https://veritahire.com/j/115265111
-Retail District Operations Trainee - C2C,Circle K (incl. GetGo),"Tampa, FL",False,full_time,,2026-12-05,2026-12-05 20:50,https://veritahire.com/j/115241635
-Monitor Technician - Full Time - Day Shift - St. Anne Campus,Ochsner Health,"Location: Raceland, LA",False,full_time,,2026-12-05,2026-12-05 20:47,https://veritahire.com/j/115234841
-"Registered Nurse (RN)- New Graduate Residency Program, Med Surg or ER, Nights",D-h Nursing,"Bennington, VT",False,full_time,,2026-12-05,2026-12-05 20:46,https://veritahire.com/j/115232452
-Patient Care Technician/Patient Care Technician I,Memorial Healthcare,"Owosso, MI",False,full_time,,2026-12-05,2026-12-05 20:37,https://veritahire.com/j/115220913
-Maintenance Technician I,Legacy Partners,"University Place, WA",False,full_time,,2026-12-05,2026-12-05 20:21,https://veritahire.com/j/115197412
-"Registered Nurse (RN), Telemetry - New Grad",Lifepoint Health Provider Recruitment,"Wilson, NC",False,full_time,,2026-12-05,2026-12-05 20:16,https://veritahire.com/j/115194819
-"Registered Nurse (RN), ICU - New Grad",Lifepoint Health Provider Recruitment,"Wilson, NC",False,full_time,,2026-12-05,2026-12-05 20:16,https://veritahire.com/j/115194833
-Technician Apprentice Program - Body Apprentice,Caliber Collision,"Madison, TN",False,full_time,,2026-12-05,2026-12-05 20:06,https://veritahire.com/j/115187884
-Veterinary Technician I - Inpatient Medicine,Tufts University,"N. Grafton, MA",False,full_time,,2026-12-05,2026-12-05 23:59,https://veritahire.com/j/115134377
-"Research Scientist I or II, Oligonucleotide Chemistry",Novartis,MA,False,full_time,,2026-12-05,2026-12-05 15:18,https://veritahire.com/j/115034825
-"Assistant Vice Chancellor, College Development and Campus Initiatives",UCLA,"Los Angeles, CA",False,full_time,,2026-12-05,2026-12-06 02:00,https://veritahire.com/j/114953764
-PHARMACY/TECH TRAINEE,Kroger,"Las Vegas, NV",False,part_time,,2026-12-05,2026-12-06 05:11,https://veritahire.com/j/114948913
-Associate Consultant II (On-Call),Ambipar Response | United States,TX,False,part_time,,2026-12-05,2026-12-05 22:02,https://veritahire.com/j/114940192
-Leasing Professional - Aspire at West Campus (Student Living),Greystar,"Iowa City, IA",False,full_time,,2026-12-05,2026-12-05 11:53,https://veritahire.com/j/114927000
-Systems Engineer I,General Dynamics Electric Boat,"Groton, CT",False,full_time,,2026-12-05,2026-12-05 23:26,https://veritahire.com/j/114925294
-Engineer I - Systems,General Dynamics Electric Boat,"Groton, CT",False,full_time,,2026-12-05,2026-12-05 23:26,https://veritahire.com/j/114925269
-Engineer I/II - Fluids,General Dynamics Electric Boat,"Groton, CT",False,full_time,,2026-12-05,2026-12-05 23:26,https://veritahire.com/j/114925270
-Tax Specialist (Part-Time Contract) - Entry Level; Recent Graduates Encouraged to Apply,Westlake,"Houston, TX",False,part_time,,2026-12-05,2026-12-05 11:11,https://veritahire.com/j/114924039
-Mechanical Engineer (Rotational Program),Westlake,"Houston, TX",False,full_time,,2026-12-05,2026-12-05 11:11,https://veritahire.com/j/114923954
-Finance Rotational Program,Westlake,"Houston, TX",False,full_time,,2026-12-05,2026-12-05 11:11,https://veritahire.com/j/114923903
-Junior Certification Engineer,Tsc,"Dahlgren, VA",False,part_time,,2026-12-05,2026-12-05 10:01,https://veritahire.com/j/114873253
-Registered Nurse RN New Graduate Banner Health Nurse Externs & Transition to Practice Students,Banner Health,AZ,False,full_time,,2026-12-05,2026-12-05 20:34,https://veritahire.com/j/114850017
-New Grad Registered Nurse (RN) - CVU,Tenet Healthcare,"San Antonio, TX",False,,,2026-12-05,2026-12-05 22:56,https://veritahire.com/j/115378955
-Service Tech Trainee,Spatco Energy Solutions,"Slidell, LA",False,,,2026-12-05,2026-12-05 21:34,https://veritahire.com/j/115282349
-"Entry Level Sales Executive - Richmond/Virginia Beach/Williamsburg, VA",Genesis Biotechnology Group,"Williamsburg, VA",False,,,2026-12-05,2026-12-05 21:07,https://veritahire.com/j/115260747
-Pharmacy Technician 1 - Relief,Externalcareers Ohsu,"Portland, OR",False,,,2026-12-05,2026-12-05 20:36,https://veritahire.com/j/115215613
-"Entry Level Sales Executive - Richmond/Virginia Beach/Williamsburg, VA","Medical Diagnostic Laboratories, L.l.c. (mdl)","Williamsburg, VA",False,,,2026-12-05,2026-12-05 20:19,https://veritahire.com/j/115196092
-Junior Patch Management Engineer,City of New York (cityjobs.nyc.gov),NY,False,,,2026-12-05,2026-12-05 17:12,https://veritahire.com/j/115094950
+Store Leader Trainee - Full Time,The Aubuchon Company,PA,False,full_time,"$50,000 to $55,000 annually",2026-12-07,2026-12-07 05:38,https://veritahire.com/j/117015618
+Warehouse Technician I | Shipping & Receiving,Testequity LLC,"CA Moorpark - Moorpark, CA",False,full_time,$19.00 - $21.00 Hourly,2026-12-07,2026-12-07 05:32,https://veritahire.com/j/117008267
+Junior Accountant,"Priority Life Care, LLC","Fort Wayne, IN",False,full_time,$45000 - $55000 / Annual,2026-12-07,2026-12-07 05:22,https://veritahire.com/j/117006621
+Transition Special Education Teacher - Significant Disabilities - 1.0 FTE at Community Campus,Sioux Falls School District,"Sioux Falls, SD",False,full_time,"$53,981 - $60,793 Refer to Salary Schedule",2026-12-07,2026-12-07 04:59,https://veritahire.com/j/116996642
+Transition Behavior Facilitator - 0.96875 FTE at Community Campus,Sioux Falls School District,"Sioux Falls, SD",False,part_time,$23.62 Per Hour,2026-12-07,2026-12-07 04:59,https://veritahire.com/j/116996509
+Transition Community Facilitator - 0.96875 FTE at Community Campus,Sioux Falls School District,"Sioux Falls, SD",False,part_time,$23.62 Per Hour,2026-12-07,2026-12-07 04:59,https://veritahire.com/j/116996508
+Campus Safety Coordinator - Level 2,Salt Lake City School District,"Salt Lake City, UT",False,full_time,"$40,647 Per Year",2026-12-07,2026-12-07 04:57,https://veritahire.com/j/116996404
+Field Services Engineer I or II,Omnicell,"Baton Rouge, LA",False,full_time,$16.10–$29.90/hr,2026-12-07,2026-12-07 01:32,https://veritahire.com/j/116954235
+Dual Language Teacher Apprentice,Lynn Public Schools,"Lynn, MA",False,full_time,$24.89 per hour,2026-12-07,2026-12-07 00:57,https://veritahire.com/j/116950734
+New Grad RN Resident - Med/Surg & Post-Op Surgery,Cleveland Clinic,"Cleveland, OH",False,,$35.50/hr,2026-12-07,2026-12-07 02:17,https://veritahire.com/j/116967903
+New Grad RN Resident - Cardiac ICU,Cleveland Clinic,"Cleveland, OH",False,,$35.50/hr,2026-12-07,2026-12-07 02:17,https://veritahire.com/j/116967879
+New Grad RN Resident - Med/Surg & Neurology/Stroke,Cleveland Clinic,"Cleveland, OH",False,,$35.50/hr,2026-12-07,2026-12-07 02:17,https://veritahire.com/j/116967850
+Packaging Technician I,Sk Food Group Inc,"Reno, NV",False,full_time,,2026-12-07,2026-12-07 05:42,https://veritahire.com/j/117015712
+QA Technician I,Sk Food Group Inc,"Cleveland, TN",False,full_time,,2026-12-07,2026-12-07 05:42,https://veritahire.com/j/117015696
+Warehouse Technician I,Testequity LLC,"TX Houston Concord - Houston, TX",False,full_time,,2026-12-07,2026-12-07 05:32,https://veritahire.com/j/117008277
+Integrated Supply Specialist I,Testequity LLC,"TX Austin - Austin, TX",False,full_time,,2026-12-07,2026-12-07 05:32,https://veritahire.com/j/117008259
+Service Technician Apprentice,Serra Automotive,"Grand Blanc, MI",False,full_time,,2026-12-07,2026-12-07 05:21,https://veritahire.com/j/117006407
+Body Shop Technician Apprentice,Serra Automotive,"Grand Blanc, MI",False,full_time,,2026-12-07,2026-12-07 05:21,https://veritahire.com/j/117006397
+Teacher: Science-Jr.High,School District of Clay County,"Green Cove Springs, FL",False,full_time,,2026-12-07,2026-12-07 03:54,https://veritahire.com/j/116993446
+"Principle Engineer I, Laser",Quasar Medical | Medical Device Manufacturer,CA,False,full_time,,2026-12-07,2026-12-07 03:31,https://veritahire.com/j/116987124
+"Technician I, Process Development",Quasar Medical | Medical Device Manufacturer,CA,False,full_time,,2026-12-07,2026-12-07 03:31,https://veritahire.com/j/116987123
+Management Trainee,Prudential Overall Supply,"Irvine, CA",False,full_time,,2026-12-07,2026-12-07 02:21,https://veritahire.com/j/116971569
+General Mill Trainee,Pixelle Specialty Solutions,"Spring Grove, PA",False,full_time,,2026-12-07,2026-12-07 02:17,https://veritahire.com/j/116967340
+"Nephrologist - Jacksonville, FL | New Graduates & Fellows Welcome",Panoramic Health,"Jacksonville, FL",False,full_time,,2026-12-07,2026-12-07 01:56,https://veritahire.com/j/116954615
+Campus Monitor,Lynn Public Schools,"Lynn, MA",False,full_time,,2026-12-07,2026-12-07 00:56,https://veritahire.com/j/116950701
+Accelerated Leadership Development Program (June 2027),Nemacolin,"Farmington, PA",False,full_time,,2026-12-07,2026-12-07 00:56,https://veritahire.com/j/116950654
+PT - Faculty (Remote) Graduate Accounting,National American University,"Remote (RAPID CITY, SD)",True,part_time,,2026-12-07,2026-12-07 00:39,https://veritahire.com/j/116949840
+Pharmacy Tech Entry Level Part-Time,Meijer Great Lakes LP,"Mt Pleasant, MI",False,part_time,,2026-12-07,2026-12-07 00:24,https://veritahire.com/j/116942369
+Registered Pharmacy Technician I Trainee,Mount Nittany Medical Center,"State College, PA",False,full_time,,2026-12-07,2026-12-07 00:19,https://veritahire.com/j/116937560
+Registered Pharmacy Technician I,Mount Nittany Medical Center,"State College, PA",False,full_time,,2026-12-07,2026-12-07 00:19,https://veritahire.com/j/116937544
+Maintenance Technician I (SugarCreek),Sugarcreek,"Cambridge City, IN",False,,,2026-12-07,2026-12-07 05:44,https://veritahire.com/j/117015776
+Maintenance - Refrigeration Technician I,Sugarcreek,"Washington Court House, OH",False,,,2026-12-07,2026-12-07 05:44,https://veritahire.com/j/117015766
+Maintenance Technician 1 (SugarCreek),Sugarcreek,"West Chester, OH",False,,,2026-12-07,2026-12-07 05:44,https://veritahire.com/j/117015758
+Weld Trainee: 3rd shift,Reading Truck,"Reading, PA",False,,,2026-12-07,2026-12-07 03:36,https://veritahire.com/j/116989552
+"Junior High Social Studies Teacher 50,000 starting salary - negotiable based on experience",Mount Pleasant Public Schools,"Mount Pleasant, MI",False,,,2026-12-07,2026-12-07 00:15,https://veritahire.com/j/116933481
+"Junior High ELA Teacher - 50,000 starting salary - negotiable based on experience",Mount Pleasant Public Schools,"Mount Pleasant, MI",False,,,2026-12-07,2026-12-07 00:15,https://veritahire.com/j/116933476
+Process Engineer I-V,Jr Automation,"Hillsboro, OR",False,full_time,$67K–$185K,2026-12-06,2026-12-06 23:33,https://veritahire.com/j/116858239
+Claims Referral Specialist I,Liberty Dental Plan,Remote (OK),True,full_time,$20-$22 per hour,2026-12-06,2026-12-06 23:05,https://veritahire.com/j/116838141
+Junior Building Custodian - CTEi,Leominster Public Schools,"Leominster, MA",False,full_time,$21.08 - $24.95 Per Hour,2026-12-06,2026-12-06 22:59,https://veritahire.com/j/116836503
+Junior Building Custodian - Early Childhood (Multiple Schools),Leominster Public Schools,"Leominster, MA",False,full_time,$21.08 - $24.95 Per Hour,2026-12-06,2026-12-06 22:59,https://veritahire.com/j/116836450
+Site Reliability Engineer 1,Oracle,"Nashville, TN",False,full_time,"$59,100 to $118,200 per annum",2026-12-06,2026-12-06 22:41,https://veritahire.com/j/116817483
+Security Officer Full Time Campus Patrol,Allied Universal,"Leawood, KS",False,full_time,$19.50 / Hour,2026-12-06,2026-12-06 22:32,https://veritahire.com/j/116806528
+Security Officer Campus Safety,Allied Universal,"Kansas City, MO",False,full_time,$19.00 PER HOUR,2026-12-06,2026-12-06 22:32,https://veritahire.com/j/116806524
+Grow Your Own Instructional Support Apprentice (Part Time),Kansas City Public Schools,"Kansas City, MO",False,full_time,$15 Per Hour,2026-12-06,2026-12-06 22:07,https://veritahire.com/j/116768863
+"DRIVE Leadership Development Program Milford, Ohio",Jeff Wyler Automotive Family,OH,False,full_time,"$70,000 Annually",2026-12-06,2026-12-06 22:01,https://veritahire.com/j/116756059
+"Custodian, 3rd Shift, GRCC Main Campus",Grand Rapids Community College,"Grand Rapids, MI",False,full_time,$19.13 per hour,2026-12-06,2026-12-06 21:41,https://veritahire.com/j/116739694
+PT Pharmacy Technician I,Hannaford Supermarkets,"Clifton Park, NY",False,part_time,$16–$21.40/hr,2026-12-06,2026-12-07 01:51,https://veritahire.com/j/116737446
+Warehouse Associate I,HOM Furniture,MN,False,full_time,$17.00-18.00 an hour,2026-12-06,2026-12-06 21:23,https://veritahire.com/j/116725452
+Pharmacy Technician / Pharm Tech Apprenticeship,Walgreens,"West Palm Beach, FL",False,part_time,$17 - $23.25 / Hour,2026-12-06,2026-12-06 21:14,https://veritahire.com/j/116717574
+Meat Cutter Apprentice,Albertsons,"Shoreline, WA",False,part_time,$17.38/hr,2026-12-06,2026-12-06 21:07,https://veritahire.com/j/116710652
+Front End Entry Level,Albertsons,"Kenmore, WA",False,part_time,$16.76–$25.15/hr,2026-12-06,2026-12-06 21:07,https://veritahire.com/j/116710565
+Campus Security Guard,Hamilton County Esc,"Cincinnati, OH",False,full_time,$20 per hour,2026-12-06,2026-12-06 22:03,https://veritahire.com/j/116704211
+Sustainability Specialist I,CR&R Environmental Services,"Beach - Stanton, CA",False,full_time,"$70,304/year",2026-12-06,2026-12-06 20:51,https://veritahire.com/j/116682130
+"Pharmacy Clinical Ambulatory Specialist 1 Cardiology Heart Failure, Ambulatory Pharmacy Services, $10,000 Bonus, FT, 9a-5:30p",Baptist Health,"Miami Lakes, FL",False,full_time,$124924.76 - $162402.19 / year,2026-12-06,2026-12-06 20:50,https://veritahire.com/j/116680141
+Customer Service Rep Trainee (Monday to Friday 7:30am to 4:00pm),Glidewell Dental,"Irvine, CA",False,full_time,$23.00/hr,2026-12-06,2026-12-06 20:19,https://veritahire.com/j/116632214
+Campus Security Agent I (Open & Promotional) (To Establish A List),Desert Sands Unified School District,"La Quinta, CA",False,full_time,$4455 - $5427 per month,2026-12-06,2026-12-06 19:44,https://veritahire.com/j/116568321
+Systems Engineer I,Evergreen Goodwill of Northwest Washington,"Seattle, WA",False,full_time,$72K–$87K,2026-12-06,2026-12-06 19:39,https://veritahire.com/j/116562033
+Echocardiographer - Main Campus and TRAVEL to Practice Offices,Deborah Heart and Lung Center,"Browns Mills, NJ",False,full_time,$38.93/hr,2026-12-06,2026-12-06 19:39,https://veritahire.com/j/116561439
+Sheriff's Deputy Trainee,County of Santa Barbara,"Santa Barbara, CA",False,full_time,$87K–$105K,2026-12-06,2026-12-06 19:26,https://veritahire.com/j/116539117
+Fiscal Operations Specialist I/II,County of Santa Barbara,"Santa Barbara, CA",False,full_time,"$84,416.80 - $101,362.56 Annually",2026-12-06,2026-12-06 19:26,https://veritahire.com/j/116538972
+Police Trainee,City of Pasadena,"Pasadena, CA",False,contract,$42.54/hour,2026-12-06,2026-12-06 19:25,https://veritahire.com/j/116538166
+Police Officer Trainee,City of Westminster,"Westminster, CO",False,full_time,$83K–$123K,2026-12-06,2026-12-06 19:22,https://veritahire.com/j/116535421
+Police Officer Trainee,City of Riverside,"Riverside, CA",False,full_time,$101K,2026-12-06,2026-12-06 19:20,https://veritahire.com/j/116532425
+Incident Management Investigator Specialist I,Constructive Partnerships Unlimited,NY,False,full_time,$23.07 - $23.07,2026-12-06,2026-12-06 19:20,https://veritahire.com/j/116532160
+Maintenance Technician 1,BlueStar Resort & Golf,CA,False,full_time,$22 per hour,2026-12-06,2026-12-06 19:18,https://veritahire.com/j/116527941
+TABLE GAMES DEALER TRAINEE - VR,Mesquite Entertainment,"Mesquite, NV",False,,$12/hr,2026-12-06,2026-12-06 23:42,https://veritahire.com/j/116865799
+Field Service Engineer 1/Des Moines IA,BD,IA,False,,$28.20–$45.10/hr,2026-12-06,2026-12-06 23:22,https://veritahire.com/j/116841075
+Electrical Engineer I,"Loram Maintenance of Way, Inc.","Hamel, MN",False,,"The pay range for this position is between $70,200-$105,300",2026-12-06,2026-12-06 23:12,https://veritahire.com/j/116838826
+Trainee,"Coca-cola Bottling Company United, Inc.","Savannah Delivery Driver, SC",False,,$47K,2026-12-06,2026-12-06 22:41,https://veritahire.com/j/116816279
+Controls Engineers- junior level,Intralox,DC,False,,$68K–$188K,2026-12-06,2026-12-06 22:08,https://veritahire.com/j/116770570
+"Entry level Honda Technician, Colerain Honda",Jeff Wyler Automotive Family,OH,False,,$14.00 - $16.00 per hour,2026-12-06,2026-12-06 22:01,https://veritahire.com/j/116756163
+Safety Specialist (Entry Level),Goodfellow Bros.,"Boise, ID",False,,$75K–$90K,2026-12-06,2026-12-06 21:25,https://veritahire.com/j/116726182
+Project Engineer (Entry Level),Goodfellow Bros.,"Kapolei, HI",False,,$76K–$86K,2026-12-06,2026-12-06 21:25,https://veritahire.com/j/116726181
+Project Engineer (Entry Level) (Hawaii Drilling & Pump Service),Goodfellow Bros.,"Kapolei, HI",False,,$76K–$86K,2026-12-06,2026-12-06 21:25,https://veritahire.com/j/116726172
+Nurse Assistant Trainee Program,Generations Healthcare,"Lakeside, CA",False,,$16.90/hr,2026-12-06,2026-12-06 20:48,https://veritahire.com/j/116670041
+Controls Technician I - 2nd Shift,Florida Crystals (ASR Group),"Buffalo, NY",False,,$32-54/hour,2026-12-06,2026-12-06 20:26,https://veritahire.com/j/116645604
+Controls Technician I - 3rd Shift,Florida Crystals (ASR Group),"Buffalo, NY",False,,$32-54/hour,2026-12-06,2026-12-06 20:26,https://veritahire.com/j/116645586
+Sterile Proc Tech Apprentice Prog,Foundation Health Partners,"Fairbanks, AK",False,,$20 hourly,2026-12-06,2026-12-06 20:09,https://veritahire.com/j/116617560
+SHERIFF'S OFFICE - DETENTION OFFICER TRAINEE,El Paso County,"El Paso, TX",False,,$49K,2026-12-06,2026-12-06 19:28,https://veritahire.com/j/116544511
+Cost Analyst I/II,County of Santa Barbara,"Santa Barbara, CA",False,,"$ 99,238.88 - $ 119,444.00 Annually",2026-12-06,2026-12-06 19:26,https://veritahire.com/j/116538849
+Permit Technician I,City of Pasadena,"Pasadena, CA",False,,$64K,2026-12-06,2026-12-06 19:25,https://veritahire.com/j/116538142
+Police Officer Trainee,"City of Portsmouth, Virginia","Portsmouth, VA",False,,$58K,2026-12-06,2026-12-06 19:24,https://veritahire.com/j/116537753
+Benefit Programs Specialist I,"City of Portsmouth, Virginia","Portsmouth, VA",False,,$25.85–$31.99/hr,2026-12-06,2026-12-06 19:24,https://veritahire.com/j/116537514
+Public Safety Dispatcher (Trainee),City of Santa Barbara,"Santa Barbara, CA",False,,"$82,558 - $95,666 Annually",2026-12-06,2026-12-06 19:21,https://veritahire.com/j/116534126
+Police Officer - Academy Graduate,City of Santa Barbara,"Santa Barbara, CA",False,,$121K–$147K,2026-12-06,2026-12-06 19:21,https://veritahire.com/j/116534096
+Public Safety Dispatcher Trainee,City of Riverside,"Riverside, CA",False,,$67K–$81K,2026-12-06,2026-12-06 19:20,https://veritahire.com/j/116532470
+"Associate Designer, Design Engineering",Jr Automation,"Michigan City, IN",False,full_time,,2026-12-06,2026-12-06 23:33,https://veritahire.com/j/116858055
+Apprentice,Jr Automation,"Albuquerque, NM",False,full_time,,2026-12-06,2026-12-06 23:33,https://veritahire.com/j/116857974
+Learning Center Junior Instructor,Massanutten Resort,"McGaheysville, VA",False,part_time,,2026-12-06,2026-12-06 23:28,https://veritahire.com/j/116851512
+Management Trainee,Cintas,FL,False,full_time,,2026-12-06,2026-12-06 23:28,https://veritahire.com/j/116851486
+"Junior Mortgage Loan Officer (Full Time) - South Harvard, Tulsa",Prosperity Bank,"Tulsa, OK",False,full_time,,2026-12-06,2026-12-06 23:26,https://veritahire.com/j/116847478
+Credit Analyst I (Full Time) - SB Greenway Plaza,Prosperity Bank,"Houston, TX",False,full_time,,2026-12-06,2026-12-06 23:26,https://veritahire.com/j/116847475
+Aide - Special Education-M L KING JR LEADERSHIP AND LANGUAGE ACADEMY,Little Rock School District,"Little Rock, AR",False,full_time,,2026-12-06,2026-12-06 23:06,https://veritahire.com/j/116838670
+Associate Product Engineer,Lanco Group of Companies,"Hazel Crest, IL",False,full_time,,2026-12-06,2026-12-06 22:40,https://veritahire.com/j/116814008
+Sushi Trainee,Wegmans,"Brooklyn, NY",False,part_time,,2026-12-06,2026-12-06 22:14,https://veritahire.com/j/116772296
+Engineer (Winter 2026/Spring 2027 Graduates),Clark Construction Group,"Atlanta, GA",False,full_time,,2026-12-06,2026-12-06 22:02,https://veritahire.com/j/116759046
+Safety Coordinator (Winter 2026/Spring 2027 Graduates),Clark Construction Group,"Kansas City, MO",False,full_time,,2026-12-06,2026-12-06 22:02,https://veritahire.com/j/116759029
+Field Engineer I HAC,Comfort Systems USA,"Houston, TX",False,full_time,,2026-12-06,2026-12-06 22:02,https://veritahire.com/j/116758177
+"Patient Care Technician I, Night, PCU, AVH, Full Time",Highmark Health,"Natrona Heights, PA",False,full_time,,2026-12-06,2026-12-06 21:49,https://veritahire.com/j/116745348
+"Patient Care Technician I, AVH, ARU, Part Time",Highmark Health,"Natrona Heights, PA",False,part_time,,2026-12-06,2026-12-06 21:49,https://veritahire.com/j/116745347
+"Patient Care Technician I, ARU, AVH, Full Time",Highmark Health,"Natrona Heights, PA",False,full_time,,2026-12-06,2026-12-06 21:49,https://veritahire.com/j/116745346
+Proposal Support Analyst I,HX5,"Fort Walton Beach, Florida, FL",False,full_time,,2026-12-06,2026-12-06 21:21,https://veritahire.com/j/116725078
+"IT Field Engineer I - Atlanta, GA",VC3,"Atlanta, GA",False,full_time,,2026-12-06,2026-12-06 20:54,https://veritahire.com/j/116687184
+"Service Technician 1, Trainee",Transformco,"New Orleans, LA",False,full_time,,2026-12-06,2026-12-06 20:52,https://veritahire.com/j/116685034
+"Service Technician 2, Trainee",Transformco,"New Hyde Park, NY",False,full_time,,2026-12-06,2026-12-06 20:52,https://veritahire.com/j/116685025
+Data Center Logistics Specialist I,Milestone Technologies,Remote (WV),True,contract,,2026-12-06,2026-12-06 20:49,https://veritahire.com/j/116676439
+"Adjunct Faculty, Department of Physical Therapy Erie Campus",Gannon University,"Erie, PA",False,part_time,,2026-12-06,2026-12-06 20:44,https://veritahire.com/j/116671244
+"Administrative Assistant, Speech-Language Pathology Program, Ruskin, FL Campus",Gannon University,"Erie, PA",False,full_time,,2026-12-06,2026-12-06 20:44,https://veritahire.com/j/116671159
+Dental Technician Trainee (Monday to Friday 6:00pm to 2:30am),Glidewell Dental,"Memphis, TN",False,full_time,,2026-12-06,2026-12-06 20:19,https://veritahire.com/j/116632226
+Health Sciences Apprenticeship Liaison,Forsyth Technical Community College,"Winston-Salem, NC",False,part_time,,2026-12-06,2026-12-06 20:08,https://veritahire.com/j/116615313
+"Instructor, Electrical Apprenticeship - Community & Economic Development (EWD)",Forsyth Technical Community College,"Winston-Salem, NC",False,part_time,,2026-12-06,2026-12-06 20:08,https://veritahire.com/j/116615311
+"Telecommunications Operator, Campus Police",Forsyth Technical Community College,"Winston-Salem, NC",False,part_time,,2026-12-06,2026-12-06 20:08,https://veritahire.com/j/116615300
+Band Hourly Adjunct Aide For Ramay and Woodland JR High,Fayetteville Public Schools,"Fayetteville, AR",False,part_time,,2026-12-06,2026-12-06 20:01,https://veritahire.com/j/116595613
+2026/27 Ramay Junior High AVID Tutor,Fayetteville Public Schools,"Fayetteville, AR",False,part_time,,2026-12-06,2026-12-06 20:01,https://veritahire.com/j/116595548
+2026/27 Woodland Jr. High AVID Tutor,Fayetteville Public Schools,"Fayetteville, AR",False,part_time,,2026-12-06,2026-12-06 20:01,https://veritahire.com/j/116595542
+Customer Service Associate I,Family Dollar,"Linwood, PA",False,part_time,,2026-12-06,2026-12-06 19:59,https://veritahire.com/j/116591100
+"Corrections Officer Trainee/School ($5,000 Bonus) - Corrections Department",Escambia County Board of County Commissioners,"Pensacola, FL",False,full_time,,2026-12-06,2026-12-06 19:34,https://veritahire.com/j/116558239
+Junior Groomer,Petco,"Omaha, NE",False,part_time,,2026-12-06,2026-12-06 19:34,https://veritahire.com/j/116557791
+Maintenance Technician I,"Dynamic Manufacturing, Inc.","Melrose Park, IL",False,full_time,,2026-12-06,2026-12-06 19:25,https://veritahire.com/j/116538146
+Business System Specialist I- Enterprise Application- FT- Days,Dhr Health,"Edinburg, TX",False,full_time,,2026-12-06,2026-12-06 19:20,https://veritahire.com/j/116530103
+Hearing Instrument Specialist Apprentice - FT - Days - Hearing Institute,Dhr Health,"Edinburg, TX",False,full_time,,2026-12-06,2026-12-06 19:20,https://veritahire.com/j/116529689
+"Medical Lab Scientist I,- PRN- Lab",Dhr Health,"Edinburg, TX",False,part_time,,2026-12-06,2026-12-06 19:20,https://veritahire.com/j/116526532
+Associate Process Improvement Consultant,Med-metrix,"Remote (Parsippany-Troy Hills, NJ)",True,,,2026-12-06,2026-12-06 23:34,https://veritahire.com/j/116860495
+Maintenance Technician 1 - Americus Nursing Center,Magnolia Manor,"Americus, GA",False,,,2026-12-06,2026-12-06 23:12,https://veritahire.com/j/116838782
+Graduate Practical Nurse (GPN) - Buena Vista,Magnolia Manor,"Buena Vista, GA",False,,,2026-12-06,2026-12-06 23:12,https://veritahire.com/j/116838767
+Maintenance Technician 1 - Richmond Hill,Magnolia Manor,"Richmond Hill, GA",False,,,2026-12-06,2026-12-06 23:11,https://veritahire.com/j/116838731
+Technical Assistance Associate I,Interactive Brokers,"Chicago, IL",False,,,2026-12-06,2026-12-06 23:06,https://veritahire.com/j/116838639
+Institutional Services Associate I,Interactive Brokers,"Chicago, IL",False,,,2026-12-06,2026-12-06 23:06,https://veritahire.com/j/116838611
+API Support Analyst I,Interactive Brokers,"Chicago, IL",False,,,2026-12-06,2026-12-06 23:06,https://veritahire.com/j/116838565
+26-27 Bilingual Instructional Assistant (Campus TBD),Longview Independent School District,"Longview, TX",False,,,2026-12-06,2026-12-06 23:06,https://veritahire.com/j/116838383
+26-27 Instructional Assistant (Campus TBD),Longview Independent School District,"Longview, TX",False,,,2026-12-06,2026-12-06 23:06,https://veritahire.com/j/116838378
+26-27 Special Education Teacher (Campus TBD) | *High Need*,Longview Independent School District,"Longview, TX",False,,,2026-12-06,2026-12-06 23:06,https://veritahire.com/j/116838348
+Quality Engineer - Entry Level,Laird Performance Materials,"Newark, DE",False,,,2026-12-06,2026-12-06 22:45,https://veritahire.com/j/116824192
+Entry Level Chemical Operator,Laird Performance Materials,"Dayton, OH",False,,,2026-12-06,2026-12-06 22:45,https://veritahire.com/j/116824120
+2027 Entry Level Supply Chain Direct Hire Opportunities,Laird Performance Materials,"Wilmington, DE",False,,,2026-12-06,2026-12-06 22:45,https://veritahire.com/j/116823779
+TO Librarian Jr. Swing Shift,Koniag Government Services,UT,False,,,2026-12-06,2026-12-06 22:40,https://veritahire.com/j/116815545
+Intel Analyst I,Koniag Government Services,"Redstone Arsenal, AL",False,,,2026-12-06,2026-12-06 22:40,https://veritahire.com/j/116814906
+Tinker Air Force Base Entry Level Writer,Koniag Government Services,OK,False,,,2026-12-06,2026-12-06 22:40,https://veritahire.com/j/116814074
+Electronic Health Record Specialist 1,Kingman Regional Medical Center,"Kingman, AZ",False,,,2026-12-06,2026-12-06 22:24,https://veritahire.com/j/116787857
+Technician 1 (SWC - Operations),Koch Enterprises,"Indianapolis, IN",False,,,2026-12-06,2026-12-06 22:17,https://veritahire.com/j/116773535
+Mechatronics Apprenticeship 2027 - Hammond,Intralox,"Hammond, LA",False,,,2026-12-06,2026-12-06 22:08,https://veritahire.com/j/116770599
+Engineer I,IntraEdge,"Phoenix, AZ",False,,,2026-12-06,2026-12-06 22:06,https://veritahire.com/j/116767680
+Electrical Apprentice,ISC Constructors,"Mont Belvieu, TX",False,,,2026-12-06,2026-12-06 22:06,https://veritahire.com/j/116767227
+Electrical Apprentice | Mission Critical,ISC Constructors,"Conesville, OH",False,,,2026-12-06,2026-12-06 22:06,https://veritahire.com/j/116767198
+Electrical Engineer | Entry Level,ISC Constructors,"Baton Rouge, LA",False,,,2026-12-06,2026-12-06 22:06,https://veritahire.com/j/116767154
+Police Officer Entry Level/Lateral Entry - South,Kalispel Tribe of Indians,"Airway Heights, WA",False,,,2026-12-06,2026-12-06 22:05,https://veritahire.com/j/116766717
+Nissan Entry level technician - Colerain Nissan,Jeff Wyler Automotive Family,OH,False,,,2026-12-06,2026-12-06 22:01,https://veritahire.com/j/116756175
+Facility Technician I,Harkins Theatres,"Scottsdale, AZ",False,,,2026-12-06,2026-12-06 21:34,https://veritahire.com/j/116732142
+Corrugated Sales Trainee,Great Northern Corporation,"Chippewa Falls, WI",False,,,2026-12-06,2026-12-06 21:15,https://veritahire.com/j/116718459
+Junior Environmental Consultant (f/m/d),Arcadis,"Barcelona, CT",False,,,2026-12-06,2026-12-06 21:09,https://veritahire.com/j/116711608
+New Grad LPN and RN in Homecare,Greater New York Nursing Services,"Brooklyn, NY",False,,,2026-12-06,2026-12-06 21:08,https://veritahire.com/j/116710824
+Lebanon City Schools: Substitute Bus Driver/Trainee,Hamilton County Esc,"Cincinnati, OH",False,,,2026-12-06,2026-12-06 22:03,https://veritahire.com/j/116704890
+Guidance Counselor South Campus Grades 1-3,Hamilton County Esc,"Cincinnati, OH",False,,,2026-12-06,2026-12-06 22:02,https://veritahire.com/j/116703169
+EHS Specialist (Entry Level),Grote Industries,"Madison, IN",False,,,2026-12-06,2026-12-06 20:49,https://veritahire.com/j/116677781
+Reliability Test Lab - Technician I,Grote Industries,"Madison, IN",False,,,2026-12-06,2026-12-06 20:49,https://veritahire.com/j/116677655
+Makerspace Student Technician I,Gannon University,"Erie, PA",False,,,2026-12-06,2026-12-06 20:44,https://veritahire.com/j/116671216
+Entry-level Highway Engineer,"Gpi / Greenman-pedersen, Inc.","Albany, NY",False,,,2026-12-06,2026-12-06 20:40,https://veritahire.com/j/116667111
+Entry-level Civil Engineer - Land Development,"Gpi / Greenman-pedersen, Inc.","Albany, NY",False,,,2026-12-06,2026-12-06 20:40,https://veritahire.com/j/116667107
+Bridge Engineer - Junior,"Gpi / Greenman-pedersen, Inc.","Shelton, CT",False,,,2026-12-06,2026-12-06 20:40,https://veritahire.com/j/116666858
+Associate Designer - Women's,Fashion Nova,"Beverly Hills, CA",False,,,2026-12-06,2026-12-06 20:31,https://veritahire.com/j/116652151
+Behavioral Health Associate 1,Acadia Healthcare (Facility Jobs),"Lancaster, SC",False,,,2026-12-06,2026-12-06 20:27,https://veritahire.com/j/116647193
+Graduate Development Program Engineer,Florida Crystals (ASR Group),"Arabi, LA",False,,,2026-12-06,2026-12-06 20:26,https://veritahire.com/j/116645356
+Mechanical Design Engineer I (Junior),"Dynamic Systems, Inc.","Austin, TX",False,,,2026-12-06,2026-12-06 20:16,https://veritahire.com/j/116627701
+Controls Engineer I (Junior),"Dynamic Systems, Inc.","Austin, TX",False,,,2026-12-06,2026-12-06 20:16,https://veritahire.com/j/116627694
+Design Engineer I,"Dynamic Systems, Inc.","Austin, TX",False,,,2026-12-06,2026-12-06 20:16,https://veritahire.com/j/116627687
+Heavy Equipment Technician (Mechanic) Apprentice,EquipmentShare,"St. Louis, MO",False,,,2026-12-06,2026-12-06 20:15,https://veritahire.com/j/116626215
+Customer Support Specialist I,EquipmentShare,"Columbia, MO",False,,,2026-12-06,2026-12-06 20:15,https://veritahire.com/j/116625835
+Security Officer Trainee/Security Officer,Foundation Health Partners,"Fairbanks, AK",False,,,2026-12-06,2026-12-06 20:09,https://veritahire.com/j/116618319
+New Graduate Fellowship-GP or ER-Absecon Veterinary Hospital,DVM Launch,"Absecon, NJ",False,,,2026-12-06,2026-12-06 19:52,https://veritahire.com/j/116574957
+Associate Systems Engineer (Infrastructure),Farm Bureau Insurance of Michigan,"Lansing, MI",False,,,2026-12-06,2026-12-06 19:45,https://veritahire.com/j/116569177
+Driveline Technician I,Dorman Products,NV,False,,,2026-12-06,2026-12-06 19:31,https://veritahire.com/j/116553997
+Driveline Technician I - Weekend Shift,Dorman Products,VA,False,,,2026-12-06,2026-12-06 19:31,https://veritahire.com/j/116553922
+Driveline Technician I - Day Shift,Dorman Products,VA,False,,,2026-12-06,2026-12-06 19:31,https://veritahire.com/j/116553897
+Engineering Technician 1,Davis H. Elliot Company,"Scott Depot, WV",False,,,2026-12-06,2026-12-06 19:30,https://veritahire.com/j/116551746
+Lineman Trainee,Davis H. Elliot Company,"Corpus Christi, TX",False,,,2026-12-06,2026-12-06 19:30,https://veritahire.com/j/116551666
+Traffic and Lighting Trainee/Technician,Davis H. Elliot Company,"Knoxville, TN",False,,,2026-12-06,2026-12-06 19:30,https://veritahire.com/j/116551638
