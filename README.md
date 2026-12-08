@@ -17,186 +17,159 @@ around 2.9 million live jobs free at [veritahire.com](https://veritahire.com/sea
 Other daily lists: [US Internships and Co-ops](https://github.com/veritahire/us-internships) · [Remote Jobs in the US](https://github.com/veritahire/remote-jobs-us) · [US Nursing Jobs (RN, LPN/LVN, NP, CNA)](https://github.com/veritahire/nursing-jobs-us) · [US Jobs That Post Their Pay](https://github.com/veritahire/jobs-with-pay-us)
 
 <!-- jobs:start -->
-**176 jobs**, updated 2026-12-07. Every one was confirmed on the employer's own career site in the last 3 days.
+**149 jobs**, updated 2026-12-08. Every one was confirmed on the employer's own career site in the last 3 days.
 
 | Role | Employer | Location | Pay (as posted) | Type | Posted | |
 |---|---|---|---|---|---|---|
-| Store Leader Trainee - Full Time | The Aubuchon Company | PA | $50,000 to $55,000 annually | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117015618) |
-| Warehouse Technician I / Shipping & Receiving | Testequity LLC | CA Moorpark - Moorpark, CA | $19.00 - $21.00 Hourly | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117008267) |
-| Junior Accountant | Priority Life Care, LLC | Fort Wayne, IN | $45000 - $55000 / Annual | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117006621) |
-| Transition Special Education Teacher - Significant Disabilities - 1.0 FTE at Community Campus | Sioux Falls School District | Sioux Falls, SD | $53,981 - $60,793 Refer to Salary Schedule | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116996642) |
-| Transition Behavior Facilitator - 0.96875 FTE at Community Campus | Sioux Falls School District | Sioux Falls, SD | $23.62 Per Hour | Part-time | 2026-12-07 | [View](https://veritahire.com/j/116996509) |
-| Transition Community Facilitator - 0.96875 FTE at Community Campus | Sioux Falls School District | Sioux Falls, SD | $23.62 Per Hour | Part-time | 2026-12-07 | [View](https://veritahire.com/j/116996508) |
-| Campus Safety Coordinator - Level 2 | Salt Lake City School District | Salt Lake City, UT | $40,647 Per Year | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116996404) |
-| Field Services Engineer I or II | Omnicell | Baton Rouge, LA | $16.10–$29.90/hr | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116954235) |
-| Dual Language Teacher Apprentice | Lynn Public Schools | Lynn, MA | $24.89 per hour | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116950734) |
-| New Grad RN Resident - Med/Surg & Post-Op Surgery | Cleveland Clinic | Cleveland, OH | $35.50/hr | - | 2026-12-07 | [View](https://veritahire.com/j/116967903) |
-| New Grad RN Resident - Cardiac ICU | Cleveland Clinic | Cleveland, OH | $35.50/hr | - | 2026-12-07 | [View](https://veritahire.com/j/116967879) |
-| New Grad RN Resident - Med/Surg & Neurology/Stroke | Cleveland Clinic | Cleveland, OH | $35.50/hr | - | 2026-12-07 | [View](https://veritahire.com/j/116967850) |
-| Packaging Technician I | Sk Food Group Inc | Reno, NV | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117015712) |
-| QA Technician I | Sk Food Group Inc | Cleveland, TN | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117015696) |
-| Warehouse Technician I | Testequity LLC | TX Houston Concord - Houston, TX | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117008277) |
-| Integrated Supply Specialist I | Testequity LLC | TX Austin - Austin, TX | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117008259) |
-| Service Technician Apprentice | Serra Automotive | Grand Blanc, MI | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117006407) |
-| Body Shop Technician Apprentice | Serra Automotive | Grand Blanc, MI | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117006397) |
-| Teacher: Science-Jr.High | School District of Clay County | Green Cove Springs, FL | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116993446) |
-| Principle Engineer I, Laser | Quasar Medical / Medical Device Manufacturer | CA | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116987124) |
-| Technician I, Process Development | Quasar Medical / Medical Device Manufacturer | CA | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116987123) |
-| Management Trainee | Prudential Overall Supply | Irvine, CA | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116971569) |
-| General Mill Trainee | Pixelle Specialty Solutions | Spring Grove, PA | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116967340) |
-| Nephrologist - Jacksonville, FL / New Graduates & Fellows Welcome | Panoramic Health | Jacksonville, FL | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116954615) |
-| Campus Monitor | Lynn Public Schools | Lynn, MA | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116950701) |
-| Accelerated Leadership Development Program (June 2027) | Nemacolin | Farmington, PA | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116950654) |
-| PT - Faculty (Remote) Graduate Accounting | National American University | Remote (RAPID CITY, SD) | - | Part-time | 2026-12-07 | [View](https://veritahire.com/j/116949840) |
-| Pharmacy Tech Entry Level Part-Time | Meijer Great Lakes LP | Mt Pleasant, MI | - | Part-time | 2026-12-07 | [View](https://veritahire.com/j/116942369) |
-| Registered Pharmacy Technician I Trainee | Mount Nittany Medical Center | State College, PA | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116937560) |
-| Registered Pharmacy Technician I | Mount Nittany Medical Center | State College, PA | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/116937544) |
-| Maintenance Technician I (SugarCreek) | Sugarcreek | Cambridge City, IN | - | - | 2026-12-07 | [View](https://veritahire.com/j/117015776) |
-| Maintenance - Refrigeration Technician I | Sugarcreek | Washington Court House, OH | - | - | 2026-12-07 | [View](https://veritahire.com/j/117015766) |
-| Maintenance Technician 1 (SugarCreek) | Sugarcreek | West Chester, OH | - | - | 2026-12-07 | [View](https://veritahire.com/j/117015758) |
-| Weld Trainee: 3rd shift | Reading Truck | Reading, PA | - | - | 2026-12-07 | [View](https://veritahire.com/j/116989552) |
-| Junior High Social Studies Teacher 50,000 starting salary - negotiable based on experience | Mount Pleasant Public Schools | Mount Pleasant, MI | - | - | 2026-12-07 | [View](https://veritahire.com/j/116933481) |
-| Junior High ELA Teacher - 50,000 starting salary - negotiable based on experience | Mount Pleasant Public Schools | Mount Pleasant, MI | - | - | 2026-12-07 | [View](https://veritahire.com/j/116933476) |
-| Process Engineer I-V | Jr Automation | Hillsboro, OR | $67K–$185K | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116858239) |
-| Claims Referral Specialist I | Liberty Dental Plan | Remote (OK) | $20-$22 per hour | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116838141) |
-| Junior Building Custodian - CTEi | Leominster Public Schools | Leominster, MA | $21.08 - $24.95 Per Hour | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116836503) |
-| Junior Building Custodian - Early Childhood (Multiple Schools) | Leominster Public Schools | Leominster, MA | $21.08 - $24.95 Per Hour | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116836450) |
-| Site Reliability Engineer 1 | Oracle | Nashville, TN | $59,100 to $118,200 per annum | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116817483) |
-| Security Officer Full Time Campus Patrol | Allied Universal | Leawood, KS | $19.50 / Hour | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116806528) |
-| Security Officer Campus Safety | Allied Universal | Kansas City, MO | $19.00 PER HOUR | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116806524) |
-| Grow Your Own Instructional Support Apprentice (Part Time) | Kansas City Public Schools | Kansas City, MO | $15 Per Hour | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116768863) |
-| DRIVE Leadership Development Program Milford, Ohio | Jeff Wyler Automotive Family | OH | $70,000 Annually | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116756059) |
-| Custodian, 3rd Shift, GRCC Main Campus | Grand Rapids Community College | Grand Rapids, MI | $19.13 per hour | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116739694) |
-| PT Pharmacy Technician I | Hannaford Supermarkets | Clifton Park, NY | $16–$21.40/hr | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116737446) |
-| Warehouse Associate I | HOM Furniture | MN | $17.00-18.00 an hour | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116725452) |
-| Pharmacy Technician / Pharm Tech Apprenticeship | Walgreens | West Palm Beach, FL | $17 - $23.25 / Hour | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116717574) |
-| Meat Cutter Apprentice | Albertsons | Shoreline, WA | $17.38/hr | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116710652) |
-| Front End Entry Level | Albertsons | Kenmore, WA | $16.76–$25.15/hr | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116710565) |
-| Campus Security Guard | Hamilton County Esc | Cincinnati, OH | $20 per hour | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116704211) |
-| Sustainability Specialist I | CR&R Environmental Services | Beach - Stanton, CA | $70,304/year | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116682130) |
-| Pharmacy Clinical Ambulatory Specialist 1 Cardiology Heart Failure, Ambulatory Pharmacy Services, $10,000 Bonus, FT, 9a-5:30p | Baptist Health | Miami Lakes, FL | $124924.76 - $162402.19 / year | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116680141) |
-| Customer Service Rep Trainee (Monday to Friday 7:30am to 4:00pm) | Glidewell Dental | Irvine, CA | $23.00/hr | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116632214) |
-| Campus Security Agent I (Open & Promotional) (To Establish A List) | Desert Sands Unified School District | La Quinta, CA | $4455 - $5427 per month | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116568321) |
-| Systems Engineer I | Evergreen Goodwill of Northwest Washington | Seattle, WA | $72K–$87K | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116562033) |
-| Echocardiographer - Main Campus and TRAVEL to Practice Offices | Deborah Heart and Lung Center | Browns Mills, NJ | $38.93/hr | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116561439) |
-| Sheriff's Deputy Trainee | County of Santa Barbara | Santa Barbara, CA | $87K–$105K | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116539117) |
-| Fiscal Operations Specialist I/II | County of Santa Barbara | Santa Barbara, CA | $84,416.80 - $101,362.56 Annually | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116538972) |
-| Police Trainee | City of Pasadena | Pasadena, CA | $42.54/hour | Contract | 2026-12-06 | [View](https://veritahire.com/j/116538166) |
-| Police Officer Trainee | City of Westminster | Westminster, CO | $83K–$123K | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116535421) |
-| Police Officer Trainee | City of Riverside | Riverside, CA | $101K | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116532425) |
-| Incident Management Investigator Specialist I | Constructive Partnerships Unlimited | NY | $23.07 - $23.07 | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116532160) |
-| Maintenance Technician 1 | BlueStar Resort & Golf | CA | $22 per hour | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116527941) |
-| TABLE GAMES DEALER TRAINEE - VR | Mesquite Entertainment | Mesquite, NV | $12/hr | - | 2026-12-06 | [View](https://veritahire.com/j/116865799) |
-| Field Service Engineer 1/Des Moines IA | BD | IA | $28.20–$45.10/hr | - | 2026-12-06 | [View](https://veritahire.com/j/116841075) |
-| Electrical Engineer I | Loram Maintenance of Way, Inc. | Hamel, MN | The pay range for this position is between $70,200-$105,300 | - | 2026-12-06 | [View](https://veritahire.com/j/116838826) |
-| Trainee | Coca-cola Bottling Company United, Inc. | Savannah Delivery Driver, SC | $47K | - | 2026-12-06 | [View](https://veritahire.com/j/116816279) |
-| Controls Engineers- junior level | Intralox | DC | $68K–$188K | - | 2026-12-06 | [View](https://veritahire.com/j/116770570) |
-| Entry level Honda Technician, Colerain Honda | Jeff Wyler Automotive Family | OH | $14.00 - $16.00 per hour | - | 2026-12-06 | [View](https://veritahire.com/j/116756163) |
-| Safety Specialist (Entry Level) | Goodfellow Bros. | Boise, ID | $75K–$90K | - | 2026-12-06 | [View](https://veritahire.com/j/116726182) |
-| Project Engineer (Entry Level) | Goodfellow Bros. | Kapolei, HI | $76K–$86K | - | 2026-12-06 | [View](https://veritahire.com/j/116726181) |
-| Project Engineer (Entry Level) (Hawaii Drilling & Pump Service) | Goodfellow Bros. | Kapolei, HI | $76K–$86K | - | 2026-12-06 | [View](https://veritahire.com/j/116726172) |
-| Nurse Assistant Trainee Program | Generations Healthcare | Lakeside, CA | $16.90/hr | - | 2026-12-06 | [View](https://veritahire.com/j/116670041) |
-| Controls Technician I - 2nd Shift | Florida Crystals (ASR Group) | Buffalo, NY | $32-54/hour | - | 2026-12-06 | [View](https://veritahire.com/j/116645604) |
-| Controls Technician I - 3rd Shift | Florida Crystals (ASR Group) | Buffalo, NY | $32-54/hour | - | 2026-12-06 | [View](https://veritahire.com/j/116645586) |
-| Sterile Proc Tech Apprentice Prog | Foundation Health Partners | Fairbanks, AK | $20 hourly | - | 2026-12-06 | [View](https://veritahire.com/j/116617560) |
-| SHERIFF'S OFFICE - DETENTION OFFICER TRAINEE | El Paso County | El Paso, TX | $49K | - | 2026-12-06 | [View](https://veritahire.com/j/116544511) |
-| Cost Analyst I/II | County of Santa Barbara | Santa Barbara, CA | $ 99,238.88 - $ 119,444.00 Annually | - | 2026-12-06 | [View](https://veritahire.com/j/116538849) |
-| Permit Technician I | City of Pasadena | Pasadena, CA | $64K | - | 2026-12-06 | [View](https://veritahire.com/j/116538142) |
-| Police Officer Trainee | City of Portsmouth, Virginia | Portsmouth, VA | $58K | - | 2026-12-06 | [View](https://veritahire.com/j/116537753) |
-| Benefit Programs Specialist I | City of Portsmouth, Virginia | Portsmouth, VA | $25.85–$31.99/hr | - | 2026-12-06 | [View](https://veritahire.com/j/116537514) |
-| Public Safety Dispatcher (Trainee) | City of Santa Barbara | Santa Barbara, CA | $82,558 - $95,666 Annually | - | 2026-12-06 | [View](https://veritahire.com/j/116534126) |
-| Police Officer - Academy Graduate | City of Santa Barbara | Santa Barbara, CA | $121K–$147K | - | 2026-12-06 | [View](https://veritahire.com/j/116534096) |
-| Public Safety Dispatcher Trainee | City of Riverside | Riverside, CA | $67K–$81K | - | 2026-12-06 | [View](https://veritahire.com/j/116532470) |
-| Associate Designer, Design Engineering | Jr Automation | Michigan City, IN | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116858055) |
-| Apprentice | Jr Automation | Albuquerque, NM | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116857974) |
-| Learning Center Junior Instructor | Massanutten Resort | McGaheysville, VA | - | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116851512) |
-| Management Trainee | Cintas | FL | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116851486) |
-| Junior Mortgage Loan Officer (Full Time) - South Harvard, Tulsa | Prosperity Bank | Tulsa, OK | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116847478) |
-| Credit Analyst I (Full Time) - SB Greenway Plaza | Prosperity Bank | Houston, TX | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116847475) |
-| Aide - Special Education-M L KING JR LEADERSHIP AND LANGUAGE ACADEMY | Little Rock School District | Little Rock, AR | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116838670) |
-| Associate Product Engineer | Lanco Group of Companies | Hazel Crest, IL | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116814008) |
-| Sushi Trainee | Wegmans | Brooklyn, NY | - | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116772296) |
-| Engineer (Winter 2026/Spring 2027 Graduates) | Clark Construction Group | Atlanta, GA | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116759046) |
-| Safety Coordinator (Winter 2026/Spring 2027 Graduates) | Clark Construction Group | Kansas City, MO | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116759029) |
-| Field Engineer I HAC | Comfort Systems USA | Houston, TX | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116758177) |
-| Patient Care Technician I, Night, PCU, AVH, Full Time | Highmark Health | Natrona Heights, PA | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116745348) |
-| Patient Care Technician I, AVH, ARU, Part Time | Highmark Health | Natrona Heights, PA | - | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116745347) |
-| Patient Care Technician I, ARU, AVH, Full Time | Highmark Health | Natrona Heights, PA | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116745346) |
-| Proposal Support Analyst I | HX5 | Fort Walton Beach, Florida, FL | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116725078) |
-| IT Field Engineer I - Atlanta, GA | VC3 | Atlanta, GA | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116687184) |
-| Service Technician 1, Trainee | Transformco | New Orleans, LA | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116685034) |
-| Service Technician 2, Trainee | Transformco | New Hyde Park, NY | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116685025) |
-| Data Center Logistics Specialist I | Milestone Technologies | Remote (WV) | - | Contract | 2026-12-06 | [View](https://veritahire.com/j/116676439) |
-| Adjunct Faculty, Department of Physical Therapy Erie Campus | Gannon University | Erie, PA | - | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116671244) |
-| Administrative Assistant, Speech-Language Pathology Program, Ruskin, FL Campus | Gannon University | Erie, PA | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116671159) |
-| Dental Technician Trainee (Monday to Friday 6:00pm to 2:30am) | Glidewell Dental | Memphis, TN | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116632226) |
-| Health Sciences Apprenticeship Liaison | Forsyth Technical Community College | Winston-Salem, NC | - | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116615313) |
-| Instructor, Electrical Apprenticeship - Community & Economic Development (EWD) | Forsyth Technical Community College | Winston-Salem, NC | - | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116615311) |
-| Telecommunications Operator, Campus Police | Forsyth Technical Community College | Winston-Salem, NC | - | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116615300) |
-| Band Hourly Adjunct Aide For Ramay and Woodland JR High | Fayetteville Public Schools | Fayetteville, AR | - | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116595613) |
-| 2026/27 Ramay Junior High AVID Tutor | Fayetteville Public Schools | Fayetteville, AR | - | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116595548) |
-| 2026/27 Woodland Jr. High AVID Tutor | Fayetteville Public Schools | Fayetteville, AR | - | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116595542) |
-| Customer Service Associate I | Family Dollar | Linwood, PA | - | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116591100) |
-| Corrections Officer Trainee/School ($5,000 Bonus) - Corrections Department | Escambia County Board of County Commissioners | Pensacola, FL | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116558239) |
-| Junior Groomer | Petco | Omaha, NE | - | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116557791) |
-| Maintenance Technician I | Dynamic Manufacturing, Inc. | Melrose Park, IL | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116538146) |
-| Business System Specialist I- Enterprise Application- FT- Days | Dhr Health | Edinburg, TX | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116530103) |
-| Hearing Instrument Specialist Apprentice - FT - Days - Hearing Institute | Dhr Health | Edinburg, TX | - | Full-time | 2026-12-06 | [View](https://veritahire.com/j/116529689) |
-| Medical Lab Scientist I,- PRN- Lab | Dhr Health | Edinburg, TX | - | Part-time | 2026-12-06 | [View](https://veritahire.com/j/116526532) |
-| Associate Process Improvement Consultant | Med-metrix | Remote (Parsippany-Troy Hills, NJ) | - | - | 2026-12-06 | [View](https://veritahire.com/j/116860495) |
-| Maintenance Technician 1 - Americus Nursing Center | Magnolia Manor | Americus, GA | - | - | 2026-12-06 | [View](https://veritahire.com/j/116838782) |
-| Graduate Practical Nurse (GPN) - Buena Vista | Magnolia Manor | Buena Vista, GA | - | - | 2026-12-06 | [View](https://veritahire.com/j/116838767) |
-| Maintenance Technician 1 - Richmond Hill | Magnolia Manor | Richmond Hill, GA | - | - | 2026-12-06 | [View](https://veritahire.com/j/116838731) |
-| Technical Assistance Associate I | Interactive Brokers | Chicago, IL | - | - | 2026-12-06 | [View](https://veritahire.com/j/116838639) |
-| Institutional Services Associate I | Interactive Brokers | Chicago, IL | - | - | 2026-12-06 | [View](https://veritahire.com/j/116838611) |
-| API Support Analyst I | Interactive Brokers | Chicago, IL | - | - | 2026-12-06 | [View](https://veritahire.com/j/116838565) |
-| 26-27 Bilingual Instructional Assistant (Campus TBD) | Longview Independent School District | Longview, TX | - | - | 2026-12-06 | [View](https://veritahire.com/j/116838383) |
-| 26-27 Instructional Assistant (Campus TBD) | Longview Independent School District | Longview, TX | - | - | 2026-12-06 | [View](https://veritahire.com/j/116838378) |
-| 26-27 Special Education Teacher (Campus TBD) / *High Need* | Longview Independent School District | Longview, TX | - | - | 2026-12-06 | [View](https://veritahire.com/j/116838348) |
-| Quality Engineer - Entry Level | Laird Performance Materials | Newark, DE | - | - | 2026-12-06 | [View](https://veritahire.com/j/116824192) |
-| Entry Level Chemical Operator | Laird Performance Materials | Dayton, OH | - | - | 2026-12-06 | [View](https://veritahire.com/j/116824120) |
-| 2027 Entry Level Supply Chain Direct Hire Opportunities | Laird Performance Materials | Wilmington, DE | - | - | 2026-12-06 | [View](https://veritahire.com/j/116823779) |
-| TO Librarian Jr. Swing Shift | Koniag Government Services | UT | - | - | 2026-12-06 | [View](https://veritahire.com/j/116815545) |
-| Intel Analyst I | Koniag Government Services | Redstone Arsenal, AL | - | - | 2026-12-06 | [View](https://veritahire.com/j/116814906) |
-| Tinker Air Force Base Entry Level Writer | Koniag Government Services | OK | - | - | 2026-12-06 | [View](https://veritahire.com/j/116814074) |
-| Electronic Health Record Specialist 1 | Kingman Regional Medical Center | Kingman, AZ | - | - | 2026-12-06 | [View](https://veritahire.com/j/116787857) |
-| Technician 1 (SWC - Operations) | Koch Enterprises | Indianapolis, IN | - | - | 2026-12-06 | [View](https://veritahire.com/j/116773535) |
-| Mechatronics Apprenticeship 2027 - Hammond | Intralox | Hammond, LA | - | - | 2026-12-06 | [View](https://veritahire.com/j/116770599) |
-| Engineer I | IntraEdge | Phoenix, AZ | - | - | 2026-12-06 | [View](https://veritahire.com/j/116767680) |
-| Electrical Apprentice | ISC Constructors | Mont Belvieu, TX | - | - | 2026-12-06 | [View](https://veritahire.com/j/116767227) |
-| Electrical Apprentice / Mission Critical | ISC Constructors | Conesville, OH | - | - | 2026-12-06 | [View](https://veritahire.com/j/116767198) |
-| Electrical Engineer / Entry Level | ISC Constructors | Baton Rouge, LA | - | - | 2026-12-06 | [View](https://veritahire.com/j/116767154) |
-| Police Officer Entry Level/Lateral Entry - South | Kalispel Tribe of Indians | Airway Heights, WA | - | - | 2026-12-06 | [View](https://veritahire.com/j/116766717) |
-| Nissan Entry level technician - Colerain Nissan | Jeff Wyler Automotive Family | OH | - | - | 2026-12-06 | [View](https://veritahire.com/j/116756175) |
-| Facility Technician I | Harkins Theatres | Scottsdale, AZ | - | - | 2026-12-06 | [View](https://veritahire.com/j/116732142) |
-| Corrugated Sales Trainee | Great Northern Corporation | Chippewa Falls, WI | - | - | 2026-12-06 | [View](https://veritahire.com/j/116718459) |
-| Junior Environmental Consultant (f/m/d) | Arcadis | Barcelona, CT | - | - | 2026-12-06 | [View](https://veritahire.com/j/116711608) |
-| New Grad LPN and RN in Homecare | Greater New York Nursing Services | Brooklyn, NY | - | - | 2026-12-06 | [View](https://veritahire.com/j/116710824) |
-| Lebanon City Schools: Substitute Bus Driver/Trainee | Hamilton County Esc | Cincinnati, OH | - | - | 2026-12-06 | [View](https://veritahire.com/j/116704890) |
-| Guidance Counselor South Campus Grades 1-3 | Hamilton County Esc | Cincinnati, OH | - | - | 2026-12-06 | [View](https://veritahire.com/j/116703169) |
-| EHS Specialist (Entry Level) | Grote Industries | Madison, IN | - | - | 2026-12-06 | [View](https://veritahire.com/j/116677781) |
-| Reliability Test Lab - Technician I | Grote Industries | Madison, IN | - | - | 2026-12-06 | [View](https://veritahire.com/j/116677655) |
-| Makerspace Student Technician I | Gannon University | Erie, PA | - | - | 2026-12-06 | [View](https://veritahire.com/j/116671216) |
-| Entry-level Highway Engineer | Gpi / Greenman-pedersen, Inc. | Albany, NY | - | - | 2026-12-06 | [View](https://veritahire.com/j/116667111) |
-| Entry-level Civil Engineer - Land Development | Gpi / Greenman-pedersen, Inc. | Albany, NY | - | - | 2026-12-06 | [View](https://veritahire.com/j/116667107) |
-| Bridge Engineer - Junior | Gpi / Greenman-pedersen, Inc. | Shelton, CT | - | - | 2026-12-06 | [View](https://veritahire.com/j/116666858) |
-| Associate Designer - Women's | Fashion Nova | Beverly Hills, CA | - | - | 2026-12-06 | [View](https://veritahire.com/j/116652151) |
-| Behavioral Health Associate 1 | Acadia Healthcare (Facility Jobs) | Lancaster, SC | - | - | 2026-12-06 | [View](https://veritahire.com/j/116647193) |
-| Graduate Development Program Engineer | Florida Crystals (ASR Group) | Arabi, LA | - | - | 2026-12-06 | [View](https://veritahire.com/j/116645356) |
-| Mechanical Design Engineer I (Junior) | Dynamic Systems, Inc. | Austin, TX | - | - | 2026-12-06 | [View](https://veritahire.com/j/116627701) |
-| Controls Engineer I (Junior) | Dynamic Systems, Inc. | Austin, TX | - | - | 2026-12-06 | [View](https://veritahire.com/j/116627694) |
-| Design Engineer I | Dynamic Systems, Inc. | Austin, TX | - | - | 2026-12-06 | [View](https://veritahire.com/j/116627687) |
-| Heavy Equipment Technician (Mechanic) Apprentice | EquipmentShare | St. Louis, MO | - | - | 2026-12-06 | [View](https://veritahire.com/j/116626215) |
-| Customer Support Specialist I | EquipmentShare | Columbia, MO | - | - | 2026-12-06 | [View](https://veritahire.com/j/116625835) |
-| Security Officer Trainee/Security Officer | Foundation Health Partners | Fairbanks, AK | - | - | 2026-12-06 | [View](https://veritahire.com/j/116618319) |
-| New Graduate Fellowship-GP or ER-Absecon Veterinary Hospital | DVM Launch | Absecon, NJ | - | - | 2026-12-06 | [View](https://veritahire.com/j/116574957) |
-| Associate Systems Engineer (Infrastructure) | Farm Bureau Insurance of Michigan | Lansing, MI | - | - | 2026-12-06 | [View](https://veritahire.com/j/116569177) |
-| Driveline Technician I | Dorman Products | NV | - | - | 2026-12-06 | [View](https://veritahire.com/j/116553997) |
-| Driveline Technician I - Weekend Shift | Dorman Products | VA | - | - | 2026-12-06 | [View](https://veritahire.com/j/116553922) |
-| Driveline Technician I - Day Shift | Dorman Products | VA | - | - | 2026-12-06 | [View](https://veritahire.com/j/116553897) |
-| Engineering Technician 1 | Davis H. Elliot Company | Scott Depot, WV | - | - | 2026-12-06 | [View](https://veritahire.com/j/116551746) |
-| Lineman Trainee | Davis H. Elliot Company | Corpus Christi, TX | - | - | 2026-12-06 | [View](https://veritahire.com/j/116551666) |
-| Traffic and Lighting Trainee/Technician | Davis H. Elliot Company | Knoxville, TN | - | - | 2026-12-06 | [View](https://veritahire.com/j/116551638) |
+| Boiler Op Trainee | Stimson Lumber Company | OR | $28.00 - $31.00 Hourly | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118274603) |
+| Meat Cutter Apprentice | Albertsons | Plaistow, NH | $16.25/hr | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118272282) |
+| Front End Entry Level | Albertsons | Monument, CO | $17.50/hr | Part-time | 2026-12-08 | [View](https://veritahire.com/j/118271948) |
+| Quality Control Engineer I | Manpower | Imperial, PA | $25.18/hr | Contract | 2026-12-08 | [View](https://veritahire.com/j/118271102) |
+| Graduate Admission Counselor - Heller College of Business | Roosevelt University | Chicago, IL | $52K–$54K | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118270100) |
+| Quality Assurance Technician I | Richelieu Foods | Beaver Dam - BEAVER DAM, WI | $21.00 - $21.00 Hourly | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118254748) |
+| Quality Assurance Technician I-1st shift | Richelieu Foods | Beaver Dam - BEAVER DAM, WI | $21.00 - $21.00 Hourly | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118254148) |
+| Facilities Technician I | Richelieu Foods | WL - WHEELING, IL | $25.00 - $31.00 Hourly | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118253934) |
+| Campus President (65966) | Uei College | California Stockton UEI - Stockton, CA | $120,000.00 - $145,000.00 Salary/year | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118205863) |
+| Campus President (65692) | Uei College | California Gardena UEI - Gardena, CA | $125,000.00 - $150,000.00 Salary/year | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118205893) |
+| Junior Analyst - AI Solutions, Learning & Development | StepStone Group | CA | $30.00/Hour | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118145619) |
+| Junior Analyst - AI Solutions, R&D & Coding | StepStone Group | CA | $30.00/Hour | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118145622) |
+| Junior Analyst - Client Services | StepStone Group | OH | $22 / hour | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118145625) |
+| NAP Process Engineer 1 | Rae Corporation | Legal Address - PRYOR, OK | $70,000.00 - $85,000.00 | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118145402) |
+| Product Design Engineer 1 | Rae Corporation | Legal Address - PRYOR, OK | $70,000.00 - $85,000.00 Salary/year | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118145346) |
+| Supply Chain Procurement Specialist 1 OR 2 | Northrop Grumman | UT | $51K–$76K | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118141576) |
+| 2026 Associate Systems Engineer - Dulles VA (AHT) | Northrop Grumman | VA | $76K–$114K | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118141529) |
+| Facilities Maintenance Technician I | San Diego Humane Society | All Campuses - San Diego, CA | $24.20 - $26.92 Hourly | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118141104) |
+| Auto Claims Adjuster Trainee | Safety Insurance | Safety Insurance Main Office - Boston, MA | $50,000.00 - $55,000.00 Salary/year | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118141069) |
+| Store Sales Associate I | The Salvation Army Western Division | Olathe, KS | $13.75/hr | Part-time | 2026-12-08 | [View](https://veritahire.com/j/118139129) |
+| Maintenance Worker (Entry Level) | The Salvation Army Western Division | CHICAGO, IL | $19–$20/hr | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118138965) |
+| Crisis Specialist I | Solari | AZ | $22.12–$24.45/hr | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118138593) |
+| Crisis Specialist I - NM | Solari | NM | $22.12–$24.45/hr | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118138714) |
+| New Grad Physical Therapy Rotator Program | Lee Health | Fort Myers, FL | $76K–$124K | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118137819) |
+| Granite Install Apprentice | Sims-lohman Fine Kitchens and Granite | Cincinnati (Corporate), OH | $24/hr | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118135632) |
+| Athletic Trainer- Colorado Christian University | Resurgens Orthopaedics | Golden, CO | $58K | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118132711) |
+| Analyst I Business Process Transactions | DXC Technology | Lansing, MI | $37K–$68K | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118125756) |
+| Fixed Income Research Analyst I | First Citizens Bank | Boston, MA | $80K | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118124713) |
+| Animal Care Technician 1 | Taconic Biosciences | Germantown, NY | $20 per hour | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118120529) |
+| Part-Time Maintenance Technician I (West Village Apartments) | Winncompanies | Buffalo, NY | $18.00 - $20.00 per hour | Part-time | 2026-12-08 | [View](https://veritahire.com/j/118120473) |
+| Customer Service / Recruiter Assistant / Part-Time / Entry Level / Covington, KY $17-$18/hr | Princeton City Schools | Covington, KY | $17-$18/hour | Part-time | 2026-12-08 | [View](https://veritahire.com/j/118115050) |
+| Maintenance Technician I | Nisqually Indian Tribe | Olympia, WA | $20.05 per hour | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118111525) |
+| Environmental Services Technician 1 | Sutter Health | Modesto, CA | $25.03 to $35.03 / hour | Part-time | 2026-12-08 | [View](https://veritahire.com/j/118111198) |
+| Environmental Services Technician I | Sutter Health | Sacramento, CA | $27.53 to $38.53 / hour | Part-time | 2026-12-08 | [View](https://veritahire.com/j/118110600) |
+| Medical Laboratory Scientist I PRN | AdventHealth | Orlando, FL | $28.97–$53.88/hr | Part-time | 2026-12-08 | [View](https://veritahire.com/j/118094349) |
+| IT Helpdesk Specialist 1 | Somatus | St. Louis, MO | $25.96 to $28.85 per hour | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118083564) |
+| Occupational Therapist (OT), Inpatient Rehabilitation, New Grad Opportunity - Adventist HealthCare Clinical Students Only | Adventist Healthcare | Rockville, MD | $72K–$108K | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118074280) |
+| Physical Therapist (PT), Outpatient Rehabilitation, New Grad Opportunity - Adventist HealthCare Clinical Students Only | Adventist Healthcare | Rockville, MD | $35–$108K | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118074285) |
+| Automotive Technician - Entry Level Lube Technician | Northtown Automotive Companies | Northtown Hyundai - Amherst, NY | $18.50 - $20.00 Hourly | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118046967) |
+| Driver Trainee (Dock) | Estes Express Lines | South Boston, VA | $26.00 - $29.00 / hour | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118046539) |
+| Applications Analyst I | New York Botanical Garden | Bronx, NY | $69K–$75K | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118045998) |
+| UCanGo2 Outreach Specialist I | Oklahoma State Regents For Higher Education | Oklahoma City, OK | $57K | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118020479) |
+| Entry Level Electrical Engineer, Power & Lighting | Barry-wehmiller | Concord, NH | $75K–$90K | Full-time | 2026-12-08 | [View](https://veritahire.com/j/117999969) |
+| Entry Level Structural Engineer | Barry-wehmiller | Fort Worth, TX | $75K–$90K | Full-time | 2026-12-08 | [View](https://veritahire.com/j/117999972) |
+| Pharmacy Technician / Pharm Tech Apprenticeship | Walgreens | Jefferson City, MO | $18–$21.50/hr | - | 2026-12-08 | [View](https://veritahire.com/j/118275154) |
+| Junior Electronic Engineer | Acara Solutions | Irvine, CA | $75K–$80K | - | 2026-12-08 | [View](https://veritahire.com/j/118130288) |
+| Community Health Worker Apprentice | Cleveland Clinic | Cleveland, OH | $18.50 per hour | - | 2026-12-08 | [View](https://veritahire.com/j/118099813) |
+| Cardiac Sonographer Trainee | Cleveland Clinic | Canton, OH | $30/hr | - | 2026-12-08 | [View](https://veritahire.com/j/118099821) |
+| New Grad RN Resident - Stepdown | Cleveland Clinic | Dover, OH | $34.85/hr | - | 2026-12-08 | [View](https://veritahire.com/j/118099668) |
+| Biomedical Technician I | Denver Health | Denver, CO | $25.80 - $37.41 / hr | - | 2026-12-08 | [View](https://veritahire.com/j/118087927) |
+| Chemical Production Technician I | Beckman Coulter Diagnostics | Los Angeles, CA | $25.00 - $27.00 per hour | - | 2026-12-08 | [View](https://veritahire.com/j/117986266) |
+| Cleaning Technician I | The Arc Allegany-steuben | Wellsville, NY | - | Part-time | 2026-12-08 | [View](https://veritahire.com/j/118275433) |
+| ASSISTANT GIRLS VOLLEYBALL COACH (EXTRA-CURRICULAR) UNIVERSITY HIGH SCHOOL | Kanawha County Board of Education | Charleston, WV | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118215507) |
+| Credit Analyst I | Glacier Bancorp | Bozeman, MT | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118148144) |
+| Junior Estimator / Estimating / Pittsburgh, PA / Hybrid Flexibility | Sargent Electric Company | Pittsburgh, PA | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118141308) |
+| Campus Store Leader | Follett Higher Education (retail) | Corpus Christi, TX | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118133095) |
+| Graduate Structural Engineer | Pennoni | Clearwater, FL | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118133058) |
+| Electrical Engineer I | Holden Industries | Green Cove Springs, FL | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118132583) |
+| Quality Engineer I - Mechanical | Astronautics Corporation of America | Oak Creek, WI | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118131533) |
+| Analyst I Infrastructure Services | DXC Technology | Tulsa, OK | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118125711) |
+| Pharmacy/Admixture Technician I | The US Oncology Network | San Antonio, TX | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118125321) |
+| Endoscopy Technician I | Sutter Health | San Jose, CA | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118111227) |
+| GSD Accounting Operations Analyst 1 | The Church of Jesus Christ of Latter-day Saints | Riverton, UT | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118105988) |
+| Associate Financial Advisor | Edward Jones (corporate careers site) | Sioux Falls, SD | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118103388) |
+| Child Autism Support Professional (Entry-Level) | Mosaic Pediatric Therapy | Short Pump, VA | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118099378) |
+| Child Autism Specialist (Entry-Level) | Mosaic Pediatric Therapy | Monroe, NC | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118099322) |
+| University of Florida | Shake Smart | Gainesville, FL | - | Part-time | 2026-12-08 | [View](https://veritahire.com/j/118088405) |
+| University of Florida Inventory Team Member | Shake Smart | Gainesville, FL | - | Part-time | 2026-12-08 | [View](https://veritahire.com/j/118088406) |
+| University of Houston | Shake Smart | Houston, TX | - | Part-time | 2026-12-08 | [View](https://veritahire.com/j/118088407) |
+| Maintenance Technician I - Friendship House FT Worth, TX (9706) | The Salvation Army Texas Division | TX | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118083676) |
+| Construction Technician (Entry-Level) | Ecs Limited | San Antonio, TX | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118082252) |
+| Body Shop Apprentice | Rwc Group | Pendleton, OR | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118046693) |
+| Electrical - Apprentice | Ontivity | Dallas, TX | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118023921) |
+| Facility Custodial Specialist I | Duncan Aviation | Provo, UT | - | Full-time | 2026-12-08 | [View](https://veritahire.com/j/118022664) |
+| Customer Care Representative Trainee | Texas Farm Bureau | Waco, TX | - | - | 2026-12-08 | [View](https://veritahire.com/j/118274716) |
+| Field Customer Care Representative Trainee | Texas Farm Bureau | Hallettsville, TX | - | - | 2026-12-08 | [View](https://veritahire.com/j/118274703) |
+| Apprentice Electrician | Taos Ski Valley, Inc. | Taos Ski Valley, NM | - | - | 2026-12-08 | [View](https://veritahire.com/j/118269620) |
+| Assembly Technician I | Stallion Infrastructure Services | Houston, TX | - | - | 2026-12-08 | [View](https://veritahire.com/j/118143721) |
+| Misc - Assistant Coach - JUNIOR BALLROOM | Jordan School District | West Valley City, UT | - | - | 2026-12-08 | [View](https://veritahire.com/j/118138096) |
+| Engineer I | Auro Hotels | Greenville, SC | - | - | 2026-12-08 | [View](https://veritahire.com/j/118131543) |
+| Technician 1 (Molding) - Shift 3 | Summit Polymers | Elizabethtown, KY | - | - | 2026-12-08 | [View](https://veritahire.com/j/118130357) |
+| Maintenance Technician I (North Mountain Village) | Winncompanies | El Paso, TX | - | - | 2026-12-08 | [View](https://veritahire.com/j/118120472) |
+| Junior High School Volunteer Coach | Rock Island-milan School District #41 | Rock Island, IL | - | - | 2026-12-08 | [View](https://veritahire.com/j/118116588) |
+| Assisant Boys and Girls Track at Washington Junior High | Rock Island-milan School District #41 | Rock Island, IL | - | - | 2026-12-08 | [View](https://veritahire.com/j/118116580) |
+| DevOps Engineer I | Revspring | Nashville, TN | - | - | 2026-12-08 | [View](https://veritahire.com/j/118114246) |
+| Associate Business Systems Analyst | Revspring | Boston, MA | - | - | 2026-12-08 | [View](https://veritahire.com/j/118114215) |
+| Junior Financial Analyst | Revspring | Nashville, TN | - | - | 2026-12-08 | [View](https://veritahire.com/j/118114237) |
+| Customer Experience Specialist I (Call Center) | Rcb Bank | Winfield, KS | - | - | 2026-12-08 | [View](https://veritahire.com/j/118111479) |
+| Apprentice Optician | EssilorLuxottica (LensCrafters) | GA | - | - | 2026-12-08 | [View](https://veritahire.com/j/118105627) |
+| Electrical Apprentice / Helper | Posillico Civil, Inc. | Houston, TX | - | - | 2026-12-08 | [View](https://veritahire.com/j/118079548) |
+| Manufacturing Management Trainee | Oil-dri Corporation of America | Ripley, MS | - | - | 2026-12-08 | [View](https://veritahire.com/j/118066105) |
+| Talent Acquisition Specialist I | Oil-dri Corporation of America | Blue Mountain, MS | - | - | 2026-12-08 | [View](https://veritahire.com/j/118066067) |
+| Jr Process Engineer | Md&a | Houston, TX | - | - | 2026-12-08 | [View](https://veritahire.com/j/118054174) |
+| Junior Varsity Boys Basketball Coach | Saginaw Public School System | Saginaw, MI | - | - | 2026-12-08 | [View](https://veritahire.com/j/118051284) |
+| Traineeprogramm Medical-Marketing-Sales | Sanofi | MA | - | - | 2026-12-08 | [View](https://veritahire.com/j/118047730) |
+| DAS & Small Cell - Technician I | Ontivity | New Braunfels, TX | - | - | 2026-12-08 | [View](https://veritahire.com/j/118023954) |
+| Power - Generator Technician I | Ontivity | West Valley City, UT | - | - | 2026-12-08 | [View](https://veritahire.com/j/118023956) |
+| Assistant Soccer Coach @ Jr High School (26-27) | Poplar Bluff School District | Poplar Bluff, MO | - | - | 2026-12-08 | [View](https://veritahire.com/j/117979392) |
+| Experienced Apprentice Plumber | Kimbel Mechanical Systems Inc. | Spring Hill, KS | - | - | 2026-12-08 | [View](https://veritahire.com/j/117979373) |
+| Associate Attorney | Mccalla Raymer Leibert Pierce, LLC | Philadelphia, PA | - | - | 2026-12-08 | [View](https://veritahire.com/j/117977450) |
+| Associate Attorney, Litigation | Mccalla Raymer Leibert Pierce, LLC | Remote (TX) | - | - | 2026-12-08 | [View](https://veritahire.com/j/117977423) |
+| Associate Attorney, Foreclosure | Mccalla Raymer Leibert Pierce, LLC | FL | - | - | 2026-12-08 | [View](https://veritahire.com/j/117977415) |
+| Engineer I Market Evaluation | Midcontinent Independent System Operator (miso) | Eagan, MN | $71K–$96K | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117959319) |
+| Power System Operations Engineer I | Midcontinent Independent System Operator (miso) | Carmel, IN | $80K–$90K | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117959332) |
+| IT Specialist I | Mesa Natural Gas Solutions | CO - HQ - Loveland, CO | $65,000.00 - $73,000.00 Salary | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117956228) |
+| Shop Apprentice, Service Maintenance | Mesa Natural Gas Solutions | TX - Navasota, TX | $18.00 - $20.00 Hourly | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117956218) |
+| Electronics Technician I / Division 11 / Traffic Services | State of North Carolina | Watauga County, NC | $41K–$72K | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117932293) |
+| GAL Program Specialist I Temporary | State of North Carolina | Surry County, NC | $50K–$76K | Contract | 2026-12-07 | [View](https://veritahire.com/j/117932245) |
+| Business Process Associate Analyst | Salesforce | IN | $69,200 - $76,230 annually | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117908065) |
+| Entry-Level Operations Administrator | Hotel Management and Consulting, Inc. | Overland Park, KS | $18 - $22 / Hourly | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117905726) |
+| Campus Security - Armed | Lewis-palmer School District 38 | Monument, CO | $22.89–$24.71/hr | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117890301) |
+| Patient Access Associate I (PRN) | MedStar Health | Olney, MD | $32.72 /Hr | Part-time | 2026-12-07 | [View](https://veritahire.com/j/117879974) |
+| FT Pharmacy Technician I | Hannaford Supermarkets | Plymouth, NH | $16–$21.40/hr | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117875535) |
+| Technician I Per Diem UCHC NJSP (Multiple Vacancies) | Rutgers University (incl. Rutgers Cancer Institute) | New Brunswick, NJ | $18.45/hr | Part-time | 2026-12-07 | [View](https://veritahire.com/j/117869172) |
+| Early Careers: Associate Consultant - Claims Preparation | Aon's Reinsurance Solutions | Philadelphia, PA | $73,500 to $80,500 annually | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117860554) |
+| Entry-Level Paid Caregiver Training in Port Ludlow and Port Townsend | Kwa (korean Women's Association) | Port Townsend, WA | $23.54 - $27.28 per hour | - | 2026-12-07 | [View](https://veritahire.com/j/117911295) |
+| Field Onboarding Specialist I (Reno, NV, Bilingual, Field Based) | FreedomCare | Reno, NV | $18–$23/hr | - | 2026-12-07 | [View](https://veritahire.com/j/117838940) |
+| Auto Glass Technician Trainee | Safelite | Rochester, NY | $22.95/hr | - | 2026-12-07 | [View](https://veritahire.com/j/117828283) |
+| Technician I Electrode / Rotating Days / C-Shift / 7AM-7PM | Hussmann | Sparks, NV | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117969031) |
+| Manufacturing Engineer I | Pursuit Aero (Paradigm Precision) | Newburyport, MA | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117962610) |
+| Production Associate 1 | Pacific Cheese Co. | Amarillo, TX | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117957103) |
+| Warehouse Associate 1 - 2nd Shift | Pacific Cheese Co. | Amarillo, TX | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117957020) |
+| Field Technician I | MasTec | Hagerstown, MD | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117955677) |
+| Apprentice Electrician - Entry Level | Ies Communications | Grand Island, NE | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117946569) |
+| Art Adjunct (On Campus) Instructor | Odessa College | Odessa, TX | - | Part-time | 2026-12-07 | [View](https://veritahire.com/j/117936084) |
+| Associate Quality Engineer | Lycoming Engines | Detroit, MI | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117911115) |
+| Entry Level A&P Mechanic - Day Shifts | Lycoming Engines | Wichita, KS | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117910969) |
+| 2027 Software Engineer I (Electronic Systems) - Hunt Valley, MD | Lycoming Engines | Hunt Valley, MD | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117910874) |
+| Campus Safety - Dispatcher | Hope College | Holland, MI | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117903894) |
+| Registered Nurse Emergency Care - Venice Campus (Nights) | Sarasota Memorial Health Care System | Venice, FL | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117893686) |
+| Campus Operations Specialist | Concorde Career Colleges, Inc. | Canton, MI | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117871513) |
+| Technician I PT Eves UCHC MSCF | Rutgers University (incl. Rutgers Cancer Institute) | New Brunswick, NJ | - | Part-time | 2026-12-07 | [View](https://veritahire.com/j/117869170) |
+| Program Associate I | Rutgers University (incl. Rutgers Cancer Institute) | New Brunswick, NJ | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117869174) |
+| Electrical Apprentice | Hunt Electric, Inc. | St. George, UT | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117854347) |
+| Apprentice Lineman | Hunt Electric, Inc. | Salt Lake City, UT | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117854327) |
+| NEW GRADUATE REGISTERED NURSE (RN)- NEONATAL ICU | Universal Health Services | WEST PALM BEACH, FL | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117845306) |
+| Certification Technician 1 | Integra Testing Services, LLC | Remote (Knoxville, TN) | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117833801) |
+| Management Trainee Quality | CSL | WINSTON-SALEM, NC | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117828299) |
+| Relationship Banker - Alabama Campus Dr - Tuscaloosa, AL | JPMorgan Chase | Tuscaloosa, AL | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117822253) |
+| Cardiovascular Lab Technician I | Hays Medical Center | Hays, KS | - | Full-time | 2026-12-07 | [View](https://veritahire.com/j/117820707) |
+| Apprentice | Demant (Oticon) | South Portland, ME | - | - | 2026-12-07 | [View](https://veritahire.com/j/117970805) |
+| Campus Monitor | Hays Consolidated Independent School District | Kyle, TX | - | - | 2026-12-07 | [View](https://veritahire.com/j/117961852) |
+| General Education Paraprofessional - Junior Kindergarten | Oak Park School District | Oak Park, MI | - | - | 2026-12-07 | [View](https://veritahire.com/j/117925034) |
+| Graduate Assistant | Oak Park School District | Oak Park, MI | - | - | 2026-12-07 | [View](https://veritahire.com/j/117924572) |
+| Volleyball Coach, Boys Junior Varsity | Oak Park School District | Oak Park, MI | - | - | 2026-12-07 | [View](https://veritahire.com/j/117922852) |
+| Palantir Foundry Engineer I | Guidehouse | US - TX, TX | - | - | 2026-12-07 | [View](https://veritahire.com/j/117922386) |
+| 911 Telecommunicator Trainee - Proposed Start Date - 01/14/2027 | Franklin County, Pa | Chambersburg, PA | - | - | 2026-12-07 | [View](https://veritahire.com/j/117838310) |
+| HIM Associate I | Hays Medical Center | Hays, KS | - | - | 2026-12-07 | [View](https://veritahire.com/j/117821055) |
+| Clerk II/Accountant I | Kanawha County Board of Education | Charleston, WV | - | - | 2026-12-07 | [View](https://veritahire.com/j/117816200) |
 <!-- jobs:end -->
 
 ## Data and reuse
