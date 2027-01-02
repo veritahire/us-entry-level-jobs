@@ -1,11 +1,1067 @@
 {
  "list": "us-entry-level-jobs",
  "title": "US entry-level and new-grad jobs",
- "generated_at": "2027-01-01T05:50Z",
- "count": 300,
+ "generated_at": "2027-01-02T05:50Z",
+ "count": 279,
  "source": "VeritaHire - live US jobs read straight from employers' own career sites, re-checked daily",
  "license": "CC BY 4.0 - credit \"VeritaHire (veritahire.com)\"",
  "jobs": [
+  {
+   "title": "Project Engineer I - Denver, CO",
+   "employer": "Ssi (us) Inc",
+   "location": "Denver, CO",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$70,000 - $87,500/year",
+   "first_seen": "2027-01-02",
+   "last_confirmed": "2027-01-02 05:19",
+   "url": "https://veritahire.com/j/155564943"
+  },
+  {
+   "title": "Electrical & Telecommunications Engineer I",
+   "employer": "Ssi (us) Inc",
+   "location": "Detroit, MI",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$80,000 to $100,000 annually",
+   "first_seen": "2027-01-02",
+   "last_confirmed": "2027-01-02 05:19",
+   "url": "https://veritahire.com/j/155564782"
+  },
+  {
+   "title": "Maintenance Technician Apprenticeship-Day Shift",
+   "employer": "Ssi (us) Inc",
+   "location": "Malta, NY",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$36200.0 - $59200.0 per year",
+   "first_seen": "2027-01-02",
+   "last_confirmed": "2027-01-02 05:19",
+   "url": "https://veritahire.com/j/155564663"
+  },
+  {
+   "title": "Accountant I",
+   "employer": "MD Anderson Cancer Center",
+   "location": "Houston, TX",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$25.48/hr",
+   "first_seen": "2027-01-02",
+   "last_confirmed": "2027-01-02 04:02",
+   "url": "https://veritahire.com/j/155503600"
+  },
+  {
+   "title": "Bus Driver Trainee Pool - 2027-28 School Year",
+   "employer": "Denton Isd",
+   "location": "Denton, TX",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$20.75 per hour",
+   "first_seen": "2027-01-02",
+   "last_confirmed": "2027-01-02 02:17",
+   "url": "https://veritahire.com/j/155432446"
+  },
+  {
+   "title": "Entry Level Commercial Refrigeration Technician HVAC-R",
+   "employer": "Easy Ice",
+   "location": "Odenton, MD",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$25–$30/hr",
+   "first_seen": "2027-01-02",
+   "last_confirmed": "2027-01-02 00:18",
+   "url": "https://veritahire.com/j/155319572"
+  },
+  {
+   "title": "Entry Level Equipment Technician (Sherman, TX)",
+   "employer": "California State University-east Bay",
+   "location": "Sherman, TX",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-02",
+   "last_confirmed": "2027-01-02 05:29",
+   "url": "https://veritahire.com/j/155568561"
+  },
+  {
+   "title": "Entry Level Equipment Technician (Dallas/Richardson, TX)",
+   "employer": "California State University-east Bay",
+   "location": "Richardson, TX",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-02",
+   "last_confirmed": "2027-01-02 05:29",
+   "url": "https://veritahire.com/j/155568560"
+  },
+  {
+   "title": "Entry Level Equipment Technician (Lehi, UT)",
+   "employer": "California State University-east Bay",
+   "location": "Lehi, UT",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-02",
+   "last_confirmed": "2027-01-02 05:29",
+   "url": "https://veritahire.com/j/155568558"
+  },
+  {
+   "title": "Junior Groomer",
+   "employer": "Petco",
+   "location": "Carmel, IN",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-02",
+   "last_confirmed": "2027-01-02 04:23",
+   "url": "https://veritahire.com/j/155518936"
+  },
+  {
+   "title": "Brewer Trainee - PM Shift",
+   "employer": "Milo's",
+   "location": "AL",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-02",
+   "last_confirmed": "2027-01-02 01:10",
+   "url": "https://veritahire.com/j/155316744"
+  },
+  {
+   "title": "Occupational Therapy Trainee/Fellow",
+   "employer": "USC Keck Medicine",
+   "location": "Los Angeles, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$28.65–$31.25/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 23:43",
+   "url": "https://veritahire.com/j/155294483"
+  },
+  {
+   "title": "Police Officer ENTRY-LEVEL",
+   "employer": "City of Seattle",
+   "location": "Seattle, WA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$117,792.00 - $154,248.00 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 23:29",
+   "url": "https://veritahire.com/j/155286631"
+  },
+  {
+   "title": "Recreation Trainee/Aide/Assistant - Part-Time, Non-Benefited (Seasonal and Year-Round)",
+   "employer": "City of Mesa",
+   "location": "AZ",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$19.72 Hourly",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 22:08",
+   "url": "https://veritahire.com/j/155224664"
+  },
+  {
+   "title": "Utilities Electrical/Mechanical Specialist Trainee",
+   "employer": "Pasco County",
+   "location": "Wesley Chapel, FL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$19.68 - $27.55 Hourly",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 22:06",
+   "url": "https://veritahire.com/j/155224399"
+  },
+  {
+   "title": "Police Officer Trainee & Police Officer (Sworn)",
+   "employer": "City of Savannah",
+   "location": "Savannah, GA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$48,484.80 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 21:59",
+   "url": "https://veritahire.com/j/155213456"
+  },
+  {
+   "title": "Pharma Field Sales - Cardiometabolic Care Specialist I, Virtual - Capital West",
+   "employer": "Novo Nordisk",
+   "location": "Baltimore, MD",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$67K–$82K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 21:56",
+   "url": "https://veritahire.com/j/155207932"
+  },
+  {
+   "title": "Entry-Level Gas Leak Survey Technician",
+   "employer": "USIC",
+   "location": "Dearborn, MI",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$19–$21/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 21:09",
+   "url": "https://veritahire.com/j/155173283"
+  },
+  {
+   "title": "Clinical Technician 1 - Infusion Center",
+   "employer": "Inova",
+   "location": "Falls Church, VA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$19–$28.30/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:54",
+   "url": "https://veritahire.com/j/155136248"
+  },
+  {
+   "title": "Clinical Research Specialist 1 PRN - Cancer",
+   "employer": "Inova",
+   "location": "Fairfax, VA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$21.49–$35.03/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:54",
+   "url": "https://veritahire.com/j/155136243"
+  },
+  {
+   "title": "Entry Level Deputy Sheriff",
+   "employer": "King County",
+   "location": "Multiple locations in King County, WA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$99,736.00 - $139,651.20 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:54",
+   "url": "https://veritahire.com/j/155134245"
+  },
+  {
+   "title": "Sheriff's Emergency Services Dispatcher Trainee-27282001",
+   "employer": "County of San Diego",
+   "location": "County of San Diego, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$81,785.60 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:11",
+   "url": "https://veritahire.com/j/155063170"
+  },
+  {
+   "title": "Logistics Associate - Main Campus (Overnight)",
+   "employer": "Memorial Sloan Kettering Cancer Center",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$23.49–$32.46/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:06",
+   "url": "https://veritahire.com/j/155054554"
+  },
+  {
+   "title": "Nurse Residency - New Grad RN",
+   "employer": "Mayo Clinic",
+   "location": "Rochester, MN",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$40 - $80 an hour",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:01",
+   "url": "https://veritahire.com/j/155040326"
+  },
+  {
+   "title": "Harbor Police Officer (Trainee)",
+   "employer": "Port of San Diego",
+   "location": "Port of San Diego, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$109,428.80 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 19:50",
+   "url": "https://veritahire.com/j/155034911"
+  },
+  {
+   "title": "Entry Level Probation Officer",
+   "employer": "CPS HR Consulting (Client Recruitments)",
+   "location": "Los Angeles, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$65,430.72 - $83,515.68 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 19:29",
+   "url": "https://veritahire.com/j/155008293"
+  },
+  {
+   "title": "Research Associate - Junior Professional Researcher",
+   "employer": "University of Michigan (incl. Michigan Medicine)",
+   "location": "Ann Arbor, MI",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$48K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:36",
+   "url": "https://veritahire.com/j/154974531"
+  },
+  {
+   "title": "Sales / Management Trainee",
+   "employer": "Furniture Row Companies",
+   "location": "Mansfield, OH",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$35K–$55K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 00:39",
+   "url": "https://veritahire.com/j/154950377"
+  },
+  {
+   "title": "Entry Level Field Sales Representative",
+   "employer": "TruGreen",
+   "location": "Columbia, MO",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$37K–$50K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 18:26",
+   "url": "https://veritahire.com/j/154934332"
+  },
+  {
+   "title": "Diesel Mechanic/Technician I - Experienced",
+   "employer": "Penske Truck Leasing (incl. Penske Logistics)",
+   "location": "Ceres, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$38.70-$42.90/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 17:57",
+   "url": "https://veritahire.com/j/154907003"
+  },
+  {
+   "title": "Jail Officer Entry Level (CD)",
+   "employer": "Hanover County",
+   "location": "Hanover, VA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$57,375.60 - $63,879.00 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 17:47",
+   "url": "https://veritahire.com/j/154904516"
+  },
+  {
+   "title": "Radiologic Technologist Trainee",
+   "employer": "County of San Bernardino",
+   "location": "Colton, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$63,190.40 - $84,822.40 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 17:33",
+   "url": "https://veritahire.com/j/154890256"
+  },
+  {
+   "title": "Deputy Sheriff Trainee*",
+   "employer": "County of San Bernardino",
+   "location": "Throughout San Bernardino County, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$65,728.00 - $71,136.00 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 17:33",
+   "url": "https://veritahire.com/j/154890190"
+  },
+  {
+   "title": "Entry Level Police Officer (Public Safety Trainee)",
+   "employer": "City of Oxnard",
+   "location": "CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$72,654.40 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 17:32",
+   "url": "https://veritahire.com/j/154885613"
+  },
+  {
+   "title": "Biological Science Research Technician 1",
+   "employer": "Oregon State University",
+   "location": "OR",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$18.60–$24.60/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 02:35",
+   "url": "https://veritahire.com/j/154848280"
+  },
+  {
+   "title": "Front End Engineering Apprentice - 1st Shift",
+   "employer": "TTM Technologies Santa Ana",
+   "location": "Santa Ana, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$38K–$61K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 02:00",
+   "url": "https://veritahire.com/j/154837174"
+  },
+  {
+   "title": "Pharmacy Technician / Pharm Tech Apprenticeship",
+   "employer": "Walgreens",
+   "location": "Melrose Park, IL",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$18–$21.50/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 16:36",
+   "url": "https://veritahire.com/j/154811623"
+  },
+  {
+   "title": "Front End Entry Level",
+   "employer": "Albertsons",
+   "location": "Roseburg, OR",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$16.76–$25.15/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 16:28",
+   "url": "https://veritahire.com/j/154797465"
+  },
+  {
+   "title": "Police Officer Academy Graduate",
+   "employer": "City of Santa Ana",
+   "location": "Santa Ana, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$110,052.00 - $133,776.00 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 16:03",
+   "url": "https://veritahire.com/j/154772334"
+  },
+  {
+   "title": "Security Operations Jr. Specialist (On-Site)",
+   "employer": "Athens Services",
+   "location": "CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$22–$25/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 15:31",
+   "url": "https://veritahire.com/j/154741459"
+  },
+  {
+   "title": "Sanitation Specialist I",
+   "employer": "Cargill",
+   "location": "NE",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$21.40–$23.15/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 15:29",
+   "url": "https://veritahire.com/j/154737473"
+  },
+  {
+   "title": "Food Safety Quality and Regulatory Lab Technician I",
+   "employer": "Cargill",
+   "location": "CO",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$27.25/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 15:28",
+   "url": "https://veritahire.com/j/154736854"
+  },
+  {
+   "title": "Early Careers: Applied AI Engineer",
+   "employer": "Fortinet",
+   "location": "Sunnyvale, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$102K–$124K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 15:25",
+   "url": "https://veritahire.com/j/154729659"
+  },
+  {
+   "title": "Substitute Classified 2026-27 (January 2027) Recruitment: On-Call Pool for All positions: [Health Instructional Assistant, Child Nutrition Services (Food Service), Campus Instructional Aide, Campus Security, Custodian, and more]",
+   "employer": "Beaumont Unified School District",
+   "location": "Beaumont, CA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$19.11 - $32.91 per hour",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:51",
+   "url": "https://veritahire.com/j/154639658"
+  },
+  {
+   "title": "Shop Apprentice, Service Maintenance",
+   "employer": "Mesa Natural Gas Solutions",
+   "location": "Dickinson, ND",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$24.00 - $27.00 Hourly",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:42",
+   "url": "https://veritahire.com/j/154637612"
+  },
+  {
+   "title": "Lateral Police Officer & Academy Graduate",
+   "employer": "Bay Area Rapid Transit (BART)",
+   "location": "Oakland, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$107,953.68 - $152,397.96 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:40",
+   "url": "https://veritahire.com/j/154635688"
+  },
+  {
+   "title": "Entry-Level Police Officer",
+   "employer": "Bay Area Rapid Transit (BART)",
+   "location": "Oakland, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$107,953.68 - $152,397.96 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:40",
+   "url": "https://veritahire.com/j/154635672"
+  },
+  {
+   "title": "DEPUTY SHERIFF PRIVATE (Entry-Level)",
+   "employer": "Prince George's County, MD",
+   "location": "MD",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$63,071.00 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:39",
+   "url": "https://veritahire.com/j/154633593"
+  },
+  {
+   "title": "Residential Remodeler Trainee - Paid Training!",
+   "employer": "West Shore Home",
+   "location": "Buford, GA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$17-$20 per hour",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:32",
+   "url": "https://veritahire.com/j/154629538"
+  },
+  {
+   "title": "Apprentice Level 1, Service Department - Kingman, AZ",
+   "employer": "Velocity Vehicle Group",
+   "location": "Kingman, AZ",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$21-$24/hour",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:31",
+   "url": "https://veritahire.com/j/154627900"
+  },
+  {
+   "title": "Apprentice Level 1, Service Department - Oxnard, CA",
+   "employer": "Velocity Vehicle Group",
+   "location": "Oxnard, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$20-$25/hour",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:31",
+   "url": "https://veritahire.com/j/154627803"
+  },
+  {
+   "title": "Building Maintenance Technician I",
+   "employer": "City of Atlanta",
+   "location": "Atlanta, GA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$21.39/hour",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:29",
+   "url": "https://veritahire.com/j/154623036"
+  },
+  {
+   "title": "Full-time Dockworker / Class A CDL Driver Trainee",
+   "employer": "Arcbest",
+   "location": "Denver, CO",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$22.78–$32.54/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:17",
+   "url": "https://veritahire.com/j/154621959"
+  },
+  {
+   "title": "ABF Driver Development Program - City",
+   "employer": "Arcbest",
+   "location": "Denver, CO",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$19.29–$32.54/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:17",
+   "url": "https://veritahire.com/j/154621957"
+  },
+  {
+   "title": "Medical Laboratory Scientist 1 - Blood Bank",
+   "employer": "Mass General Brigham",
+   "location": "MA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$33.00 - $40.70/Hour",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 19:35",
+   "url": "https://veritahire.com/j/154615344"
+  },
+  {
+   "title": "Certified Nursing Assistant (CNA) Trainee",
+   "employer": "State of Missouri",
+   "location": "Warrensburg, MO",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$16.83/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 01:11",
+   "url": "https://veritahire.com/j/154614150"
+  },
+  {
+   "title": "Certified Nursing Assistant Trainee",
+   "employer": "State of Missouri",
+   "location": "St. James, MO",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$16.83/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 01:11",
+   "url": "https://veritahire.com/j/154614131"
+  },
+  {
+   "title": "Registered Nurse (RN)- Deerfield Valley Campus, Part Time",
+   "employer": "D-h Nursing",
+   "location": "Wilmington, VT",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$32–$42/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:58",
+   "url": "https://veritahire.com/j/154589728"
+  },
+  {
+   "title": "Agent Apprentice",
+   "employer": "Farmers District 40",
+   "location": "Long Beach, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$55K–$85K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:30",
+   "url": "https://veritahire.com/j/154566200"
+  },
+  {
+   "title": "Apprentice Line Technician",
+   "employer": "City of Oconomowoc",
+   "location": "City of Oconomowoc, WI",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$44.71 - $53.10 Hourly",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:29",
+   "url": "https://veritahire.com/j/154565826"
+  },
+  {
+   "title": "Bus Operator Trainee",
+   "employer": "Indygo",
+   "location": "Indianapolis, IN",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$17–$24.53/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:20",
+   "url": "https://veritahire.com/j/154562621"
+  },
+  {
+   "title": "Recovery Coach | Entry-Level Mental Health Aide",
+   "employer": "Crestwood Behavioral Health",
+   "location": "Sacramento, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$23–$24.17/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:20",
+   "url": "https://veritahire.com/j/154562606"
+  },
+  {
+   "title": "Warehouse Associate I 1st Shift",
+   "employer": "Ahead",
+   "location": "New Bedford, MA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$16–$18.54/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:18",
+   "url": "https://veritahire.com/j/154562337"
+  },
+  {
+   "title": "POLICE OFFICER ACADEMY GRADUATE",
+   "employer": "Stockton Police Dept",
+   "location": "Stockton, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$95,098.28 - $131,574.96 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:04",
+   "url": "https://veritahire.com/j/154541367"
+  },
+  {
+   "title": "Public Safety Telecommunicator - Entry Level",
+   "employer": "City of Redmond",
+   "location": "Redmond, WA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$79,860.00 - $97,152.00 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:04",
+   "url": "https://veritahire.com/j/154541280"
+  },
+  {
+   "title": "Police Officer - Entry Level",
+   "employer": "City of Redmond",
+   "location": "Redmond, WA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$110,434.90 - $127,891.37 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:04",
+   "url": "https://veritahire.com/j/154541226"
+  },
+  {
+   "title": "Safety Engineer I",
+   "employer": "Mortenson",
+   "location": "Lebanon, IN",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$80K–$100K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:02",
+   "url": "https://veritahire.com/j/154534348"
+  },
+  {
+   "title": "Safety Engineer I & II - Bluvera Manufacturing",
+   "employer": "Mortenson",
+   "location": "Fort Worth, TX",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$80K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:02",
+   "url": "https://veritahire.com/j/154534327"
+  },
+  {
+   "title": "Associate Project Operations Accountant",
+   "employer": "Mortenson",
+   "location": "Minneapolis, MN",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$31.73–$42.79/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:02",
+   "url": "https://veritahire.com/j/154534282"
+  },
+  {
+   "title": "End User Support Specialist I",
+   "employer": "Rogue Community College",
+   "location": "Medford, OR",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$19.83 Hourly",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 11:52",
+   "url": "https://veritahire.com/j/154530584"
+  },
+  {
+   "title": "D & A Associate Data Engineer",
+   "employer": "AAA Auto Club Enterprises (Auto Club of Southern California)",
+   "location": "Costa Mesa, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$86K–$115K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 11:34",
+   "url": "https://veritahire.com/j/154510640"
+  },
+  {
+   "title": "Entry-Level Automotive Parts Associate (2nd Shift)",
+   "employer": "Carvana",
+   "location": "Haines City, FL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$17.00/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 11:18",
+   "url": "https://veritahire.com/j/154502220"
+  },
+  {
+   "title": "Asset Protection & Safety Associate I - 3rd Shift",
+   "employer": "Carvana",
+   "location": "Charlotte, NC",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$17 hourly",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 11:18",
+   "url": "https://veritahire.com/j/154502205"
+  },
+  {
+   "title": "Asset Protection & Safety Associate I - 2nd Shift",
+   "employer": "Carvana",
+   "location": "Framingham, MA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$21 hourly",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 11:18",
+   "url": "https://veritahire.com/j/154502203"
+  },
+  {
+   "title": "Service Desk Technician I",
+   "employer": "Ntiva, Inc.",
+   "location": "Mc Lean, VA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$48,000 per year",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 11:09",
+   "url": "https://veritahire.com/j/154500797"
+  },
+  {
+   "title": "Utility Specialist I - Meters",
+   "employer": "Collier County Government",
+   "location": "Naples, FL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$20.91 - $33.45 Hourly",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 11:00",
+   "url": "https://veritahire.com/j/154498702"
+  },
+  {
+   "title": "New Graduate RN Residency, Adult Emergency Department (Start Date: February 2027)",
+   "employer": "Boston Medical Center (bmc)",
+   "location": "Boston, MA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$41.59–$102/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:20",
+   "url": "https://veritahire.com/j/154498620"
+  },
+  {
+   "title": "Medical Review Analyst I",
+   "employer": "Elevance Health",
+   "location": "Grand Prairie, TX",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$21.46–$37.02/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 10:59",
+   "url": "https://veritahire.com/j/154495237"
+  },
+  {
+   "title": "Entry Level Logistics Coordinator",
+   "employer": "Stephen James Associates",
+   "location": "Irving, TX",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": "$20.00 - $25.00/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 10:48",
+   "url": "https://veritahire.com/j/154490221"
+  },
+  {
+   "title": "Entry Level Property Support Coordinator",
+   "employer": "Stephen James Associates",
+   "location": "Irving, TX",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": "$18.00 - $21.00/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 10:48",
+   "url": "https://veritahire.com/j/154490217"
+  },
+  {
+   "title": "Entry Level Analyst",
+   "employer": "Stephen James Associates",
+   "location": "Irving, TX",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": "$21.00 - $25.00/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 10:48",
+   "url": "https://veritahire.com/j/154490207"
+  },
+  {
+   "title": "SCA Engineering Technician I",
+   "employer": "BAE Systems",
+   "location": "Hollywood, MD",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$22.92/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 10:35",
+   "url": "https://veritahire.com/j/154481220"
+  },
+  {
+   "title": "Private Secretary I - Office of Campus Operations and Support",
+   "employer": "Hawaii State Department of Education",
+   "location": "Honolulu, HI",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$62K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 10:25",
+   "url": "https://veritahire.com/j/154467674"
+  },
+  {
+   "title": "Sheriff Patrol Deputy (Entry-Level)",
+   "employer": "Clallam County",
+   "location": "Port Angeles, WA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$83,056.44 - $107,151.84 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 05:26",
+   "url": "https://veritahire.com/j/154445618"
+  },
+  {
+   "title": "Sheriff Corrections Deputy (Entry-Level)",
+   "employer": "Clallam County",
+   "location": "Port Angeles, WA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$68,639.04 - $88,551.96 Annually",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 05:26",
+   "url": "https://veritahire.com/j/154445597"
+  },
+  {
+   "title": "ANALYST I",
+   "employer": "State of California",
+   "location": "CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$46,332 - $75,312/yr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 08:40",
+   "url": "https://veritahire.com/j/154433772"
+  },
+  {
+   "title": "HEALTH RECORD TECHNICIAN I",
+   "employer": "State of California",
+   "location": "CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$57,588 - $64,848/yr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 08:36",
+   "url": "https://veritahire.com/j/154430058"
+  },
+  {
+   "title": "Technician I",
+   "employer": "True Oil LLC",
+   "location": "Williston, ND",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$22–$28/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 04:32",
+   "url": "https://veritahire.com/j/154421203"
+  },
+  {
+   "title": "CRIME ANALYST I",
+   "employer": "State of California",
+   "location": "CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$47,808 - $74,832/yr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 08:24",
+   "url": "https://veritahire.com/j/154420746"
+  },
+  {
+   "title": "Software Developer I (Hybrid)",
+   "employer": "Intact Specialty Solutions",
+   "location": "Canton, MA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$84K–$98K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 04:10",
+   "url": "https://veritahire.com/j/154413889"
+  },
+  {
+   "title": "Street Maintenance Worker Trainee",
+   "employer": "City of Schertz",
+   "location": "Schertz, TX",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$18.72/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 04:13",
+   "url": "https://veritahire.com/j/154413547"
+  },
+  {
+   "title": "Facilities Technician I/II",
+   "employer": "Legend Brands",
+   "location": "Burlington, WA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$22.00 - $28.25/hour",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 03:48",
+   "url": "https://veritahire.com/j/154398289"
+  },
+  {
+   "title": "City Rise Utility - Traffic Control Trainee: Woodbridge",
+   "employer": "City Rise Safety",
+   "location": "Woodbridge, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$33.16–$37.58/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 03:09",
+   "url": "https://veritahire.com/j/154372441"
+  },
+  {
+   "title": "City Rise Utility - Traffic Control Trainee: Chico",
+   "employer": "City Rise Safety",
+   "location": "Chico, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$33.16–$37.58/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 03:09",
+   "url": "https://veritahire.com/j/154372438"
+  },
+  {
+   "title": "City Rise Utility - Traffic Control Trainee: North Hollywood",
+   "employer": "City Rise Safety",
+   "location": "North Hollywood, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$24.10–$29.54/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 03:09",
+   "url": "https://veritahire.com/j/154372425"
+  },
+  {
+   "title": "New Grad RN I- MSIII/FT/Days",
+   "employer": "Memorial Hospital of Gardena",
+   "location": "Gardena, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$41.73 - $61.35 per hour",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 02:42",
+   "url": "https://veritahire.com/j/154348869"
+  },
   {
    "title": "Pharmacy Technician I Levine Cancer Institiute Rutherford",
    "employer": "Advocate Health (careers.advocatehealth.org)",
@@ -14,7 +1070,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$21.85 - $32.80",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 04:49",
+   "last_confirmed": "2027-01-02 05:47",
    "url": "https://veritahire.com/j/154288113"
   },
   {
@@ -25,7 +1081,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$15.92–$19.44/hr",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:51",
+   "last_confirmed": "2027-01-01 23:54",
    "url": "https://veritahire.com/j/154268299"
   },
   {
@@ -36,7 +1092,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$15.83 - $19.24 Hourly",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:49",
+   "last_confirmed": "2027-01-01 23:56",
    "url": "https://veritahire.com/j/154267318"
   },
   {
@@ -47,8 +1103,19 @@
    "employment_type": "full_time",
    "pay_as_posted": "$112K–$152K",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:35",
+   "last_confirmed": "2027-01-01 21:30",
    "url": "https://veritahire.com/j/154262646"
+  },
+  {
+   "title": "Associate University Recruiter",
+   "employer": "IXL Learning",
+   "location": "San Mateo, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$165K–$200K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 03:04",
+   "url": "https://veritahire.com/j/154259005"
   },
   {
    "title": "Member Associate I (Salt Lake Branch)",
@@ -58,7 +1125,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$18.89/hour",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:45",
+   "last_confirmed": "2027-01-01 22:50",
    "url": "https://veritahire.com/j/154246944"
   },
   {
@@ -69,7 +1136,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$18.89/hour",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:45",
+   "last_confirmed": "2027-01-01 22:50",
    "url": "https://veritahire.com/j/154246943"
   },
   {
@@ -80,7 +1147,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$25.36 Hourly",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:38",
+   "last_confirmed": "2027-01-01 22:51",
    "url": "https://veritahire.com/j/154241887"
   },
   {
@@ -89,9 +1156,9 @@
    "location": "Centerville, OH",
    "remote": false,
    "employment_type": "full_time",
-   "pay_as_posted": "$65,000.00 - $80,000.00 Per Year",
+   "pay_as_posted": "$65K–$80K",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:35",
+   "last_confirmed": "2027-01-01 22:37",
    "url": "https://veritahire.com/j/154234442"
   },
   {
@@ -102,7 +1169,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$92,000 a year",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:09",
+   "last_confirmed": "2027-01-01 22:16",
    "url": "https://veritahire.com/j/154203682"
   },
   {
@@ -113,7 +1180,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$92,000 a year",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:09",
+   "last_confirmed": "2027-01-01 22:15",
    "url": "https://veritahire.com/j/154202853"
   },
   {
@@ -124,7 +1191,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$19.26 per hour",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:00",
+   "last_confirmed": "2027-01-01 22:07",
    "url": "https://veritahire.com/j/154198492"
   },
   {
@@ -135,7 +1202,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$20–$24/hr",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:46",
+   "last_confirmed": "2027-01-01 21:52",
    "url": "https://veritahire.com/j/154193383"
   },
   {
@@ -146,7 +1213,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$19.00 - $23.60 an hour",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:39",
+   "last_confirmed": "2027-01-01 21:57",
    "url": "https://veritahire.com/j/154186654"
   },
   {
@@ -157,7 +1224,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$22/hr",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:33",
+   "last_confirmed": "2027-01-01 21:46",
    "url": "https://veritahire.com/j/154175675"
   },
   {
@@ -168,7 +1235,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$16.50 - $16.50 Hourly",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:27",
+   "last_confirmed": "2027-01-01 21:33",
    "url": "https://veritahire.com/j/154164918"
   },
   {
@@ -179,7 +1246,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$65K–$70K",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:23",
+   "last_confirmed": "2027-01-01 21:33",
    "url": "https://veritahire.com/j/154161830"
   },
   {
@@ -190,7 +1257,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$50,398.40 - $74,068.80 Annually",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:21",
+   "last_confirmed": "2027-01-01 21:30",
    "url": "https://veritahire.com/j/154160036"
   },
   {
@@ -201,19 +1268,8 @@
    "employment_type": "full_time",
    "pay_as_posted": "$51,979.20 - $77,708.80 Annually",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:21",
+   "last_confirmed": "2027-01-01 21:30",
    "url": "https://veritahire.com/j/154160033"
-  },
-  {
-   "title": "Heavy Equipment Operator or Trainee - Hidden Valley Yard",
-   "employer": "Pinal County",
-   "location": "Maricopa, AZ",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$0.00 Annually",
-   "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:55",
-   "url": "https://veritahire.com/j/154128030"
   },
   {
    "title": "CNC Technician 1 (First Shift)",
@@ -223,19 +1279,8 @@
    "employment_type": "full_time",
    "pay_as_posted": "$20.00 Hourly",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:53",
+   "last_confirmed": "2027-01-01 21:06",
    "url": "https://veritahire.com/j/154124829"
-  },
-  {
-   "title": "Field Technician 1",
-   "employer": "Superior Environmental Solutions",
-   "location": "West Chester, OH",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$18–$20/hr",
-   "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:46",
-   "url": "https://veritahire.com/j/154121971"
   },
   {
    "title": "Junior Instructor",
@@ -245,7 +1290,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$16-20 per hour",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:44",
+   "last_confirmed": "2027-01-01 20:58",
    "url": "https://veritahire.com/j/154118769"
   },
   {
@@ -256,7 +1301,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$18.00 - $24.00 Hourly",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:42",
+   "last_confirmed": "2027-01-01 20:57",
    "url": "https://veritahire.com/j/154114974"
   },
   {
@@ -267,7 +1312,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$32–$36/hr",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:36",
+   "last_confirmed": "2027-01-01 20:56",
    "url": "https://veritahire.com/j/154098216"
   },
   {
@@ -278,7 +1323,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$29–$34/hr",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:36",
+   "last_confirmed": "2027-01-01 20:56",
    "url": "https://veritahire.com/j/154098078"
   },
   {
@@ -289,7 +1334,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$17.57 - $25.24 an hour",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:34",
+   "last_confirmed": "2027-01-01 20:55",
    "url": "https://veritahire.com/j/154091732"
   },
   {
@@ -300,7 +1345,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$52,354.00 - $82,572.00 Annually",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:34",
+   "last_confirmed": "2027-01-01 20:54",
    "url": "https://veritahire.com/j/154089781"
   },
   {
@@ -311,74 +1356,272 @@
    "employment_type": "full_time",
    "pay_as_posted": "$43,452.00 - $60,852.00 Annually",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:34",
+   "last_confirmed": "2027-01-01 20:54",
    "url": "https://veritahire.com/j/154089765"
   },
   {
-   "title": "Front End Entry Level",
-   "employer": "Albertsons",
-   "location": "Silver Spring, MD",
+   "title": "Driver, Trainee Hourly",
+   "employer": "Mclane Company, Inc.",
+   "location": "Fountain, CO",
    "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$16.76–$25.15/hr",
+   "employment_type": null,
+   "pay_as_posted": "$75K–$110K",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:31",
-   "url": "https://veritahire.com/j/154079876"
+   "last_confirmed": "2027-01-02 02:06",
+   "url": "https://veritahire.com/j/155218962"
   },
   {
-   "title": "Silicon Digital Design Engineer, PhD, Early Career, 2027 Start",
-   "employer": "Google",
-   "location": "San Jose, CA",
+   "title": "Driver, Trainee Component",
+   "employer": "Mclane Company, Inc.",
+   "location": "Fountain, CO",
    "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$138K–$197K",
+   "employment_type": null,
+   "pay_as_posted": "$65K–$75K",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:20",
-   "url": "https://veritahire.com/j/154065323"
+   "last_confirmed": "2027-01-02 02:06",
+   "url": "https://veritahire.com/j/155218961"
   },
   {
-   "title": "Systems Architecture Engineer, Communication Theory, PhD, Early Career",
-   "employer": "Google",
-   "location": "San Jose, CA",
+   "title": "Inflight Crew Trainee",
+   "employer": "JetBlue",
+   "location": "FL",
    "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$138K–$197K",
+   "employment_type": null,
+   "pay_as_posted": "$69.90 per hour",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:20",
-   "url": "https://veritahire.com/j/154065310"
+   "last_confirmed": "2027-01-01 21:53",
+   "url": "https://veritahire.com/j/155205887"
   },
   {
-   "title": "Beauty Advisor - Prestige Beauty, University Town Center CA- Part Time",
-   "employer": "Macy's",
-   "location": "San Diego, CA",
+   "title": "Associate Project Engineer, Mechanical",
+   "employer": "Veolia North America",
+   "location": "Chesterfield County, VA",
    "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$18.00 an hour",
+   "employment_type": null,
+   "pay_as_posted": "$75K–$85K",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:14",
-   "url": "https://veritahire.com/j/154055167"
+   "last_confirmed": "2027-01-01 21:08",
+   "url": "https://veritahire.com/j/155173022"
   },
   {
-   "title": "Associate I - Advisory",
-   "employer": "Marsh McLennan (Workday mmc)",
-   "location": "PA",
+   "title": "2028 Markets Summer Analyst Program - Early Careers",
+   "employer": "Wells Fargo",
+   "location": "HOUSTON, TX",
    "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$74K–$157K",
+   "employment_type": null,
+   "pay_as_posted": "$90K–$150K",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:06",
-   "url": "https://veritahire.com/j/154035985"
+   "last_confirmed": "2027-01-01 20:48",
+   "url": "https://veritahire.com/j/155123200"
+  },
+  {
+   "title": "2028 Commercial Real Estate Summer Analyst Program CA - Early Careers",
+   "employer": "Wells Fargo",
+   "location": "LOS ANGELES, CA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$48–$53/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:48",
+   "url": "https://veritahire.com/j/155123193"
+  },
+  {
+   "title": "2028 Commercial Real Estate Summer Analyst Program - Early Careers",
+   "employer": "Wells Fargo",
+   "location": "DALLAS, TX",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$48–$53/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:48",
+   "url": "https://veritahire.com/j/155123175"
+  },
+  {
+   "title": "Substitute Classified 2026-27 (January 2027) Recruitment: On-Call Pool for All positions: [Health Instructional Assistant, Child Nutrition Services (Food Service), Campus Instructional Aide, Campus Security, Custodian, and more]",
+   "employer": "La Mesa-Spring Valley School District (certificated)",
+   "location": "Beaumont, CA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$20.08/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:47",
+   "url": "https://veritahire.com/j/155121297"
+  },
+  {
+   "title": "Diesel Technician Apprentice",
+   "employer": "Love's Travel Stops",
+   "location": "CA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$20–$25/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 22:36",
+   "url": "https://veritahire.com/j/155109897"
+  },
+  {
+   "title": "New Grad RN - Surgical Progressive Care Unit",
+   "employer": "Johns Hopkins Medicine",
+   "location": "Baltimore, MD",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$36.07/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 18:38",
+   "url": "https://veritahire.com/j/154951981"
+  },
+  {
+   "title": "New Grad RN - Registered Nurse I - Surgical Oncology Unit",
+   "employer": "Johns Hopkins Medicine",
+   "location": "Baltimore, MD",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$36.07/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 18:38",
+   "url": "https://veritahire.com/j/154951979"
+  },
+  {
+   "title": "New Grad RN - Cardiovascular Progressive Care Unit",
+   "employer": "Johns Hopkins Medicine",
+   "location": "Baltimore, MD",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$36.07/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 18:38",
+   "url": "https://veritahire.com/j/154951977"
   },
   {
    "title": "Sterile Processing Technician I",
-   "employer": "Samaritan Healthcare",
-   "location": "Moses Lake, WA",
+   "employer": "Kaiser Permanente",
+   "location": "Panorama City, CA",
    "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$22.61–$30.70/hr",
+   "employment_type": null,
+   "pay_as_posted": "$29.67–$32.86/hr",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:06",
-   "url": "https://veritahire.com/j/154035128"
+   "last_confirmed": "2027-01-01 18:01",
+   "url": "https://veritahire.com/j/154914689"
+  },
+  {
+   "title": "Ophthalmology Technician I (On Call)",
+   "employer": "Kaiser Permanente",
+   "location": "Duluth, GA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$28.70–$37.07/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 18:01",
+   "url": "https://veritahire.com/j/154914509"
+  },
+  {
+   "title": "Warehouse Associate - Entry Level",
+   "employer": "Ferguson Enterprises, LLC",
+   "location": "Houston, TX",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$16.39–$24.58/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 14:43",
+   "url": "https://veritahire.com/j/154693440"
+  },
+  {
+   "title": "Administrative Assistant (Entry-level)",
+   "employer": "Pacific Office Automation",
+   "location": "Seattle, WA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$22.14/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:09",
+   "url": "https://veritahire.com/j/154617083"
+  },
+  {
+   "title": "Plant Engineering Specialist 1",
+   "employer": "Amentum",
+   "location": "Richland, WA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$78K–$118K",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 19:30",
+   "url": "https://veritahire.com/j/154590684"
+  },
+  {
+   "title": "Student Worker - Functional - California State University - Dominguez Hills",
+   "employer": "Aramark",
+   "location": "CO",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$15.41/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 11:01",
+   "url": "https://veritahire.com/j/154499374"
+  },
+  {
+   "title": "Mental Health Specialist I - BH8B Unit (Evenings)",
+   "employer": "Nationwide Children's Hospital",
+   "location": "Columbus, OH",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$19.10–$26.40/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 22:01",
+   "url": "https://veritahire.com/j/154445911"
+  },
+  {
+   "title": "IS Customer Service Analyst I - VIRT",
+   "employer": "Nationwide Children's Hospital",
+   "location": "Columbus, OH",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$27.39–$39.54/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 22:01",
+   "url": "https://veritahire.com/j/154445899"
+  },
+  {
+   "title": "Entry Level Vehicle Service Specialist",
+   "employer": "Valvoline Instant Oil Change",
+   "location": "Columbus, OH",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$17.50 per hour",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 04:48",
+   "url": "https://veritahire.com/j/154427762"
+  },
+  {
+   "title": "Entry-Level Automotive Technician",
+   "employer": "Valvoline Instant Oil Change",
+   "location": "Roanoke, VA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$15.00/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 04:48",
+   "url": "https://veritahire.com/j/154427748"
+  },
+  {
+   "title": "Entry-level Lube Tech/Technician",
+   "employer": "Valvoline Instant Oil Change",
+   "location": "Shelbyville, KY",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$16.25 per hour",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 04:48",
+   "url": "https://veritahire.com/j/154427742"
+  },
+  {
+   "title": "Embedded Software Engineer I",
+   "employer": "Tandem Diabetes Care",
+   "location": "CA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$40.38–$50.53/hr",
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 23:15",
+   "url": "https://veritahire.com/j/154367143"
   },
   {
    "title": "Entry Level Psychology Position | Gilbert",
@@ -388,7 +1631,7 @@
    "employment_type": null,
    "pay_as_posted": "$20–$25/hr",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 05:01",
+   "last_confirmed": "2027-01-02 03:00",
    "url": "https://veritahire.com/j/154225400"
   },
   {
@@ -399,7 +1642,7 @@
    "employment_type": null,
    "pay_as_posted": "$19.81–$29.72/hr",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:29",
+   "last_confirmed": "2027-01-01 22:38",
    "url": "https://veritahire.com/j/154225242"
   },
   {
@@ -410,7 +1653,7 @@
    "employment_type": null,
    "pay_as_posted": "$16.25/hr",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:43",
+   "last_confirmed": "2027-01-01 22:01",
    "url": "https://veritahire.com/j/154193103"
   },
   {
@@ -421,7 +1664,7 @@
    "employment_type": null,
    "pay_as_posted": "$80K–$100K",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:43",
+   "last_confirmed": "2027-01-01 11:57",
    "url": "https://veritahire.com/j/154193096"
   },
   {
@@ -432,7 +1675,7 @@
    "employment_type": null,
    "pay_as_posted": "$50–$60K",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:33",
+   "last_confirmed": "2027-01-01 21:46",
    "url": "https://veritahire.com/j/154175715"
   },
   {
@@ -443,7 +1686,7 @@
    "employment_type": null,
    "pay_as_posted": "$18.66–$21.66/hr",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:33",
+   "last_confirmed": "2027-01-01 21:46",
    "url": "https://veritahire.com/j/154175649"
   },
   {
@@ -454,7 +1697,7 @@
    "employment_type": null,
    "pay_as_posted": "$25.66–$31.36/hr",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 04:57",
+   "last_confirmed": "2027-01-02 05:23",
    "url": "https://veritahire.com/j/154164731"
   },
   {
@@ -465,7 +1708,7 @@
    "employment_type": null,
    "pay_as_posted": "$17.01/hr",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:23",
+   "last_confirmed": "2027-01-01 21:30",
    "url": "https://veritahire.com/j/154162070"
   },
   {
@@ -476,7 +1719,7 @@
    "employment_type": null,
    "pay_as_posted": "$18.00 - $23.92 an hour",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:20",
+   "last_confirmed": "2027-01-01 21:29",
    "url": "https://veritahire.com/j/154157392"
   },
   {
@@ -487,52 +1730,404 @@
    "employment_type": null,
    "pay_as_posted": "$20.74/hr",
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:05",
+   "last_confirmed": "2027-01-01 21:09",
    "url": "https://veritahire.com/j/154145322"
   },
   {
-   "title": "Pharmacy Technician / Pharm Tech Apprenticeship",
-   "employer": "Walgreens",
-   "location": "Williamstown, NJ",
+   "title": "UNIVERSITY POLICE SERGEANT (UTRGV Employees Only)",
+   "employer": "Ut Health Rgv",
+   "location": "Edinburg, TX",
    "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$17–$20.50/hr",
+   "employment_type": "full_time",
+   "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:28",
-   "url": "https://veritahire.com/j/154118695"
+   "last_confirmed": "2027-01-01 22:35",
+   "url": "https://veritahire.com/j/155234051"
   },
   {
-   "title": "University Admissions Counselor - Traditional Ground Campus -Grand Canyon University - Remote",
-   "employer": "Grand Canyon Education",
-   "location": "Remote (Denver, CO)",
-   "remote": true,
-   "employment_type": null,
-   "pay_as_posted": "$59K",
+   "title": "Entry-Level Manufacturing Engineer",
+   "employer": "University of Rhode Island",
+   "location": "Quad Cities, IA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:31",
-   "url": "https://veritahire.com/j/154078421"
+   "last_confirmed": "2027-01-02 05:19",
+   "url": "https://veritahire.com/j/155220921"
   },
   {
-   "title": "Admissions Counselor - Online Division - Doctoral Programs - Grand Canyon University",
-   "employer": "Grand Canyon Education",
-   "location": "Boston, MA",
+   "title": "Market Clerk (University Avenue)",
+   "employer": "Fareway Stores",
+   "location": "Clive, IA",
    "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$50K",
+   "employment_type": "part_time",
+   "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:31",
-   "url": "https://veritahire.com/j/154078418"
+   "last_confirmed": "2027-01-01 22:02",
+   "url": "https://veritahire.com/j/155220433"
   },
   {
-   "title": "Ophthalmic Technician I",
-   "employer": "Atlantic Vision Partners",
-   "location": "VA",
+   "title": "Grocery Clerk (University Avenue)",
+   "employer": "Fareway Stores",
+   "location": "Clive, IA",
    "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$17/hr",
+   "employment_type": "part_time",
+   "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:27",
-   "url": "https://veritahire.com/j/154072999"
+   "last_confirmed": "2027-01-01 22:02",
+   "url": "https://veritahire.com/j/155220069"
+  },
+  {
+   "title": "Campus HVAC-Refrigeration Technician (Full-Time)",
+   "employer": "Fareway Stores",
+   "location": "Boone, IA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 22:01",
+   "url": "https://veritahire.com/j/155219674"
+  },
+  {
+   "title": "Behavioral Health Clinician ST(School-Based Counselor) Trainee (ST) - APEX - Gwinn/Rockdale/Newton",
+   "employer": "View Point Health",
+   "location": "Lawrenceville, GA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 21:52",
+   "url": "https://veritahire.com/j/155202940"
+  },
+  {
+   "title": "Front End Specialist 1 Part Time",
+   "employer": "Ollie's Bargain Outlet",
+   "location": "Henderson, NC",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 21:42",
+   "url": "https://veritahire.com/j/155199664"
+  },
+  {
+   "title": "2027 Entry Level - Software Engineer - Aftermarket Programs (TRU Simulation - Lutz, FL)",
+   "employer": "Lycoming Engines",
+   "location": "Lutz, FL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:48",
+   "url": "https://veritahire.com/j/155124798"
+  },
+  {
+   "title": "2027 Entry Level - Sales Development Program",
+   "employer": "Lycoming Engines",
+   "location": "Wichita, KS",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:48",
+   "url": "https://veritahire.com/j/155124770"
+  },
+  {
+   "title": "2027 Entry Level - Pilot Flight Operations (Pilot Development Program)",
+   "employer": "Lycoming Engines",
+   "location": "Wichita, KS",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:48",
+   "url": "https://veritahire.com/j/155124629"
+  },
+  {
+   "title": "Associate Process Engineer - Energetics (Aerospace & Industrial)",
+   "employer": "Burns & Mcdonnell",
+   "location": "Kansas City, MO",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:26",
+   "url": "https://veritahire.com/j/155089508"
+  },
+  {
+   "title": "Sales Engineer 1 - Spectrum",
+   "employer": "Charter Spectrum",
+   "location": "Austin, TX",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 18:14",
+   "url": "https://veritahire.com/j/154928315"
+  },
+  {
+   "title": "Customer Service Associate I",
+   "employer": "Family Dollar",
+   "location": "Kenneth City, FL",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 16:36",
+   "url": "https://veritahire.com/j/154811563"
+  },
+  {
+   "title": "Pharmacy Technician Trainee",
+   "employer": "Wegmans",
+   "location": "West Seneca, NY",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 16:35",
+   "url": "https://veritahire.com/j/154810231"
+  },
+  {
+   "title": "Application Analyst I - Clinic Applications Ambulatory - Days",
+   "employer": "Froedtert Health",
+   "location": "MENOMONEE FALLS, WI",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 15:51",
+   "url": "https://veritahire.com/j/154763620"
+  },
+  {
+   "title": "Nuclear Medicine Tech | PET | Full Time | University",
+   "employer": "Methodist Le Bonheur Healthcare",
+   "location": "Memphis, TN",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 14:27",
+   "url": "https://veritahire.com/j/154668586"
+  },
+  {
+   "title": "Commercial/Ag Banker Trainee",
+   "employer": "Cornerstone Bank",
+   "location": "Broken Bow, NE",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:52",
+   "url": "https://veritahire.com/j/154639952"
+  },
+  {
+   "title": "Software Developer I (Summer 2027 IT Boot Camper)",
+   "employer": "Medical Mutual",
+   "location": "Cleveland, OH",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:32",
+   "url": "https://veritahire.com/j/154630025"
+  },
+  {
+   "title": "PT Customer Experience Specialist I",
+   "employer": "Rcb Bank",
+   "location": "Wichita, KS",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:11",
+   "url": "https://veritahire.com/j/154620256"
+  },
+  {
+   "title": "Compliance Specialist 1 (CS1) Bilingual Preferred English | Spanish",
+   "employer": "Oregon",
+   "location": "OR",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 22:36",
+   "url": "https://veritahire.com/j/154606473"
+  },
+  {
+   "title": "Registered Nurse (RN)- New Graduate Residency Program, Med Surg or ER, Nights",
+   "employer": "D-h Nursing",
+   "location": "Bennington, VT",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:58",
+   "url": "https://veritahire.com/j/154589723"
+  },
+  {
+   "title": "New Graduate Registered Nurse - (RN) - Med/Surg Inpatient, Nights",
+   "employer": "D-h Nursing",
+   "location": "Claremont, NH",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:58",
+   "url": "https://veritahire.com/j/154589713"
+  },
+  {
+   "title": "Facility Technician I",
+   "employer": "Hydrochem LLC",
+   "location": "Waynoka, OK",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:54",
+   "url": "https://veritahire.com/j/154587793"
+  },
+  {
+   "title": "IBS Customer Service Specialist I",
+   "employer": "Bank Independent",
+   "location": "Decatur, AL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:50",
+   "url": "https://veritahire.com/j/154586616"
+  },
+  {
+   "title": "Facilities Technician I",
+   "employer": "Randolph County, NC",
+   "location": "Asheboro, NC",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:34",
+   "url": "https://veritahire.com/j/154575213"
+  },
+  {
+   "title": "Process Scientist I",
+   "employer": "Catalent",
+   "location": "Greenville, NC",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:02",
+   "url": "https://veritahire.com/j/154535259"
+  },
+  {
+   "title": "Manufacturing Associate I",
+   "employer": "Catalent",
+   "location": "Greenville, NC",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:02",
+   "url": "https://veritahire.com/j/154535235"
+  },
+  {
+   "title": "Test Engineer 1",
+   "employer": "Intervala, LLC",
+   "location": "Mount Pleasant, PA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 11:56",
+   "url": "https://veritahire.com/j/154530790"
+  },
+  {
+   "title": "Maintenance Technician I, Drop Team",
+   "employer": "Chickasaw Nation",
+   "location": "Davis, OK",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 11:09",
+   "url": "https://veritahire.com/j/154501041"
+  },
+  {
+   "title": "Programador de Manutenção JR",
+   "employer": "Bridgestone",
+   "location": "Camaçari, NC",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 11:00",
+   "url": "https://veritahire.com/j/154499068"
+  },
+  {
+   "title": "Security Project Specialist 1",
+   "employer": "Branchserv",
+   "location": "OH",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 23:23",
+   "url": "https://veritahire.com/j/154477603"
+  },
+  {
+   "title": "Medical Technician I - Specimen Processing - Evenings",
+   "employer": "MD Anderson Cancer Center",
+   "location": "Houston, TX",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 04:02",
+   "url": "https://veritahire.com/j/154402771"
+  },
+  {
+   "title": "Junior Clerk (Temporary As-Needed) - Operations - Department of Human Resources (1402)",
+   "employer": "City and County of San Francisco",
+   "location": "San Francisco, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 03:50",
+   "url": "https://veritahire.com/j/154401948"
+  },
+  {
+   "title": "SUE Technician I",
+   "employer": "McKim & Creed, Inc.",
+   "location": "Charlottesville, VA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 03:41",
+   "url": "https://veritahire.com/j/154399819"
+  },
+  {
+   "title": "Apprentice Motorcycle Technician - Treasure Coast Harley-Davidson",
+   "employer": "Sonic Automotive",
+   "location": "Stuart, FL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 03:08",
+   "url": "https://veritahire.com/j/154372237"
+  },
+  {
+   "title": "Teen Parent Specialist I Overnight *Part-Time (10pm - 6am) Various Days",
+   "employer": "Archdiocese of San Antonio",
+   "location": "TX",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 01:59",
+   "url": "https://veritahire.com/j/154329177"
   },
   {
    "title": "tech trainee",
@@ -542,7 +2137,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 05:43",
+   "last_confirmed": "2027-01-02 01:47",
    "url": "https://veritahire.com/j/154329122"
   },
   {
@@ -553,7 +2148,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 05:09",
+   "last_confirmed": "2027-01-02 02:34",
    "url": "https://veritahire.com/j/154306978"
   },
   {
@@ -564,7 +2159,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 05:00",
+   "last_confirmed": "2027-01-01 13:30",
    "url": "https://veritahire.com/j/154289769"
   },
   {
@@ -575,7 +2170,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:51",
+   "last_confirmed": "2027-01-01 13:38",
    "url": "https://veritahire.com/j/154268447"
   },
   {
@@ -586,7 +2181,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:51",
+   "last_confirmed": "2027-01-01 23:55",
    "url": "https://veritahire.com/j/154268350"
   },
   {
@@ -597,7 +2192,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:51",
+   "last_confirmed": "2027-01-01 23:54",
    "url": "https://veritahire.com/j/154268303"
   },
   {
@@ -608,7 +2203,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:49",
+   "last_confirmed": "2027-01-02 03:47",
    "url": "https://veritahire.com/j/154267289"
   },
   {
@@ -619,7 +2214,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:50",
+   "last_confirmed": "2027-01-01 22:55",
    "url": "https://veritahire.com/j/154248071"
   },
   {
@@ -630,7 +2225,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:50",
+   "last_confirmed": "2027-01-01 22:55",
    "url": "https://veritahire.com/j/154247925"
   },
   {
@@ -641,7 +2236,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:34",
+   "last_confirmed": "2027-01-01 22:45",
    "url": "https://veritahire.com/j/154233662"
   },
   {
@@ -652,7 +2247,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:34",
+   "last_confirmed": "2027-01-01 22:45",
    "url": "https://veritahire.com/j/154233273"
   },
   {
@@ -663,7 +2258,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:13",
+   "last_confirmed": "2027-01-01 22:18",
    "url": "https://veritahire.com/j/154209004"
   },
   {
@@ -674,7 +2269,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:10",
+   "last_confirmed": "2027-01-01 22:17",
    "url": "https://veritahire.com/j/154206530"
   },
   {
@@ -685,7 +2280,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:10",
+   "last_confirmed": "2027-01-01 22:17",
    "url": "https://veritahire.com/j/154206338"
   },
   {
@@ -696,7 +2291,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:10",
+   "last_confirmed": "2027-01-01 22:17",
    "url": "https://veritahire.com/j/154206337"
   },
   {
@@ -707,7 +2302,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:10",
+   "last_confirmed": "2027-01-01 22:17",
    "url": "https://veritahire.com/j/154206336"
   },
   {
@@ -718,7 +2313,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:48",
+   "last_confirmed": "2027-01-01 21:54",
    "url": "https://veritahire.com/j/154195482"
   },
   {
@@ -729,7 +2324,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:39",
+   "last_confirmed": "2027-01-01 21:43",
    "url": "https://veritahire.com/j/154184828"
   },
   {
@@ -740,7 +2335,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:27",
+   "last_confirmed": "2027-01-01 21:33",
    "url": "https://veritahire.com/j/154164904"
   },
   {
@@ -751,7 +2346,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:18",
+   "last_confirmed": "2027-01-01 21:30",
    "url": "https://veritahire.com/j/154156935"
   },
   {
@@ -762,7 +2357,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:05",
+   "last_confirmed": "2027-01-01 21:11",
    "url": "https://veritahire.com/j/154142658"
   },
   {
@@ -773,7 +2368,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:58",
+   "last_confirmed": "2027-01-01 21:10",
    "url": "https://veritahire.com/j/154130384"
   },
   {
@@ -784,8 +2379,19 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:58",
+   "last_confirmed": "2027-01-01 21:10",
    "url": "https://veritahire.com/j/154130326"
+  },
+  {
+   "title": "Heavy Equipment Operator or Trainee - Hidden Valley Yard",
+   "employer": "Pinal County",
+   "location": "Maricopa, AZ",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 21:04",
+   "url": "https://veritahire.com/j/154128030"
   },
   {
    "title": "Apprentice / Radiologic Imaging / PRN",
@@ -795,7 +2401,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:54",
+   "last_confirmed": "2027-01-01 21:04",
    "url": "https://veritahire.com/j/154126649"
   },
   {
@@ -806,7 +2412,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:43",
+   "last_confirmed": "2027-01-01 20:58",
    "url": "https://veritahire.com/j/154117954"
   },
   {
@@ -817,7 +2423,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:42",
+   "last_confirmed": "2027-01-01 20:59",
    "url": "https://veritahire.com/j/154115172"
   },
   {
@@ -828,7 +2434,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:42",
+   "last_confirmed": "2027-01-01 20:59",
    "url": "https://veritahire.com/j/154115147"
   },
   {
@@ -839,41 +2445,437 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:42",
+   "last_confirmed": "2027-01-01 20:55",
    "url": "https://veritahire.com/j/154113549"
   },
   {
-   "title": "MEAT/APPRENTICE",
-   "employer": "Kroger",
-   "location": "Madison, WI",
+   "title": "Work From Home | Hotel Reservationist | Entry Level",
+   "employer": "Aisles & Abroad",
+   "location": "FL",
    "remote": false,
-   "employment_type": "part_time",
+   "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:28",
-   "url": "https://veritahire.com/j/154072101"
+   "last_confirmed": "2027-01-01 23:18",
+   "url": "https://veritahire.com/j/155274100"
   },
   {
-   "title": "Revenue Auditor Specialist I",
-   "employer": "Atlantis Casino Resort Spa",
-   "location": "Reno, NV",
+   "title": "Remote Travel Booking Specialist (Entry-Level)",
+   "employer": "Aisles & Abroad",
+   "location": "Denver",
    "remote": false,
-   "employment_type": "full_time",
+   "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:25",
-   "url": "https://veritahire.com/j/154070461"
+   "last_confirmed": "2027-01-01 23:18",
+   "url": "https://veritahire.com/j/155274072"
   },
   {
-   "title": "Associate Financial Advisor- Stillwater, OK",
-   "employer": "University At Albany",
-   "location": "Stillwater, OK",
+   "title": "Entry-Level Remote Travel Assistant",
+   "employer": "Aisles & Abroad",
+   "location": "NJ",
    "remote": false,
-   "employment_type": "full_time",
+   "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:21",
-   "url": "https://veritahire.com/j/154067113"
+   "last_confirmed": "2027-01-01 23:18",
+   "url": "https://veritahire.com/j/155274051"
+  },
+  {
+   "title": "Pharma Field Sales - Cardiometabolic Care Specialist I - Winchester Virginia",
+   "employer": "Novo Nordisk",
+   "location": "Winchester, VA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 21:56",
+   "url": "https://veritahire.com/j/155207910"
+  },
+  {
+   "title": "Associate Production Planner",
+   "employer": "Tru Simulation + Training",
+   "location": "Hunt Valley, MD",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 21:10",
+   "url": "https://veritahire.com/j/155175994"
+  },
+  {
+   "title": "2027 Entry Level - Software Engineer - Aftermarket Programs (TRU Simulation - Lutz, FL)",
+   "employer": "Tru Simulation + Training",
+   "location": "Lutz, FL",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 21:10",
+   "url": "https://veritahire.com/j/155175965"
+  },
+  {
+   "title": "2027 Entry Level - Sales Development Program",
+   "employer": "Tru Simulation + Training",
+   "location": "Wichita, KS",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 21:10",
+   "url": "https://veritahire.com/j/155175964"
+  },
+  {
+   "title": "Maintenance Technician I",
+   "employer": "Veolia North America",
+   "location": "Crossville, TN",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 21:08",
+   "url": "https://veritahire.com/j/155173028"
+  },
+  {
+   "title": "Field Service Technician I",
+   "employer": "Veolia North America",
+   "location": "Wurtland, KY",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 21:08",
+   "url": "https://veritahire.com/j/155173013"
+  },
+  {
+   "title": "Classified Substitute - Campus Monitor",
+   "employer": "La Mesa-Spring Valley School District (certificated)",
+   "location": "Stockton, CA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:47",
+   "url": "https://veritahire.com/j/155121398"
+  },
+  {
+   "title": "Apprentice",
+   "employer": "Acis - Air Conditioning Innovative Solutions, Inc.",
+   "location": "TX",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 20:37",
+   "url": "https://veritahire.com/j/155107966"
+  },
+  {
+   "title": "Entry Level Equipment Technician (South Portland, ME)",
+   "employer": "Texas Instruments",
+   "location": "South Portland, ME",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 19:20",
+   "url": "https://veritahire.com/j/154990342"
+  },
+  {
+   "title": "Entry Level Equipment Technician (Lehi, UT)",
+   "employer": "Texas Instruments",
+   "location": "Lehi, UT",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 19:20",
+   "url": "https://veritahire.com/j/154990341"
+  },
+  {
+   "title": "Entry Level Equipment Technician (Sherman, TX)",
+   "employer": "Texas Instruments",
+   "location": "Sherman, TX",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 19:20",
+   "url": "https://veritahire.com/j/154990340"
+  },
+  {
+   "title": "TCEQ - Engineer I-V",
+   "employer": "State of Texas (CAPPS: TDCJ, OAG, TJJD, DPS ...)",
+   "location": "Austin, TX",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 02:17",
+   "url": "https://veritahire.com/j/154949949"
+  },
+  {
+   "title": "Entry Level Sales Executive - Indiana",
+   "employer": "Medical Diagnostic Laboratories, L.l.c. (mdl)",
+   "location": "Valparaiso, IN",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 18:17",
+   "url": "https://veritahire.com/j/154929820"
+  },
+  {
+   "title": "Entry Level Sales Executive - Sacramento, CA",
+   "employer": "Medical Diagnostic Laboratories, L.l.c. (mdl)",
+   "location": "Sacramento, CA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 18:17",
+   "url": "https://veritahire.com/j/154929819"
+  },
+  {
+   "title": "Entry Level Sales Executive - San Francisco, CA",
+   "employer": "Medical Diagnostic Laboratories, L.l.c. (mdl)",
+   "location": "CA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 18:17",
+   "url": "https://veritahire.com/j/154929818"
+  },
+  {
+   "title": "Information Security Analyst I",
+   "employer": "Geographic Solutions, Inc.",
+   "location": "Palm Harbor, FL",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 17:48",
+   "url": "https://veritahire.com/j/154904903"
+  },
+  {
+   "title": "Associate Production Planner",
+   "employer": "Textron",
+   "location": "Hunt Valley, MD",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 15:49",
+   "url": "https://veritahire.com/j/154760746"
+  },
+  {
+   "title": "Maintenance Apprentice - Level 1",
+   "employer": "George's Inc",
+   "location": "Springdale, AR",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 15:01",
+   "url": "https://veritahire.com/j/154699194"
+  },
+  {
+   "title": "Partner Trainee",
+   "employer": "Sonic Drive-In",
+   "location": "West Monroe, LA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 00:20",
+   "url": "https://veritahire.com/j/154668446"
+  },
+  {
+   "title": "Apprentice Wastewater Treatment Plant Operator",
+   "employer": "Captek® Softgel International",
+   "location": "Vista, CA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:51",
+   "url": "https://veritahire.com/j/154639716"
+  },
+  {
+   "title": "2027 Entry Level - Sales Development Program",
+   "employer": "Textron Aviation",
+   "location": "Wichita, KS",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:07",
+   "url": "https://veritahire.com/j/154612119"
+  },
+  {
+   "title": "2027 Entry Level - Pilot Flight Operations (Pilot Development Program)",
+   "employer": "Textron Aviation",
+   "location": "Wichita, KS",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:07",
+   "url": "https://veritahire.com/j/154612047"
+  },
+  {
+   "title": "2027 Entry Level - Software Engineer - Aftermarket Programs (TRU Simulation - Lutz, FL)",
+   "employer": "Textron Aviation",
+   "location": "Lutz, FL",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:07",
+   "url": "https://veritahire.com/j/154611961"
+  },
+  {
+   "title": "Employer Services Specialist I",
+   "employer": "State of Vermont",
+   "location": "Montpelier, VT",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:13",
+   "url": "https://veritahire.com/j/154561417"
+  },
+  {
+   "title": "Broadband Technician 1",
+   "employer": "Armstrong Group",
+   "location": "Harrisville, WV",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 12:36",
+   "url": "https://veritahire.com/j/154547400"
+  },
+  {
+   "title": "General Utility Worker - Lawrence Technological University",
+   "employer": "Aramark",
+   "location": "MI",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 11:01",
+   "url": "https://veritahire.com/j/154500201"
+  },
+  {
+   "title": "Pharmacy Technician I",
+   "employer": "Brightli",
+   "location": "Columbus, IN",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 10:32",
+   "url": "https://veritahire.com/j/154474276"
+  },
+  {
+   "title": "Mobile Crisis Specialist I",
+   "employer": "Brightli",
+   "location": "Bradenton, FL",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 10:32",
+   "url": "https://veritahire.com/j/154474263"
+  },
+  {
+   "title": "Site Services Specialist I",
+   "employer": "Kcr",
+   "location": "South Farmingdale, NY",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 05:45",
+   "url": "https://veritahire.com/j/154460611"
+  },
+  {
+   "title": "Psychiatric Technician I - Nursing Services Float Pool",
+   "employer": "Saint Francis Health System",
+   "location": "OK",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 05:09",
+   "url": "https://veritahire.com/j/154425475"
+  },
+  {
+   "title": "Nurse Technician Trainee Program Partnered with Tulsa Tech March Class",
+   "employer": "Saint Francis Health System",
+   "location": "OK",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 05:09",
+   "url": "https://veritahire.com/j/154425474"
+  },
+  {
+   "title": "Entry Level Sales Executive - Dover/Newark, DE",
+   "employer": "Genesis Biotechnology Group",
+   "location": "DE",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 04:15",
+   "url": "https://veritahire.com/j/154413730"
+  },
+  {
+   "title": "Entry Level Tax Preparer",
+   "employer": "Jackson Hewitt",
+   "location": "Austin, TX",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 04:01",
+   "url": "https://veritahire.com/j/154402761"
+  },
+  {
+   "title": "Pharmacy Technician I -- Inpatient 7/70",
+   "employer": "Children's Wisconsin",
+   "location": "Milwaukee, WI",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 13:31",
+   "url": "https://veritahire.com/j/154369845"
+  },
+  {
+   "title": "Entry-Level Police Officer",
+   "employer": "City of Bowling Green, Oh",
+   "location": "Bowling Green, OH",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-02 03:03",
+   "url": "https://veritahire.com/j/154359121"
+  },
+  {
+   "title": "Logistics Analyst I",
+   "employer": "Primoris Services",
+   "location": "Dallas, TX",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2027-01-01",
+   "last_confirmed": "2027-01-01 06:31",
+   "url": "https://veritahire.com/j/154346846"
   },
   {
    "title": "GNC Engineer Entry Level",
@@ -883,7 +2885,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:50",
+   "last_confirmed": "2027-01-01 23:54",
    "url": "https://veritahire.com/j/154267766"
   },
   {
@@ -894,7 +2896,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:28",
+   "last_confirmed": "2027-01-01 23:29",
    "url": "https://veritahire.com/j/154261317"
   },
   {
@@ -905,7 +2907,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:27",
+   "last_confirmed": "2027-01-01 23:53",
    "url": "https://veritahire.com/j/154260805"
   },
   {
@@ -916,7 +2918,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:27",
+   "last_confirmed": "2027-01-01 23:53",
    "url": "https://veritahire.com/j/154260804"
   },
   {
@@ -927,7 +2929,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:27",
+   "last_confirmed": "2027-01-01 23:53",
    "url": "https://veritahire.com/j/154260803"
   },
   {
@@ -938,7 +2940,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:01",
+   "last_confirmed": "2027-01-02 05:01",
    "url": "https://veritahire.com/j/154251708"
   },
   {
@@ -949,7 +2951,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:00",
+   "last_confirmed": "2027-01-02 05:01",
    "url": "https://veritahire.com/j/154249881"
   },
   {
@@ -960,7 +2962,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 03:00",
+   "last_confirmed": "2027-01-02 05:01",
    "url": "https://veritahire.com/j/154249819"
   },
   {
@@ -971,7 +2973,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:34",
+   "last_confirmed": "2027-01-01 22:45",
    "url": "https://veritahire.com/j/154233183"
   },
   {
@@ -982,7 +2984,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:34",
+   "last_confirmed": "2027-01-01 22:45",
    "url": "https://veritahire.com/j/154233147"
   },
   {
@@ -993,7 +2995,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:34",
+   "last_confirmed": "2027-01-01 22:45",
    "url": "https://veritahire.com/j/154233144"
   },
   {
@@ -1004,7 +3006,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 02:15",
+   "last_confirmed": "2027-01-01 22:20",
    "url": "https://veritahire.com/j/154210840"
   },
   {
@@ -1015,7 +3017,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:49",
+   "last_confirmed": "2027-01-01 21:55",
    "url": "https://veritahire.com/j/154195674"
   },
   {
@@ -1026,7 +3028,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:49",
+   "last_confirmed": "2027-01-01 21:55",
    "url": "https://veritahire.com/j/154195673"
   },
   {
@@ -1037,7 +3039,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:49",
+   "last_confirmed": "2027-01-01 21:55",
    "url": "https://veritahire.com/j/154195672"
   },
   {
@@ -1048,7 +3050,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 01:06",
+   "last_confirmed": "2027-01-01 21:17",
    "url": "https://veritahire.com/j/154150542"
   },
   {
@@ -1059,30 +3061,8 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:59",
+   "last_confirmed": "2027-01-02 04:20",
    "url": "https://veritahire.com/j/154130471"
-  },
-  {
-   "title": "Field Service Technician I",
-   "employer": "Veolia North America",
-   "location": "Wurtland, KY",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:55",
-   "url": "https://veritahire.com/j/154127662"
-  },
-  {
-   "title": "Maintenance Technician I",
-   "employer": "Veolia North America",
-   "location": "Midway, TN",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:55",
-   "url": "https://veritahire.com/j/154127660"
   },
   {
    "title": "Pool Maintenance Specialist Trainee",
@@ -1092,2219 +3072,8 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:36",
+   "last_confirmed": "2027-01-01 20:55",
    "url": "https://veritahire.com/j/154102174"
-  },
-  {
-   "title": "Apprentice Service Technician - Ken Garff Land Rover Lehi",
-   "employer": "Ken Garff Automotive Group",
-   "location": "Jaguar Land Rover Lehi – Lehi, UT",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:30",
-   "url": "https://veritahire.com/j/154076819"
-  },
-  {
-   "title": "L&D Specialist I",
-   "employer": "Johnson & Johnson",
-   "location": "Milpitas, CA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2027-01-01",
-   "last_confirmed": "2027-01-01 00:06",
-   "url": "https://veritahire.com/j/154035068"
-  },
-  {
-   "title": "Environmental Services Aide I - Main Campus (Dayshift)",
-   "employer": "Memorial Sloan Kettering Cancer Center",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$23.49–$32.46/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:47",
-   "url": "https://veritahire.com/j/154016547"
-  },
-  {
-   "title": "Dental Assistant - Entry Level",
-   "employer": "Aspen Dental",
-   "location": "Ellsworth, ME",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$20 - $24 / hour",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:47",
-   "url": "https://veritahire.com/j/154016520"
-  },
-  {
-   "title": "Electrician Apprentice",
-   "employer": "Engie",
-   "location": "IA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$43K–$65K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:44",
-   "url": "https://veritahire.com/j/154011845"
-  },
-  {
-   "title": "Seasonal Warehouse Associate I - Mid Shift",
-   "employer": "Safelite",
-   "location": "Katy, TX",
-   "remote": false,
-   "employment_type": "seasonal",
-   "pay_as_posted": "$19/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:43",
-   "url": "https://veritahire.com/j/154010216"
-  },
-  {
-   "title": "Distribution Technician I",
-   "employer": "Philips",
-   "location": "Phoenix, AZ",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$14.96–$23.94/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:34",
-   "url": "https://veritahire.com/j/153990666"
-  },
-  {
-   "title": "FT Pharmacy Technician I",
-   "employer": "Hannaford Supermarkets",
-   "location": "Rome, NY",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$16–$21.40/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:32",
-   "url": "https://veritahire.com/j/153983917"
-  },
-  {
-   "title": "Registered Nurse New Graduate Medical/Orthopedic Unit",
-   "employer": "Intermountain Health",
-   "location": "UT",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$32.27/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:32",
-   "url": "https://veritahire.com/j/153980764"
-  },
-  {
-   "title": "Registered Nurse New Graduate Med/Surg",
-   "employer": "Intermountain Health",
-   "location": "UT",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$32.27/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:32",
-   "url": "https://veritahire.com/j/153980761"
-  },
-  {
-   "title": "Patient Experience Specialist I (0005G)",
-   "employer": "Axis Health System",
-   "location": "Pagosa Springs, CO",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$18.50 - $19.55 Hourly",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:30",
-   "url": "https://veritahire.com/j/153971537"
-  },
-  {
-   "title": "Auto/Heavy Equipment Technician I ( 2nd shift)",
-   "employer": "Louisville Metropolitan Sewer District",
-   "location": "Louisville, KY",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$75,150.40 Annually",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:24",
-   "url": "https://veritahire.com/j/153969293"
-  },
-  {
-   "title": "Associate Financial Advisor",
-   "employer": "Royal Bank of Canada (RBC)",
-   "location": "Mount Laurel Township, NJ",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$50K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:18",
-   "url": "https://veritahire.com/j/153960615"
-  },
-  {
-   "title": "Dealership Accountant I",
-   "employer": "Lithia & Driveway",
-   "location": "Eugene, OR",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$16–$25.50/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:17",
-   "url": "https://veritahire.com/j/153959102"
-  },
-  {
-   "title": "Roadway Programs Technician 1",
-   "employer": "Commonwealth of Pennsylvania",
-   "location": "Columbia County, PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$41,506.00 - $61,927.00 Annually",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:17",
-   "url": "https://veritahire.com/j/153958948"
-  },
-  {
-   "title": "Records Specialist 1 - SCI Laurel Highlands",
-   "employer": "Commonwealth of Pennsylvania",
-   "location": "Somerset County, PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$41,506.00 - $61,927.00 Annually",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:17",
-   "url": "https://veritahire.com/j/153958943"
-  },
-  {
-   "title": "Location Reference System Driver (Roadway Programs Technician 1)",
-   "employer": "Commonwealth of Pennsylvania",
-   "location": "Dauphin County, PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$41,506.00 - $61,927.00 Annually",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:17",
-   "url": "https://veritahire.com/j/153958935"
-  },
-  {
-   "title": "Patient Care Technician - Multi Campus",
-   "employer": "Ellis Medicine",
-   "location": "Schenectady, NY",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$17.46–$25.32/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:00",
-   "url": "https://veritahire.com/j/153924600"
-  },
-  {
-   "title": "Entry Level Service Advisor | Prince William County",
-   "employer": "Virginia Tire & Auto",
-   "location": "Gainesville, VA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$15-$22 an hour",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:49",
-   "url": "https://veritahire.com/j/153917792"
-  },
-  {
-   "title": "Apprentice, Driver Commercial",
-   "employer": "Waste Management",
-   "location": "Oakland, CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$30.34/ hour",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:47",
-   "url": "https://veritahire.com/j/153914050"
-  },
-  {
-   "title": "PROGRAM ELIGIBILITY SPECIALIST I",
-   "employer": "State of Arkansas",
-   "location": "AR",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$47K–$70K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:40",
-   "url": "https://veritahire.com/j/153911736"
-  },
-  {
-   "title": "PT Pharmacy Technician I",
-   "employer": "Hannaford Supermarkets",
-   "location": "Buxton, ME",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$16–$21.40/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:33",
-   "url": "https://veritahire.com/j/153911310"
-  },
-  {
-   "title": "Associate Business Analysis - Camp Hill, PA",
-   "employer": "Gainwell Technologies",
-   "location": "PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$41,400.00 - $59,100.00 per year",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:19",
-   "url": "https://veritahire.com/j/153897319"
-  },
-  {
-   "title": "Maintenance Apprentice",
-   "employer": "Bimbo Bakeries USA",
-   "location": "Escondido, CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$30.17/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:17",
-   "url": "https://veritahire.com/j/153894772"
-  },
-  {
-   "title": "DOLA - Property Tax Specialist I (Assessment Resources)",
-   "employer": "State of Colorado",
-   "location": "Denver Metro, CO",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$4,955.00 - $6,442.00 Monthly",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:17",
-   "url": "https://veritahire.com/j/153894370"
-  },
-  {
-   "title": "Corrections Specialist 1",
-   "employer": "State of Washington",
-   "location": "Franklin County – Connell, WA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$5,703.00 - $7,669.00 Monthly",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:16",
-   "url": "https://veritahire.com/j/153894214"
-  },
-  {
-   "title": "Processing Specialist I Weekend",
-   "employer": "Norfolk Iron & Metal",
-   "location": "Emporia, KS",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$21.11/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:09",
-   "url": "https://veritahire.com/j/153888266"
-  },
-  {
-   "title": "Associate Software Engineer",
-   "employer": "Agiliti",
-   "location": "Eden Prairie, MN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$71K–$114K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:09",
-   "url": "https://veritahire.com/j/153887309"
-  },
-  {
-   "title": "Sales Consultant Trainee - Part Time",
-   "employer": "CarMax",
-   "location": "Wichita, KS",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$65,000 annually",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:08",
-   "url": "https://veritahire.com/j/153885495"
-  },
-  {
-   "title": "Reconditioning Associate I-Satellite Flow",
-   "employer": "CarMax",
-   "location": "McKinney, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$18.77/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:08",
-   "url": "https://veritahire.com/j/153885229"
-  },
-  {
-   "title": "Yard Technician 1",
-   "employer": "Holt of California",
-   "location": "Pleasant Grove, CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$21–$23/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:07",
-   "url": "https://veritahire.com/j/153879316"
-  },
-  {
-   "title": "Administrative Specialist I",
-   "employer": "Pender County",
-   "location": "Burgaw, NC",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$37,426.21 - $55,671.49 Annually",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:46",
-   "url": "https://veritahire.com/j/153857103"
-  },
-  {
-   "title": "Patient Services Associate I - Minneapolis, MN",
-   "employer": "Planned Parenthood North Central States",
-   "location": "Minneapolis, MN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$19-$23 per hour",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:44",
-   "url": "https://veritahire.com/j/153856471"
-  },
-  {
-   "title": "Learning and Development Training Specialist I, II - Family Wellness Warriors - Corrections/Reentry Hiland",
-   "employer": "SCF New Branding 2018",
-   "location": "Anchorage, AK",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$67K–$89K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:39",
-   "url": "https://veritahire.com/j/153851708"
-  },
-  {
-   "title": "Service Technician Trainee | Paid Training Provided | $22 per hour",
-   "employer": "Auto-chlor System",
-   "location": "Van Nuys, CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$22 per hour",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:38",
-   "url": "https://veritahire.com/j/153849951"
-  },
-  {
-   "title": "Associate I - Advisory",
-   "employer": "Marsh McLennan",
-   "location": "Atlanta, GA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$74K–$157K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:18",
-   "url": "https://veritahire.com/j/153824640"
-  },
-  {
-   "title": "Patient Care Technician I - Per Diem, Days 7a-7p, Mother Baby, Atlantic Health Overlook Medical Center",
-   "employer": "Atlantic Health System",
-   "location": "Summit, NJ",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$22.07/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:18",
-   "url": "https://veritahire.com/j/153824082"
-  },
-  {
-   "title": "Sanitation Technician I",
-   "employer": "In-N-Out Burger",
-   "location": "Chino, CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$25.75–$27.25/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 20:48",
-   "url": "https://veritahire.com/j/153776908"
-  },
-  {
-   "title": "Entry Level Assembler",
-   "employer": "Aerotek",
-   "location": "Allendale, NJ",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$17–$18/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 20:42",
-   "url": "https://veritahire.com/j/153774216"
-  },
-  {
-   "title": "Electrician Assembly Technician *Entry Level*",
-   "employer": "Automation Personnel Services, Inc.",
-   "location": "Lewisville, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$20.00",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:29",
-   "url": "https://veritahire.com/j/153729679"
-  },
-  {
-   "title": "Field Service Technician I - Manchester, NH",
-   "employer": "Veralto",
-   "location": "Manchester, NH",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$29–$31/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 20:04",
-   "url": "https://veritahire.com/j/153724188"
-  },
-  {
-   "title": "NES Midwest - Outreach Specialist I",
-   "employer": "Am Conservation",
-   "location": "Cincinnati, OH",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$45,000 to $50,000 annually",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:40",
-   "url": "https://veritahire.com/j/153701222"
-  },
-  {
-   "title": "Test Engineer I",
-   "employer": "Plexus Corp.",
-   "location": "Buffalo Grove, IL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$65K–$98K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:15",
-   "url": "https://veritahire.com/j/153671743"
-  },
-  {
-   "title": "Dealer Trainee - Part Time (Tropicana Atlantic City)",
-   "employer": "Caesars Entertainment",
-   "location": "Atlantic City, NJ",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$20.00/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:14",
-   "url": "https://veritahire.com/j/153671211"
-  },
-  {
-   "title": "Electrical Engineer I",
-   "employer": "Freeport-McMoRan",
-   "location": "AZ",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$75K–$104K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:11",
-   "url": "https://veritahire.com/j/153667437"
-  },
-  {
-   "title": "Entry Level Data Center Technician Opportunity, Upskilling Opportunity & Training Provided",
-   "employer": "TEKSystems",
-   "location": "Cedar Rapids, IA",
-   "remote": false,
-   "employment_type": "contract",
-   "pay_as_posted": "$22/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:04",
-   "url": "https://veritahire.com/j/153648351"
-  },
-  {
-   "title": "Entry Level Auto Finance Rep",
-   "employer": "TEKSystems",
-   "location": "Coppell, TX",
-   "remote": false,
-   "employment_type": "contract",
-   "pay_as_posted": "$23.00 - $25.50/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:04",
-   "url": "https://veritahire.com/j/153648123"
-  },
-  {
-   "title": "Entry-Level Client Services Associate | Recent Graduates Welcome",
-   "employer": "TEKSystems",
-   "location": "Tempe, AZ",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$52000.00 - $52000.00/yr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:04",
-   "url": "https://veritahire.com/j/153648002"
-  },
-  {
-   "title": "Data, Privacy, & Cybersecurity Associate Attorneys",
-   "employer": "United Future",
-   "location": "San Francisco, CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$235K–$390K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:02",
-   "url": "https://veritahire.com/j/153644679"
-  },
-  {
-   "title": "LOS ANGELES - LABOR & EMPLOYMENT ASSOCIATE ATTORNEY",
-   "employer": "United Future",
-   "location": "Los Angeles, CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$275,000 - $330,000 annually",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:02",
-   "url": "https://veritahire.com/j/153644669"
-  },
-  {
-   "title": "Associate Attorney (Workers' Compensation Defense) - NorCA",
-   "employer": "United Future",
-   "location": "Sacramento, CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$100K–$220K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:02",
-   "url": "https://veritahire.com/j/153644659"
-  },
-  {
-   "title": "Process Engineer 1",
-   "employer": "Actalent",
-   "location": "Pryor, OK",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$65000.00 - $80000.00/yr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:01",
-   "url": "https://veritahire.com/j/153641588"
-  },
-  {
-   "title": "Payroll Compliance Analyst I",
-   "employer": "Republic Services",
-   "location": "Phoenix, AZ",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$58K–$80K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 18:59",
-   "url": "https://veritahire.com/j/153635216"
-  },
-  {
-   "title": "Pharmacy Technician I (Prior Authorization)",
-   "employer": "Centene",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$15.87–$27.25/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 18:11",
-   "url": "https://veritahire.com/j/153604995"
-  },
-  {
-   "title": "RN - Off Campus Emergency Department - Union Gap",
-   "employer": "MultiCare",
-   "location": "WA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$43.41–$78.55/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 18:11",
-   "url": "https://veritahire.com/j/153604696"
-  },
-  {
-   "title": "Products Liability Litigation - Associate (Junior to Mid-Level)",
-   "employer": "Greenberg Traurig, LLP",
-   "location": "CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$240K–$365K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 18:03",
-   "url": "https://veritahire.com/j/153595961"
-  },
-  {
-   "title": "RECORDS SPECIALIST (Personnel Analyst I) - Range 12 / NON",
-   "employer": "Municipality of Anchorage",
-   "location": "Anchorage, AK",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$27.00 - $39.92 Hourly",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:28",
-   "url": "https://veritahire.com/j/153547610"
-  },
-  {
-   "title": "Department Support Specialist I - Kelsey Seybold Clinic - Springwoods Village Campus",
-   "employer": "UnitedHealth Group",
-   "location": "Spring, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$18 - $32 per hour",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:21",
-   "url": "https://veritahire.com/j/153543408"
-  },
-  {
-   "title": "RN Coordinator - Lake Houston Campus Kelsey Seybold",
-   "employer": "UnitedHealth Group",
-   "location": "Humble, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$35.00 to $63.00 per hour",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:21",
-   "url": "https://veritahire.com/j/153543307"
-  },
-  {
-   "title": "Residential Remodeling Trainee - Paid Training, W2",
-   "employer": "West Shore Home",
-   "location": "Phoenix, AZ",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$18-$21 per hour",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:21",
-   "url": "https://veritahire.com/j/153543170"
-  },
-  {
-   "title": "Pharmacy Technician I - Inpatient Pharmacy",
-   "employer": "Mass General Brigham",
-   "location": "NH",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$21.75 - $24.40/Hour",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 20:09",
-   "url": "https://veritahire.com/j/153534277"
-  },
-  {
-   "title": "Receiving Technician I",
-   "employer": "Hydrochem LLC",
-   "location": "El Dorado, AR",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$28.90/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:48",
-   "url": "https://veritahire.com/j/153525166"
-  },
-  {
-   "title": "Dish Machine Operator (Entry Level)",
-   "employer": "Noo-kayet Investments",
-   "location": "Kingston, WA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$18–$18.50/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:37",
-   "url": "https://veritahire.com/j/153510130"
-  },
-  {
-   "title": "NHSS Resource Center Graduate Research Assistant",
-   "employer": "University of Hawai'i",
-   "location": "Honolulu, HI",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$32K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:26",
-   "url": "https://veritahire.com/j/153494401"
-  },
-  {
-   "title": "Plumbing Install Apprentice",
-   "employer": "Bell Brothers",
-   "location": "Hayward, CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$45K–$65K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:23",
-   "url": "https://veritahire.com/j/153493713"
-  },
-  {
-   "title": "Warehouse Associate I",
-   "employer": "Patterson Companies",
-   "location": "Kent, WA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$20.50/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:15",
-   "url": "https://veritahire.com/j/153488679"
-  },
-  {
-   "title": "EEG Technician I PRN",
-   "employer": "AdventHealth (jobs.adventhealth.com)",
-   "location": "Orlando, FL",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$21.17–$39.38/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 04:17",
-   "url": "https://veritahire.com/j/153482791"
-  },
-  {
-   "title": "Youth Associate (Library Associate I)",
-   "employer": "City of Norfolk, VA",
-   "location": "Norfolk, VA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$47,262.29 - $79,180.82 Annually",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:54",
-   "url": "https://veritahire.com/j/153471495"
-  },
-  {
-   "title": "Transportation Engineer/Transportation Engineering Associate I (61036079)",
-   "employer": "State of South Carolina",
-   "location": "Lexington County, SC",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$65,000.00 - $90,372.00 Annually",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:37",
-   "url": "https://veritahire.com/j/153461989"
-  },
-  {
-   "title": "Junior Data Analyst",
-   "employer": "Engineering Services Network - Esn",
-   "location": "Portsmouth, VA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$40000 - $43000 per year",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:37",
-   "url": "https://veritahire.com/j/153461897"
-  },
-  {
-   "title": "Entry-level Auto Technician (2nd shift)",
-   "employer": "Carvana",
-   "location": "Tolleson, AZ",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$16–$18/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:08",
-   "url": "https://veritahire.com/j/153445330"
-  },
-  {
-   "title": "Entry-level Auto Technician",
-   "employer": "Carvana",
-   "location": "Oklahoma City, OK",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$16.00 - $18.00 hourly",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:08",
-   "url": "https://veritahire.com/j/153445328"
-  },
-  {
-   "title": "Entry-Level Automotive Parts Associate (2nd Shift)",
-   "employer": "Carvana",
-   "location": "Haines City, FL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$17.00/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:08",
-   "url": "https://veritahire.com/j/153445326"
-  },
-  {
-   "title": "Medical Laboratory Scientist I, Hematology - Evening",
-   "employer": "Mass General Brigham",
-   "location": "MA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$33–$48.84/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 20:08",
-   "url": "https://veritahire.com/j/153444689"
-  },
-  {
-   "title": "QA Specialist I, Sterile Products",
-   "employer": "United Therapeutics Corporation",
-   "location": "Silver Spring, MD",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$64K–$85K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:06",
-   "url": "https://veritahire.com/j/153442647"
-  },
-  {
-   "title": "Substance Use Disorder Professional Trainee (SUDPT)",
-   "employer": "Therapeutic Health Services",
-   "location": "WA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$25.80–$29.80/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:04",
-   "url": "https://veritahire.com/j/153439152"
-  },
-  {
-   "title": "Auto Glass Installation Technician Trainee",
-   "employer": "Safelite",
-   "location": "Hopkinsville, KY",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$20.65/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:43",
-   "url": "https://veritahire.com/j/154010208"
-  },
-  {
-   "title": "Entry Level Tire Technician",
-   "employer": "Tire Discounters, Inc.",
-   "location": "Troy, OH",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$14–$16/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:41",
-   "url": "https://veritahire.com/j/154006853"
-  },
-  {
-   "title": "Policy Service Specialist I",
-   "employer": "State of Montana",
-   "location": "AL",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$41K–$49K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:50",
-   "url": "https://veritahire.com/j/153918860"
-  },
-  {
-   "title": "CDL A Trainee - No CDL A",
-   "employer": "Mclane Company, Inc.",
-   "location": "Lockbourne, OH",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$90K–$95K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 01:34",
-   "url": "https://veritahire.com/j/153898355"
-  },
-  {
-   "title": "Warehouse Specialist I-3",
-   "employer": "Mclane Company, Inc.",
-   "location": "Haines City, FL",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$20.55/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 01:34",
-   "url": "https://veritahire.com/j/153898351"
-  },
-  {
-   "title": "Driver, Trainee Component-1",
-   "employer": "Mclane Company, Inc.",
-   "location": "Guilderland Ctr., NY",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$80K–$90K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 01:34",
-   "url": "https://veritahire.com/j/153898343"
-  },
-  {
-   "title": "Information Technology Specialist I/II",
-   "employer": "St. Croix County",
-   "location": "Hudson, WI",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$29.02–$32.83/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:06",
-   "url": "https://veritahire.com/j/153878329"
-  },
-  {
-   "title": "Packaging Associate I",
-   "employer": "Curio Wellness",
-   "location": "Cockeysville, MD",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$16–$17/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:04",
-   "url": "https://veritahire.com/j/153871271"
-  },
-  {
-   "title": "Technician I, Ophthalmology (On Call)",
-   "employer": "Kaiser Permanente",
-   "location": "Atlanta, GA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$28.70–$37.07/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:45",
-   "url": "https://veritahire.com/j/153856903"
-  },
-  {
-   "title": "Building Automation Systems Technician 1",
-   "employer": "Slippery Rock University of Pennsylvania",
-   "location": "Slippery Rock, PA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$50K–$60K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:14",
-   "url": "https://veritahire.com/j/153818474"
-  },
-  {
-   "title": "IT Technician I",
-   "employer": "Banner Health",
-   "location": "CO",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$24.81–$37.21/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:00",
-   "url": "https://veritahire.com/j/153779058"
-  },
-  {
-   "title": "Patient Care Technician I- Inpatient, 4 East, 24 Hour, Evenings",
-   "employer": "Umass Memorial Health",
-   "location": "Worcester, MA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$18.92–$26.96/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 02:13",
-   "url": "https://veritahire.com/j/153745761"
-  },
-  {
-   "title": "Maintenance Apprentice",
-   "employer": "JLL",
-   "location": "Chicago, IL",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$45K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 00:01",
-   "url": "https://veritahire.com/j/153712720"
-  },
-  {
-   "title": "Central Services Technician I (Cagewashing)",
-   "employer": "Charles River Laboratories",
-   "location": "MA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$22.03 - $25.70 per hour",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 01:34",
-   "url": "https://veritahire.com/j/153712018"
-  },
-  {
-   "title": "Animal Care Technician I",
-   "employer": "Charles River Laboratories",
-   "location": "IL",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$20.86 per hour",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 01:34",
-   "url": "https://veritahire.com/j/153712015"
-  },
-  {
-   "title": "Personal Banker Associate I",
-   "employer": "Fifth Third Bank",
-   "location": "San Jose, CA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$70K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:35",
-   "url": "https://veritahire.com/j/153693162"
-  },
-  {
-   "title": "CDL Trainee",
-   "employer": "Heidelberg Materials",
-   "location": "Spring, TX",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$17.38/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:32",
-   "url": "https://veritahire.com/j/153687913"
-  },
-  {
-   "title": "Air Quality Technician 1 (20063264 & 20075055) Ohio Adjutant General's Department (Civil Svc)repost",
-   "employer": "State of Ohio",
-   "location": "Columbus, OH",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$24.27 per hour",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:06",
-   "url": "https://veritahire.com/j/153653909"
-  },
-  {
-   "title": "Manufacturing Associate I",
-   "employer": "Moderna",
-   "location": "MA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$54K–$86K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 05:30",
-   "url": "https://veritahire.com/j/153611800"
-  },
-  {
-   "title": "Materials Test Lab Technician I",
-   "employer": "Karman Space & Defense",
-   "location": "Seattle, WA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$23.50–$32/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 18:26",
-   "url": "https://veritahire.com/j/153608290"
-  },
-  {
-   "title": "Manufacturing Technician 1",
-   "employer": "FormFactor",
-   "location": "Livermore, CA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$19.30–$25.36/hr",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 05:32",
-   "url": "https://veritahire.com/j/153568934"
-  },
-  {
-   "title": "WASTEWATER PLANT OPERATOR TRAINEE",
-   "employer": "The City of Miramar, Florida",
-   "location": "Miramar, FL",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$44,214.23 - $65,448.20 Annually",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:15",
-   "url": "https://veritahire.com/j/153539513"
-  },
-  {
-   "title": "Retail Pharmacy Tech Trainee",
-   "employer": "Mass General Brigham",
-   "location": "MA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$24.64 - $47.25/Hour",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 20:09",
-   "url": "https://veritahire.com/j/153534485"
-  },
-  {
-   "title": "Child Welfare Services Technician 1 (CRRU)",
-   "employer": "Team Georgia",
-   "location": "GA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$35K",
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:34",
-   "url": "https://veritahire.com/j/153436453"
-  },
-  {
-   "title": "Field Apprentice Battery Technician",
-   "employer": "Concentric Power Services",
-   "location": "West Allis, WI",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:55",
-   "url": "https://veritahire.com/j/154022051"
-  },
-  {
-   "title": "Registered Nurse (RN)-University Inpatient Rehab Hospital-PT DAYS (4611)",
-   "employer": "Brooks Rehabilitation",
-   "location": "FL",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:41",
-   "url": "https://veritahire.com/j/154007959"
-  },
-  {
-   "title": "Maintenance Repair Technician I - CVG Airport",
-   "employer": "Oshkosh",
-   "location": "Hebron, KY",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:39",
-   "url": "https://veritahire.com/j/154004306"
-  },
-  {
-   "title": "Truck Driver Apprentice",
-   "employer": "Suburban Propane",
-   "location": "Watsontown, PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:23",
-   "url": "https://veritahire.com/j/153968214"
-  },
-  {
-   "title": "Campus Care Aide, Part Time",
-   "employer": "Providence Life Services",
-   "location": "Elmhurst, IL",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:22",
-   "url": "https://veritahire.com/j/153966536"
-  },
-  {
-   "title": "Insurance Sales Trainee/ Sales Representative",
-   "employer": "Freeway Insurance Services America, LLC",
-   "location": "Decatur, AL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:18",
-   "url": "https://veritahire.com/j/153959326"
-  },
-  {
-   "title": "University Talent Advisor II",
-   "employer": "Gm Financial",
-   "location": "Fort Worth, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:04",
-   "url": "https://veritahire.com/j/153939475"
-  },
-  {
-   "title": "Management Trainee",
-   "employer": "Cintas",
-   "location": "OH",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 02:13",
-   "url": "https://veritahire.com/j/153939379"
-  },
-  {
-   "title": "Entry Level General Service Technician -Fairfax County",
-   "employer": "Virginia Tire & Auto",
-   "location": "Herndon, VA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:49",
-   "url": "https://veritahire.com/j/153917812"
-  },
-  {
-   "title": "Automotive | Apprentice Technician",
-   "employer": "Virginia Tire & Auto",
-   "location": "Vienna, VA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:49",
-   "url": "https://veritahire.com/j/153917802"
-  },
-  {
-   "title": "Patient Services Specialist I | Primary Care | Frisco, TX",
-   "employer": "Baylor Scott & White Health",
-   "location": "Frisco, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:49",
-   "url": "https://veritahire.com/j/153917627"
-  },
-  {
-   "title": "Patient Services Specialist I - M-F, 8am-5pm",
-   "employer": "Baylor Scott & White Health",
-   "location": "Waco, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:49",
-   "url": "https://veritahire.com/j/153916495"
-  },
-  {
-   "title": "Patient Services Specialist I | Occupational Medicine | Temple, TX",
-   "employer": "Baylor Scott & White Health",
-   "location": "Temple, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:49",
-   "url": "https://veritahire.com/j/153916356"
-  },
-  {
-   "title": "Phlebotomy Technician I - NICU - 75%",
-   "employer": "University of Iowa",
-   "location": "Iowa City, IA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:19",
-   "url": "https://veritahire.com/j/153897284"
-  },
-  {
-   "title": "Banking and Financial Services Associate Attorney - Austin",
-   "employer": "Stinson LLP",
-   "location": "Austin, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:17",
-   "url": "https://veritahire.com/j/153894648"
-  },
-  {
-   "title": "GN Graduate Nurse - Nursing Resources",
-   "employer": "Penn State Health",
-   "location": "Camp Hill, PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:15",
-   "url": "https://veritahire.com/j/153894188"
-  },
-  {
-   "title": "Graduate Nurse, Multiple Opportunities - Canonsburg",
-   "employer": "Highmark Health",
-   "location": "Canonsburg, PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:09",
-   "url": "https://veritahire.com/j/153890276"
-  },
-  {
-   "title": "Graduate Nurse - Multiple Opportunities, Jefferson - Sign On Bonus",
-   "employer": "Highmark Health",
-   "location": "Jefferson Hills, PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:09",
-   "url": "https://veritahire.com/j/153890193"
-  },
-  {
-   "title": "Maintenance Technician Opportunities (Universal Technical Institute Students/Graduates) - Austin, TX Area",
-   "employer": "Dominium Management Services",
-   "location": "Austin, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:07",
-   "url": "https://veritahire.com/j/153881742"
-  },
-  {
-   "title": "Associate Attorney",
-   "employer": "Mg+m the Law Firm",
-   "location": "Providence, RI",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:44",
-   "url": "https://veritahire.com/j/153856788"
-  },
-  {
-   "title": "Respiratory Therapist Registered (RRT) New Graduate/Respiratory Therapist Certified (CRT) New Graduate",
-   "employer": "Geisinger",
-   "location": "Danville, PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:40",
-   "url": "https://veritahire.com/j/153852339"
-  },
-  {
-   "title": "Machine Operator (Entry Level) Night Shift",
-   "employer": "Oil States International, Inc.",
-   "location": "Lampasas, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:37",
-   "url": "https://veritahire.com/j/153849808"
-  },
-  {
-   "title": "Analytical Chemist, Entry Level",
-   "employer": "Eurofins",
-   "location": "Easton, MD",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:28",
-   "url": "https://veritahire.com/j/153830498"
-  },
-  {
-   "title": "Termite Technician Trainee",
-   "employer": "Rentokil",
-   "location": "Erlanger, KY",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:27",
-   "url": "https://veritahire.com/j/153828831"
-  },
-  {
-   "title": "Quality Assurance Specialist I",
-   "employer": "APM Manufacturing",
-   "location": "Orange, CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:14",
-   "url": "https://veritahire.com/j/153817788"
-  },
-  {
-   "title": "ENTRY LEVEL ASSEMBLER START ASAP",
-   "employer": "Aerotek",
-   "location": "Everett, WA",
-   "remote": false,
-   "employment_type": "contract",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 20:41",
-   "url": "https://veritahire.com/j/153772930"
-  },
-  {
-   "title": "Production Associate START ASAP ENTRY LEVEL",
-   "employer": "Aerotek",
-   "location": "Redmond, WA",
-   "remote": false,
-   "employment_type": "contract",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 20:41",
-   "url": "https://veritahire.com/j/153772922"
-  },
-  {
-   "title": "Service Desk Technician I",
-   "employer": "Aeroflow Health",
-   "location": "Asheville, NC",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 20:39",
-   "url": "https://veritahire.com/j/153769085"
-  },
-  {
-   "title": "CPI Investigation Worker Trainee After Hours Response",
-   "employer": "Texas Health & Human Services Commission",
-   "location": "TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 20:39",
-   "url": "https://veritahire.com/j/153768404"
-  },
-  {
-   "title": "Respiratory Clinician Student, Per Diem/Part Time [July 2027 Start Date], University Campus",
-   "employer": "Umass Memorial Health",
-   "location": "Worcester, MA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 02:13",
-   "url": "https://veritahire.com/j/153745775"
-  },
-  {
-   "title": "Belt Technician I",
-   "employer": "Megadyne Americas",
-   "location": "Franklin Park, IL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 20:30",
-   "url": "https://veritahire.com/j/153740066"
-  },
-  {
-   "title": "Physical Therapist- New Graduate Opportunity",
-   "employer": "BAYADA Home Health Care",
-   "location": "Pittsboro, NC",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 20:03",
-   "url": "https://veritahire.com/j/153721657"
-  },
-  {
-   "title": "Customer Service Associate I",
-   "employer": "Dollar Tree",
-   "location": "Fridley, MN",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 05:40",
-   "url": "https://veritahire.com/j/153708535"
-  },
-  {
-   "title": "Pharmacy Technician Trainee - South Fayette Giant Eagle",
-   "employer": "Giant Eagle",
-   "location": "Bridgeville, PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:44",
-   "url": "https://veritahire.com/j/153702464"
-  },
-  {
-   "title": "Pharmacy Technician Trainee - Greenfield Giant Eagle",
-   "employer": "Giant Eagle",
-   "location": "Pittsburgh, PA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:44",
-   "url": "https://veritahire.com/j/153702458"
-  },
-  {
-   "title": "Pharmacy Technician Trainee - Franklin Giant Eagle",
-   "employer": "Giant Eagle",
-   "location": "Franklin, PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:44",
-   "url": "https://veritahire.com/j/153702455"
-  },
-  {
-   "title": "Customer Service/Inside Sales - Entry Level Position",
-   "employer": "Doc Services, Inc.",
-   "location": "PA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:12",
-   "url": "https://veritahire.com/j/153668432"
-  },
-  {
-   "title": "Sales Trainee",
-   "employer": "Red Bull Student Marketeer - California State University, Fullerton",
-   "location": "Fort Worth, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:12",
-   "url": "https://veritahire.com/j/153667920"
-  },
-  {
-   "title": "Attractions Associate (Entry Level, 15-year-olds)",
-   "employer": "Saint Louis Zoo",
-   "location": "Saint Louis, MO",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:10",
-   "url": "https://veritahire.com/j/153665723"
-  },
-  {
-   "title": "Specialist I- SCH ADMISSIONS",
-   "employer": "South Central Regional Medical Center",
-   "location": "Laurel, MS",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:09",
-   "url": "https://veritahire.com/j/153664862"
-  },
-  {
-   "title": "Driver Trainee",
-   "employer": "Republic Services",
-   "location": "Mayfield, KY",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 18:59",
-   "url": "https://veritahire.com/j/153635755"
-  },
-  {
-   "title": "IT Security Project Coordinator(Jr/Mid, Korean Bilingual)",
-   "employer": "Sbtglobal Inc",
-   "location": "Plano, TX",
-   "remote": false,
-   "employment_type": "contract",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 18:51",
-   "url": "https://veritahire.com/j/153626355"
-  },
-  {
-   "title": "Junior Load Planner",
-   "employer": "Sbtglobal Inc",
-   "location": "Hazleton, PA",
-   "remote": false,
-   "employment_type": "contract",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 18:51",
-   "url": "https://veritahire.com/j/153626349"
-  },
-  {
-   "title": "Customer Service Escort I FT I Day I University I",
-   "employer": "Methodist Le Bonheur Healthcare",
-   "location": "Memphis, TN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 18:21",
-   "url": "https://veritahire.com/j/153607810"
-  },
-  {
-   "title": "Customer Service Escort I FT I Evening I University I",
-   "employer": "Methodist Le Bonheur Healthcare",
-   "location": "Memphis, TN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 18:21",
-   "url": "https://veritahire.com/j/153607805"
-  },
-  {
-   "title": "Lab Support Technician I - PT, Evenings",
-   "employer": "Mercy",
-   "location": "MO",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 00:37",
-   "url": "https://veritahire.com/j/153602160"
-  },
-  {
-   "title": "Carpenter Journeyman - Vanderbilt University Hospital",
-   "employer": "Vanderbilt University Medical Center",
-   "location": "Nashville, TN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 18:02",
-   "url": "https://veritahire.com/j/153593734"
-  },
-  {
-   "title": "Entry Level Automotive Technician - FT",
-   "employer": "Avis Budget Group",
-   "location": "Philadelphia, PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 18:01",
-   "url": "https://veritahire.com/j/153591919"
-  },
-  {
-   "title": "Sales Operations Administrator - Entry Level - Onsite Columbia, South Carolina",
-   "employer": "Bluecross Blueshield of South Carolina",
-   "location": "Columbia, SC",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 05:03",
-   "url": "https://veritahire.com/j/153561344"
-  },
-  {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Night Shift - Medical Unit 100 - Branson",
-   "employer": "CoxHealth",
-   "location": "Branson, MO",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:34",
-   "url": "https://veritahire.com/j/153560004"
-  },
-  {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Night Shift - Cardiac 400 W",
-   "employer": "CoxHealth",
-   "location": "Springfield, MO",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:34",
-   "url": "https://veritahire.com/j/153560003"
-  },
-  {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Day Shift - Medical Unit 100 - Branson",
-   "employer": "CoxHealth",
-   "location": "Branson, MO",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:34",
-   "url": "https://veritahire.com/j/153560002"
-  },
-  {
-   "title": "ECHOCARDIOGRAM TECHNOLOGIST - CARDIOLOGY - NORTHEASTERN CAMPUS",
-   "employer": "Temple Health – Temple University Health System",
-   "location": "Philadelphia, PA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:30",
-   "url": "https://veritahire.com/j/153548181"
-  },
-  {
-   "title": "Bone Marrow Transplant Coordinator Assistant - Jeanes Campus",
-   "employer": "Temple Health – Temple University Health System",
-   "location": "Philadelphia, PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:30",
-   "url": "https://veritahire.com/j/153548180"
-  },
-  {
-   "title": "Donor Center Technician 1",
-   "employer": "Octapharma Plasma, Inc.",
-   "location": "San Antonio, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:30",
-   "url": "https://veritahire.com/j/153548170"
-  },
-  {
-   "title": "Loss Mitigation Specialist I",
-   "employer": "Opportunity Bank of Montana",
-   "location": "Helena, MT",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:28",
-   "url": "https://veritahire.com/j/153546505"
-  },
-  {
-   "title": "Quality Technician 1, 2nd Shift",
-   "employer": "Tate Inc.",
-   "location": "Red Lion, PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:00",
-   "url": "https://veritahire.com/j/153533555"
-  },
-  {
-   "title": "Behavioral Health Technician I",
-   "employer": "WellSpan Health",
-   "location": "York, PA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:58",
-   "url": "https://veritahire.com/j/153531855"
-  },
-  {
-   "title": "Field Service Technician I",
-   "employer": "Hydrochem LLC",
-   "location": "Sparks, NV",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:48",
-   "url": "https://veritahire.com/j/153525308"
-  },
-  {
-   "title": "Laboratory Technician I",
-   "employer": "Hudson Technologies",
-   "location": "Champaign, IL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:34",
-   "url": "https://veritahire.com/j/153505287"
-  },
-  {
-   "title": "Agent Apprentice",
-   "employer": "Farmers District 40",
-   "location": "Byron Center, MI",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:25",
-   "url": "https://veritahire.com/j/153494363"
-  },
-  {
-   "title": "Peabody Registered Nurse (RN) - Short-Term Rehab - Flexible Schedule - Sign On Bonus - New Grads Welcome",
-   "employer": "Thedacare",
-   "location": "Appleton, WI",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:00",
-   "url": "https://veritahire.com/j/153479212"
-  },
-  {
-   "title": "Presuit Secretary (Entry Level)",
-   "employer": "Morgan & Morgan, P.A",
-   "location": "Miami, FL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:48",
-   "url": "https://veritahire.com/j/153468012"
-  },
-  {
-   "title": "NI/ New Grad LPN 4S",
-   "employer": "Community Health Systems",
-   "location": "Dothan, AL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:14",
-   "url": "https://veritahire.com/j/153445740"
-  },
-  {
-   "title": "NI/ New Grad RN OR- RJ",
-   "employer": "Community Health Systems",
-   "location": "Dothan, AL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:14",
-   "url": "https://veritahire.com/j/153445703"
-  },
-  {
-   "title": "Quality Technical Services Specialist I",
-   "employer": "United Therapeutics Corporation",
-   "location": "RTP, NC",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:06",
-   "url": "https://veritahire.com/j/153442656"
-  },
-  {
-   "title": "QA Specialist I/II, Label Control",
-   "employer": "United Therapeutics Corporation",
-   "location": "RTP, NC",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:06",
-   "url": "https://veritahire.com/j/153442651"
-  },
-  {
-   "title": "Associate Designer",
-   "employer": "F. Schumacher & Co",
-   "location": "Passaic, NJ",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 14:56",
-   "url": "https://veritahire.com/j/153424800"
-  },
-  {
-   "title": "Customer Engineer 1",
-   "employer": "Vertiv",
-   "location": "Austin, TX",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:45",
-   "url": "https://veritahire.com/j/154013068"
-  },
-  {
-   "title": "Nursing Graduate",
-   "employer": "Parkview Health",
-   "location": "IN",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 23:03",
-   "url": "https://veritahire.com/j/153935392"
-  },
-  {
-   "title": "IT Technician I",
-   "employer": "Little Creek Casino Resort",
-   "location": "WA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:58",
-   "url": "https://veritahire.com/j/153922099"
-  },
-  {
-   "title": "Junior Applications Development Engineer",
-   "employer": "AMETEK",
-   "location": "NJ",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:57",
-   "url": "https://veritahire.com/j/153920511"
-  },
-  {
-   "title": "Technician I",
-   "employer": "AMETEK",
-   "location": "MO",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 22:57",
-   "url": "https://veritahire.com/j/153920507"
-  },
-  {
-   "title": "Engineer I",
-   "employer": "HEI Hotels & Resorts",
-   "location": "The Hotel Contessa - San Antonio, TX",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 01:03",
-   "url": "https://veritahire.com/j/153859808"
-  },
-  {
-   "title": "Body Shop Technician I",
-   "employer": "Penske Truck Leasing (incl. Penske Logistics)",
-   "location": "Fairless Hills, PA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:41",
-   "url": "https://veritahire.com/j/153852500"
-  },
-  {
-   "title": "Social Worker 2 - LMSW Tau Center Main Campus",
-   "employer": "Franciscan Missionaries of Our Lady Health System",
-   "location": "Baton Rouge, LA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:17",
-   "url": "https://veritahire.com/j/153823123"
-  },
-  {
-   "title": "Ride Maintenance Technician I",
-   "employer": "American Dream",
-   "location": "East Rutherford, NJ",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 21:13",
-   "url": "https://veritahire.com/j/153816599"
-  },
-  {
-   "title": "Respiratory Clinician [New Graduate], 36 Hours, University, Memorial, or Marlborough Campus",
-   "employer": "Umass Memorial Health",
-   "location": "Worcester, MA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 02:13",
-   "url": "https://veritahire.com/j/153745813"
-  },
-  {
-   "title": "Front Office Specialist I - TCP FM 2920",
-   "employer": "Texas Children's Hospital",
-   "location": "Spring, TX",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:53",
-   "url": "https://veritahire.com/j/153705840"
-  },
-  {
-   "title": "Phlebotomy Patient Care Technician I",
-   "employer": "Texas Children's Hospital",
-   "location": "Houston, TX",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:52",
-   "url": "https://veritahire.com/j/153705839"
-  },
-  {
-   "title": "Biomedical Technician 1",
-   "employer": "GE HealthCare",
-   "location": "Remote (AR)",
-   "remote": true,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:52",
-   "url": "https://veritahire.com/j/153705672"
-  },
-  {
-   "title": "Trailer Technician Trainee",
-   "employer": "J.B. Hunt",
-   "location": "Bethlehem, PA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 05:00",
-   "url": "https://veritahire.com/j/153689708"
-  },
-  {
-   "title": "Education Specialist 1 - 20033360",
-   "employer": "State of Ohio",
-   "location": "St. Clairsville, OH",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 19:06",
-   "url": "https://veritahire.com/j/153653986"
-  },
-  {
-   "title": "Cybersecurity RMF Analyst I",
-   "employer": "Asrc Federal",
-   "location": "Remote (Quantico, VA)",
-   "remote": true,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 18:50",
-   "url": "https://veritahire.com/j/153625868"
-  },
-  {
-   "title": "Termite Technician Trainee",
-   "employer": "Terminix",
-   "location": "Erlanger, KY",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 03:04",
-   "url": "https://veritahire.com/j/153586969"
-  },
-  {
-   "title": "HRIS Analyst I",
-   "employer": "Northwest Pipe Company",
-   "location": "Vancouver, WA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:38",
-   "url": "https://veritahire.com/j/153570559"
-  },
-  {
-   "title": "Service Technician I",
-   "employer": "Kushner Companies (Westminster Management)",
-   "location": "Colts Neck, NJ",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:28",
-   "url": "https://veritahire.com/j/153547613"
-  },
-  {
-   "title": "Piping/Plumbing Engineer I",
-   "employer": "Affiliated Engineers, Inc.",
-   "location": "Boston, MA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 17:15",
-   "url": "https://veritahire.com/j/153539499"
-  },
-  {
-   "title": "Motor Vehicle Associate I",
-   "employer": "State of Delaware",
-   "location": "DE",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:59",
-   "url": "https://veritahire.com/j/153532936"
-  },
-  {
-   "title": "Engineer I",
-   "employer": "Baxter International",
-   "location": "Aibonito, PR",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:33",
-   "url": "https://veritahire.com/j/153502749"
-  },
-  {
-   "title": "Entry Level Claims Representative",
-   "employer": "Auto-Owners Insurance",
-   "location": "Greenville, SC",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:30",
-   "url": "https://veritahire.com/j/153494404"
-  },
-  {
-   "title": "Commercial Operations & Strategy Specialist I",
-   "employer": "National Black Mba Association, Inc. - South Florida Chapter",
-   "location": "Juno Beach, FL",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:20",
-   "url": "https://veritahire.com/j/153492580"
-  },
-  {
-   "title": "Transportation Operations Technician I",
-   "employer": "State of Vermont",
-   "location": "New Haven, VT",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 16:09",
-   "url": "https://veritahire.com/j/153485850"
-  },
-  {
-   "title": "Service Maintenance Technician I",
-   "employer": "The Community Builders, Inc.",
-   "location": "Baltimore, MD",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:52",
-   "url": "https://veritahire.com/j/153470582"
-  },
-  {
-   "title": "Sales Associate I OC Boutique HB Store",
-   "employer": "Goodwill of Orange County",
-   "location": "Huntington Beach, CA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:49",
-   "url": "https://veritahire.com/j/153469154"
-  },
-  {
-   "title": "Training Specialist I",
-   "employer": "Ducommun Incorporated",
-   "location": "Carson, CA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:34",
-   "url": "https://veritahire.com/j/153456253"
-  },
-  {
-   "title": "CONSTRUCTION INSPECTOR APPRENTICE- PROGRESSION (PUBLIC WORKS - STREETS",
-   "employer": "City of Tulsa",
-   "location": "Tulsa, OK",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 15:08",
-   "url": "https://veritahire.com/j/153445463"
-  },
-  {
-   "title": "Manufacturing Technician I",
-   "employer": "Nidec Motor Corporation",
-   "location": "North America/USA/Ohio/Canton, OH",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 02:42",
-   "url": "https://veritahire.com/j/153438556"
-  },
-  {
-   "title": "Associate Quality Assurance Auditor",
-   "employer": "Nidec Motor Corporation",
-   "location": "North America/USA/Illinois/Chicago, IL",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2027-01-01 02:42",
-   "url": "https://veritahire.com/j/153438545"
-  },
-  {
-   "title": "Boat Mechanic Apprentice - Wahweap - Lake Powell - Powell - Wahweap Rentals and Storage",
-   "employer": "Aramark",
-   "location": "UT",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 14:56",
-   "url": "https://veritahire.com/j/153424752"
-  },
-  {
-   "title": "Student Worker - Functional - Mercer University",
-   "employer": "Aramark",
-   "location": "GA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-31",
-   "last_confirmed": "2026-12-31 14:55",
-   "url": "https://veritahire.com/j/153424721"
   }
  ]
 }
